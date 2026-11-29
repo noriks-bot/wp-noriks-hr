@@ -1189,7 +1189,7 @@
 
            <?php elseif ( noriks_is_type( 'kneeheat' ) ): ?>
 
-           Tisuće ljudi već koristi NORIKS KneeHeat – toplina, kompresija i vibracija u seansi od 12 minuta, kod kuće u fotelji.
+           Tisuće ljudi već koristi NORIKS KneeHeat – toplina i vibracija u programu od 12 minuta, kod kuće u fotelji.
 
            <?php elseif ( noriks_is_type( 'pre' ) ): ?>
 
@@ -5155,28 +5155,12 @@ $lift_faq = array(
 // NORIKS KneeHeat — FAQ za "Informacije o Proizvodu" (po originalu).
 $kneeheat_faq = array(
   array(
-    'questioon' => 'Kako uređaj zapravo djeluje?',
-    'answer'    => 'Toplina do <strong>42 °C</strong> širi krvne žile i olakšava dotok krvi u dublje tkivo. Ritmična zračna kompresija potiskuje nakupljenu tekućinu i vraća svježu krv, a vibracija od <strong>60 Hz</strong> otpušta ukočenost oko zgloba. Sve tri terapije rade istovremeno.'
-  ),
-  array(
-    'questioon' => 'Za kakve tegobe je namijenjen?',
-    'answer'    => 'Za kronične, postupno nastale tegobe — ukočeno, bolno ili natečeno koljeno koje se javlja s godinama i opterećenjem. Kod svježe ozljede, nedavne operacije ili poremećaja cirkulacije prvo se posavjetujte s liječnikom.'
-  ),
-  array(
     'questioon' => 'Koliko traje jedna seansa?',
     'answer'    => '<strong>12 minuta.</strong> Uređaj se pokreće jednim gumbom i sam se zaustavlja na kraju seanse.'
   ),
   array(
-    'questioon' => 'Kada se osjeti razlika?',
-    'answer'    => 'Mnogi osjete da je koljeno rastresenije već nakon prve seanse. Osjetnija promjena obično dolazi kroz <strong>7 do 14 dana</strong> svakodnevne uporabe.'
-  ),
-  array(
     'questioon' => 'Mogu li ga koristiti na oba koljena?',
-    'answer'    => 'Da. Omotač odgovara i lijevoj i desnoj nozi — ako obje smetaju, pokrenite seansu na svakoj.'
-  ),
-  array(
-    'questioon' => 'Po čemu se razlikuje od TENS uređaja ili termofora?',
-    'answer'    => 'TENS prekriva signal boli, a termofor grije samo površinu i ohladi se za nekoliko minuta. KneeHeat spaja dugotrajnu toplinu, kompresiju i vibraciju kako bi djelovao na dublje tkivo.'
+    'answer'    => 'Da. Omotač odgovara i lijevoj i desnoj nozi.'
   ),
   array(
     'questioon' => 'Treba li ga puniti?',

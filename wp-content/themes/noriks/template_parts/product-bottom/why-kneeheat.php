@@ -1,10 +1,8 @@
 <?php
 /**
- * product-bottom: NORIKS KneeHeat — grijac, kompresija i masaza koljena (orto-kneeheat).
- *
- * Sve sekcije su LIJEVO/DESNO (slika + tekst), po referentnoj stranici
- * (getmendable.com / Knee Triple Therapy Recovery System). Nikad slika na sredini.
- * Recenzije i FAQ renderira zajednicki reviews.php.
+ * product-bottom: NORIKS KneeHeat — grijac i masaza koljena (orto-kneeheat).
+ * Sekcije LIJEVO/DESNO (slika + tekst). Bez zdravstvenih tvrdnji (29. 11. 2026).
+ * Recenzije i FAQ renderira zajednicki dio stranice.
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
@@ -30,7 +28,7 @@ $kh_img = function( $file, $alt ) use ( $kh, $kh_path ) {
 <section class="nkh-sec nkh-light">
   <div class="nkh-wrap">
     <p class="nkh-eyebrow nkh-center">Kako djeluje</p>
-    <h2 class="nkh-h2 nkh-center">Olakšanje u 3 jednostavna koraka</h2>
+    <h2 class="nkh-h2 nkh-center">3 jednostavna koraka</h2>
     <p class="nkh-lead nkh-center">Bez postavljanja, bez aplikacije, bez komplicirane rutine. Namjestite, pritisnite gumb i nastavite s danom.</p>
     <div class="nkh-steps3">
       <div class="nkh-step3">
@@ -44,7 +42,7 @@ $kh_img = function( $file, $alt ) use ( $kh, $kh_path ) {
         <?php echo $kh_vid( 'kh-step-2.mp4', 'kh-step-2.jpg', 'Pokretanje seanse jednim gumbom' ); ?>
         <div class="nkh-step3-txt">
           <p class="nkh-step3-h"><span>2</span> Pritisnite gumb</p>
-          <p>Jedan gumb pokreće sve tri terapije — toplinu, kompresiju i vibraciju — točno 12 minuta.</p>
+          <p>Jedan gumb pokreće grijanje i vibraciju — točno 12 minuta.</p>
         </div>
       </div>
       <div class="nkh-step3">
@@ -58,45 +56,13 @@ $kh_img = function( $file, $alt ) use ( $kh, $kh_path ) {
   </div>
 </section>
 
-<!-- 2) Zacaran krug — video -->
-<section class="nkh-sec nkh-white">
-  <div class="nkh-wrap nkh-row">
-    <div class="nkh-media"><?php echo $kh_vid( 'kh-vid-bol.mp4', 'kh-vid-bol.jpg', 'Bol i ukočenost u koljenu' ); ?></div>
-    <div class="nkh-copy">
-      <h2 class="nkh-h2">Prekinite začarani krug. Koljeno je spremno za pravo olakšanje.</h2>
-      <p>Ona tupa bol, ukočenost pri ustajanju, oprezan korak prije silaska niz stepenice — to su znakovi tkiva koje godinama tiho gladuje. Odgovor nije još jedna tableta, nego vraćanje protoka krvi u zglob.</p>
-      <ul class="nkh-tri">
-        <li><strong>12 minuta dnevno:</strong> vraćanje protoka i otpuštanje napetosti, bez tableta.</li>
-        <li><strong>Obnova i oporavak:</strong> toplina širi žile, kompresija ispire oteklinu, vibracija otpušta ukočenost — sve u jednoj seansi.</li>
-        <li><strong>Kretanje bez računice:</strong> stepenice bez planiranja, čučanj u vrtu, unuk u naručju.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- Osjetite razliku — video desno -->
-<section class="nkh-sec nkh-light">
-  <div class="nkh-wrap nkh-row">
-    <div class="nkh-copy">
-      <h2 class="nkh-h2">Osjetite razliku: trajno olakšanje počinje danas</h2>
-      <p>Ne kratkotrajan mir, nego promjena koju primijetite. <strong>Većina korisnika osjeti pravu razliku unutar prvih 7 do 14 dana</strong> redovite uporabe. Jutarnja ukočenost popušta, silazak niz stepenice prestaje biti računica.</p>
-      <ul class="nkh-tri">
-        <li><strong>Manje ukočenosti i pritiska:</strong> smanjuje napetost i oteklinu koje održavaju tegobe.</li>
-        <li><strong>Bolja cirkulacija:</strong> vraća protok u dublje tkivo koljena — ondje gdje problem zapravo nastaje.</li>
-        <li><strong>Sve kod kuće:</strong> bez odlazaka na terapije i bez čekanja termina.</li>
-      </ul>
-    </div>
-    <div class="nkh-media"><?php echo $kh_vid( 'kh-vid-zglob.mp4', 'kh-vid-zglob.jpg', 'Prikaz koljenskog zgloba' ); ?></div>
-  </div>
-</section>
-
-<!-- Pametna tehnologija — video lijevo -->
+<!-- 2) Toplina i vibracija — video lijevo -->
 <section class="nkh-sec nkh-white">
   <div class="nkh-wrap nkh-row">
     <div class="nkh-media"><?php echo $kh_vid( 'kh-vid-led.mp4', 'kh-vid-led.jpg', 'Grijaći elementi u omotaču' ); ?></div>
-        <div class="nkh-copy">
-      <h2 class="nkh-h2">Pametna tehnologija za dublje tkivo</h2>
-      <p>NORIKS KneeHeat prilagodite svom koljenu: <strong>3 stupnja topline</strong>, <strong>3 načina vibracije</strong> i <strong>cikličnu kompresiju</strong>. Bez kabela, jedan gumb, dvanaest minuta.</p>
+    <div class="nkh-copy">
+      <h2 class="nkh-h2">Toplina i vibracija po vašoj mjeri</h2>
+      <p>NORIKS KneeHeat prilagodite sebi: <strong>3 stupnja topline</strong> i <strong>3 načina vibracije</strong>. Bez kabela, jedan gumb, dvanaest minuta.</p>
       <ul class="nkh-tri">
         <li><strong>Uvijek spreman:</strong> bežičan rad i punjenje preko USB-C kabela.</li>
         <li><strong>Prijenosan:</strong> lagan je i stane u torbu — koristite ga gdje god ste.</li>
@@ -106,69 +72,35 @@ $kh_img = function( $file, $alt ) use ( $kh, $kh_path ) {
   </div>
 </section>
 
-
-<!-- 2) Trostruka metoda — slika desno -->
+<!-- 3) Znacajke uredaja — slika desno -->
 <section class="nkh-sec nkh-light">
   <div class="nkh-wrap nkh-row">
-    <div class="nkh-copy">
-      <h2 class="nkh-h2">Tri terapije u jednoj seansi</h2>
-      <p>Grijač, kompresija i vibracija ne rade jedno za drugim, nego istovremeno — zato jedna seansa traje samo 12 minuta.</p>
-      <ul class="nkh-tri">
-        <li><strong>Toplina do 42 °C</strong> širi krvne žile i omekšava ukočeno tkivo oko zgloba.</li>
-        <li><strong>Zračna kompresija</strong> ritmično stišće i otpušta, potiskuje nakupljenu tekućinu i vraća svježu krv.</li>
-        <li><strong>Vibracijska masaža 60 Hz</strong> otpušta napetost i ukočenost koja drži koljeno „zaključanim".</li>
-      </ul>
-      <p class="nkh-note">Za razliku od TENS uređaja koji samo prekrivaju signal boli, KneeHeat djeluje na dublje tkivo.</p>
-    </div>
-    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-04-metoda.jpg', 'Trostruka metoda: toplina, kompresija i vibracija' ); ?></div>
-  </div>
-</section>
-
-
-<!-- 4) Značajke uređaja — slika desno -->
-<section class="nkh-sec nkh-white">
-  <div class="nkh-wrap nkh-row">
-    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-11-znacajke.jpg', 'Značajke uređaja NORIKS KneeHeat' ); ?></div>
     <div class="nkh-copy">
       <h2 class="nkh-h2">Napravljen da se nosi, ne da stoji u ladici</h2>
       <p>Upravljačka ploča je na vanjskoj strani, nadohvat ruke: <strong>jedan dodir mijenja stupanj topline</strong>, drugi način vibracije. Nema izbornika ni aplikacije koju treba tražiti u mraku.</p>
       <p>Omotač se zatvara preko dvije trake, pa čvrstoću birate sami — labavije dok sjedite, čvršće dok hodate po kući. Uređaj tada ostaje na mjestu i ne rotira oko noge.</p>
       <p class="nkh-strong">Bežičan je i puni se USB-C kabelom; jedno punjenje traje više seansi, pa ide s vama na posao ili na put.</p>
     </div>
+    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-11-znacajke.jpg', 'Značajke uređaja NORIKS KneeHeat' ); ?></div>
   </div>
 </section>
 
-<!-- 5) Što je u paketu — slika lijevo -->
-<section class="nkh-sec nkh-light">
+<!-- 4) Sto je u paketu — slika lijevo -->
+<section class="nkh-sec nkh-white">
   <div class="nkh-wrap nkh-row">
+    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-13-dodaci.jpg', 'Sadržaj pakiranja NORIKS KneeHeat' ); ?></div>
     <div class="nkh-copy">
       <h2 class="nkh-h2">Što dobivate u pakiranju</h2>
       <ul class="nkh-pack">
-        <li><strong>Uređaj NORIKS KneeHeat</strong> — omotač s grijačem, kompresijom i vibracijom</li>
+        <li><strong>Uređaj NORIKS KneeHeat</strong> — omotač s grijačem i vibracijom</li>
         <li><strong>Pleteni USB-C kabel</strong> za punjenje</li>
         <li><strong>Produžna traka</strong> za veće opsege noge</li>
         <li><strong>2 godine jamstva na zamjenu</strong></li>
       </ul>
     </div>
-    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-07-unboxing-h.jpg', 'Sadržaj pakiranja NORIKS KneeHeat' ); ?></div>
   </div>
 </section>
 
-
-<!-- 7) Liječnik — slika desno -->
-<section class="nkh-sec nkh-white">
-  <div class="nkh-wrap nkh-row">
-    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-02-lijecnik.jpg', 'Preporuka ortopeda' ); ?></div>
-    <div class="nkh-copy">
-      <h2 class="nkh-h2">Stvoreno za svakodnevnu udobnost i pokret</h2>
-      <p class="nkh-quote">„Kod kroničnih tegoba s koljenom nakon 45. godine najviše se isplati ono što ljudi mogu raditi svaki dan kod kuće. Toplina, kompresija i vibracija zajedno vraćaju protok u tkivo — a to je temelj na kojem sve ostalo radi.”</p>
-      <p class="nkh-sign">Dr. Marko Kovačević, ortoped</p>
-    </div>
-  </div>
-</section>
-
-<!-- 8) Dodaci i jamstvo — slika lijevo -->
-<!-- 9) Jamstvo — slika desno -->
 <style>
 .nkh-sec { padding: 46px 0; }
 .nkh-light { background: #f3f0ea; color: #1f2a37; }

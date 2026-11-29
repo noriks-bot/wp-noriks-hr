@@ -588,7 +588,7 @@ if( !$is_boxers && !$is_carape && ! noriks_is_type( 'cloath', $current_product_i
 
          <?php elseif( noriks_is_type( 'kneeheat', $current_product_id ) ): ?>
 
-                <strong>NORIKS KneeHeat</strong> je omotač za koljeno koji u jednoj seansi spaja tri terapije: toplinu do 42 °C, zračnu kompresiju i vibracijsku masažu od 60 Hz. Toplina širi krvne žile i olakšava dotok krvi u dublje tkivo, ritmična kompresija potiskuje nakupljenu tekućinu, a vibracija otpušta ukočenost oko zgloba.<br><br>Seansa traje 12 minuta i pokreće se jednim gumbom — bez aplikacije, bez namještanja i bez kabela. Na raspolaganju su 3 stupnja topline i 3 načina vibracije, pa intenzitet prilagodite danu i tegobama.<br><br>Omotač je ergonomski oblikovan i drži se podesivim trakama; odgovara lijevom i desnom koljenu, a u pakiranju je i produžna traka za veće opsege. Tkanina uz kožu je mekana i prozračna.<br><br>Uređaj se puni preko priloženog USB-C kabela i jedno punjenje traje više seansi. Uz njega dobivate 2 godine jamstva na zamjenu.
+                <strong>NORIKS KneeHeat</strong> je omotač za koljeno s grijanjem do 42 °C i vibracijskom masažom od 60 Hz.<br><br>Program traje 12 minuta i pokreće se jednim gumbom — bez aplikacije, bez namještanja i bez kabela. Na raspolaganju su 3 stupnja topline i 3 načina vibracije.<br><br>Omotač je ergonomski oblikovan i drži se podesivim trakama; odgovara lijevom i desnom koljenu, a u pakiranju je i produžna traka za veće opsege. Tkanina uz kožu je mekana i prozračna.<br><br>Uređaj se puni preko priloženog USB-C kabela i jedno punjenje traje više seansi. Uz njega dobivate 2 godine jamstva na zamjenu.
 
          <?php elseif( noriks_is_type( 'lift', $current_product_id ) ): ?>
 
@@ -3426,7 +3426,6 @@ Bez papirologije, bez stresa – riješimo u par klikova. </p>
         'tradesman' => array( 'noriks-tradesman.pdf', 'NORIKS Tradesman — radne čarape s jastučićem i potporom svoda' ),
         'bowl' => array( 'noriks-bowl.pdf', 'NORIKS Bowl — ortopedska zdjelica za pse s nagibom 15°' ),
         'cloud' => array( 'noriks-cloud.pdf', 'NORIKS Cloud — ortopedski jastuk među koljena' ),
-        'kneeheat' => array( 'noriks-kneeheat.pdf', 'NORIKS KneeHeat — grijanje, kompresija i masaža koljena' ),
         'mamafit' => array( 'noriks-mamafit.pdf', 'NORIKS MamaFit — poslijeporođajne kompresijske gaćice 360°' ),
         'snug' => array( 'noriks-snug.pdf', 'NORIKS Snug — jastuk za cijelo tijelo u obliku slova S' ),
         'hyd' => array( 'noriks-hyd.pdf', 'NORIKS HYD — boca za vodikovu vodu s PEM elektrolizom' ),
