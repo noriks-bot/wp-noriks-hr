@@ -9,7 +9,7 @@
    3. trak logotipov medijev (USA Today, Readers Digest ...) - IZPUSCENO (tuje znamke)
    4. slika cez sirino (infografika 6 znacajk + mere) - pri nas slika levo + 6 kartic z ikonami desno
    5. "Why Owners Never Go Back To The Old Machine" - 3 krogi s procenti (94 / 91 / 96 %) - pri nas 3 kartice s krogi v vrsti
-   6. mnenja: povzetek ocen + 8 mnenj s fotografijo kupca - pri nas povzetek (4,8 / 1.081) + 6 mnenj s fotografijo (2 fotografiji s tujo etiketo plastenke izpusceni)
+   6. mnenja: povzetek ocen + 8 mnenj s fotografijo kupca - pri nas povzetek (4,8 / 1.081) + 6 mnenj s fotografijo (mobil: karusel scroll-snap) (2 fotografiji s tujo etiketo plastenke izpusceni)
    7. slika "Red flags you need a nebuliser" (6 znakov) - pri nas slika desno, besedilo levo
    8. "The Old Machine vs Nuve Nebulizer" - dve plosci VS (stari aparat / nas) - pri nas dve plosci z VS
    9. FAQ (7 vprasanj) - pri nas FAQ v reviews.php; 30-dnevni povrat -> NORIKS pogoji
@@ -129,7 +129,7 @@ $nb_svg = function ( $d, $s = 24 ) {
 				<?php endforeach; ?>
 			</div>
 		</div>
-		<div class="wsnb__g3">
+		<div class="wsnb__g3 wsnb__kar">
 			<?php
 			foreach ( array(
 				array( 'kupac-1', 'Djeluje izvrsno!', 'Kupila sam ga da ga imam pri ruci za inhalaciju fiziološkom otopinom kad su djeca prehlađena i puna sluzi. Djeluje IZVRSNO! Vrlo je tih i brz, što je savršeno za malu djecu koja ne bi podnijela glasan aparat, pogotovo kad im nije dobro.', 'Gordana M.', 'Kupac drži NORIKS inhalator s maskom' ),
@@ -270,6 +270,8 @@ $nb_svg = function ( $d, $s = 24 ) {
 .wsnb__s{padding:48px 0}
 .wsnb__dva{grid-template-columns:minmax(0,1fr);gap:26px}.wsnb__dva--rev>.wsnb__media{order:0}
 .wsnb__g3{grid-template-columns:1fr}
+.wsnb__g3.wsnb__kar{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding:4px 2px 14px;-webkit-overflow-scrolling:touch}
+.wsnb__kar>.wsnb__r{flex:0 0 84%;scroll-snap-align:start}
 .wsnb__vs{grid-template-columns:1fr;gap:16px}.wsnb__vsk{margin:0 auto}
 .wsnb__ocj{grid-template-columns:1fr;gap:18px;padding:22px}.wsnb__ocn{padding:0 0 16px;border-right:0;border-bottom:1px solid #e3e9f3}
 }
