@@ -146,19 +146,7 @@ $kh_img = function( $file, $alt ) use ( $kh, $kh_path ) {
   .nkh-row .nkh-media { order: -1; }
 }
 
-/* kratek opis izdelka: kljukice namesto pikic (kot pri udlagi proti hrkanju) */
-.woocommerce-product-details__short-description ul,
-.woocommerce div.product .woocommerce-product-details__short-description ul {
-  list-style: none !important; margin: 8px 0 14px !important; padding-left: 0 !important; }
-.woocommerce-product-details__short-description ul li,
-.woocommerce div.product .woocommerce-product-details__short-description ul li {
-  list-style: none !important; list-style-type: none !important; padding-left: 24px !important;
-  text-indent: -24px !important; margin-left: 0 !important; line-height: 1.55 !important; margin-bottom: 8px !important; }
-.woocommerce-product-details__short-description ul li::marker { content: "" !important; }
-.woocommerce-product-details__short-description ul li::before { content: none !important; }
-.woocommerce-product-details__short-description .nkh-tick {
-  display: inline-block !important; width: 24px !important; text-indent: 0 !important;
-  color: #c1601f !important; font-weight: 800 !important; }
+/* kratek opis: kljukice ureja skupno pravilo v orto vticniku (zelene kljukice) — staro pravilo tu jih je prekrivalo z besedilom */
 /* slika naj bo poravnana na rob kontejnerja, ne na sredino stolpca */
 .nkh-center { text-align: center; }
 
