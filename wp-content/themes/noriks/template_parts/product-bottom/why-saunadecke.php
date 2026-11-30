@@ -16,7 +16,7 @@
    10. sorodni izdelki - izpusceno
    11. FAQ (12 vprasanj: garancija, mere, uporaba ...) - pri nas FAQ_HR_saunadecke.php; 2-letna garancija izpuscena
    Izpusceno: Black Friday odstevalnik in darilo, Klarna obroki, vlozek (brisaca - je ne prodajamo), ocena in stevilo mnenj originala, "Nr. 1 v Nemciji / 70.000+", tuja znamka.
- * SLIKE: /img/saunadecke/noriks-saunadecke-02-ljubicasta.webp, /img/saunadecke/noriks-saunadecke-kabina.webp, /img/saunadecke/noriks-saunadecke-opustanje-ik.webp, /img/saunadecke/noriks-saunadecke-deka.webp, /img/saunadecke/noriks-saunadecke-upravljac.webp, /img/saunadecke/noriks-saunadecke-torba.webp, /img/saunadecke/noriks-saunadecke-prijenosna.webp, /img/saunadecke/noriks-saunadecke-opustanje.webp, /img/saunadecke/noriks-saunadecke-sjaj.webp
+ * SLIKE: /img/saunadecke/noriks-saunadecke-02-ljubicasta.webp, /img/saunadecke/noriks-saunadecke-kabina.webp, /img/saunadecke/noriks-saunadecke-opustanje-ik.webp, /img/saunadecke/noriks-saunadecke-deka-cista.webp, /img/saunadecke/noriks-saunadecke-upravljac.webp, /img/saunadecke/noriks-saunadecke-torba-cela.webp, /img/saunadecke/noriks-saunadecke-prijenosna.webp, /img/saunadecke/noriks-saunadecke-opustanje.webp, /img/saunadecke/noriks-saunadecke-sjaj.webp
  * VIDEO: /img/saunadecke/noriks-saunadecke-spa.mp4, /img/saunadecke/noriks-saunadecke-toplina.mp4
  * BARVA ORIGINALA: #2f6b55 (tamno zelena - ozadja slik in poudarki na originalu); svetel ton za --bg #eef4f1, akcent #2f6b55
  */
@@ -76,7 +76,7 @@ $sd_svg = function ( $d, $s = 24 ) {
 		<div class="wssd__cmp">
 			<table>
 				<thead><tr>
-					<th class="wssd__cmp-n"><img src="<?php echo esc_url( $sd_u . 'noriks-saunadecke-deka.webp' ); ?>" alt="NORIKS infracrvena sauna deka" loading="eager" decoding="async"><span>NORIKS sauna deka</span></th>
+					<th class="wssd__cmp-n"><img src="<?php echo esc_url( $sd_u . 'noriks-saunadecke-deka-cista.webp' ); ?>" alt="NORIKS infracrvena sauna deka" loading="eager" decoding="async"><span>NORIKS sauna deka</span></th>
 					<th><img src="<?php echo esc_url( $sd_u . 'noriks-saunadecke-kabina.webp' ); ?>" alt="Klasična drvena sauna kabina" loading="eager" decoding="async"><span>Sauna kabina</span></th>
 				</tr></thead>
 				<tbody>
@@ -126,9 +126,9 @@ $sd_svg = function ( $d, $s = 24 ) {
 		<div class="wssd__kicker wssd__c">U PAKETU</div>
 		<h2 class="wssd__h2 wssd__c">Što dobivate uz <em>NORIKS sauna deku?</em></h2>
 		<div class="wssd__g3 wssd__kar">
-			<div class="wssd__k"><div class="wssd__km"><img src="<?php echo esc_url( $sd_u . 'noriks-saunadecke-deka.webp' ); ?>" alt="Složena NORIKS infracrvena sauna deka" loading="eager" decoding="async"></div><div class="wssd__kt"><strong>Sauna deka</strong><p>Infracrvena deka od kvalitetne PU kože, vodootporna i laka za čišćenje.</p></div></div>
+			<div class="wssd__k"><div class="wssd__km"><img src="<?php echo esc_url( $sd_u . 'noriks-saunadecke-deka-cista.webp' ); ?>" alt="Složena NORIKS infracrvena sauna deka" loading="eager" decoding="async"></div><div class="wssd__kt"><strong>Sauna deka</strong><p>Infracrvena deka od kvalitetne PU kože, vodootporna i laka za čišćenje.</p></div></div>
 			<div class="wssd__k"><div class="wssd__km"><img src="<?php echo esc_url( $sd_u . 'noriks-saunadecke-upravljac.webp' ); ?>" alt="Upravljač NORIKS sauna deke s razinom i vremenom" loading="eager" decoding="async"></div><div class="wssd__kt"><strong>Upravljač</strong><p>6 razina topline i tajmer do 60 minuta – sve jednim dodirom.</p></div></div>
-			<div class="wssd__k"><div class="wssd__km"><img src="<?php echo esc_url( $sd_u . 'noriks-saunadecke-torba.webp' ); ?>" alt="Torba za nošenje NORIKS sauna deke" loading="eager" decoding="async"></div><div class="wssd__kt"><strong>Torba za nošenje</strong><p>Za spremanje kod kuće i za put – deka uvijek ide s vama.</p></div></div>
+			<div class="wssd__k"><div class="wssd__km"><img src="<?php echo esc_url( $sd_u . 'noriks-saunadecke-torba-cela.webp' ); ?>" alt="Torba za nošenje NORIKS sauna deke" loading="eager" decoding="async"></div><div class="wssd__kt"><strong>Torba za nošenje</strong><p>Za spremanje kod kuće i za put – deka uvijek ide s vama.</p></div></div>
 		</div>
 	</div>
 </section>
