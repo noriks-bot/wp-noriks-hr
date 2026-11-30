@@ -154,7 +154,7 @@
 
           <?php elseif ( noriks_is_type( 'kneeheat' ) ): ?>
 
-           Niste jedini koji žele ustati sa stolice bez ukočenog koljena.
+           Niste jedini koji su odabrali NORIKS KneeHeat.
 
           <?php elseif ( noriks_is_type( 'pre' ) ): ?>
 
