@@ -289,5 +289,5 @@ $mt_svg = function ( $d, $s = 24 ) {
 .wsmt__cmpimg{max-width:420px;margin:0 auto;width:100%}
 }
 @media (max-width:767px){.wsmt__v{padding:0 16px}}
-@media (max-width:600px){.wsmt__h2{font-size:25px}.wsmt__t{font-size:14.5px}.wsmt__t th,.wsmt__t td{padding:12px}}
+@media (max-width:600px){.wsmt__h2{font-size:25px}.wsmt__t{font-size:13.5px;min-width:0;table-layout:fixed}.wsmt__t th,.wsmt__t td{padding:11px 8px}.wsmt__t tbody th{white-space:normal;width:28%}.wsmt__ti{display:none}.wsmt__da,.wsmt__ne{display:none}.wsmt__cmpimg{max-width:300px}}
 </style>
