@@ -8,12 +8,12 @@
    2. "How it works" - 3 ostevilceni koraki + izris (crno ozadje) - pri nas slika desno, 3 koraki v krogcih levo
    3. "Fits you. Exactly." - 4 lastnosti (Adaptive Fit / bez kuhanja / bez stomatologa / svaki polozaj), brez slike - pri nas izris (pogled na zglob) levo + 4 kartice z ikonami
    4. "So thin, you forget it's there" - izris + 2,3 mm + "What changes" casovnica (1. noc / 3. noc / 1. tjedan / 30. dan) - pri nas slika desno, stevilka + casovnica v 4 korakih
-   5. 4 video mnenja v vrsti - pri nas 3 video mnenja v vrsti (1. video izpuscen: skatla tuje znamke in vzgani angleski podnapisi ves cas; v 2. in 3. videu izrezani kadri s skatlo tuje znamke)
+   5. 4 video mnenja v vrsti - pri nas 4 video mnenja v vrsti v istem vrstnem redu (mobil karusel); v 1. videu vzgani angleski podnapisi zamenjani s hrvaskimi, napis tuje znamke na skatli prekrit z NORIKS
    6. FAQ (8 vprasanj) - pri nas FAQ_HR_universal.php
    7. "Sleep on it. 60 nights." jamstvo - pri nas NORIKS pogoji (30 dana)
    Izpusceno: 60-nocno jamstvo, "Made in the UK", stevilo mnenj originala (26.000+), tuja znamka.
  * SLIKE: /img/universal/noriks-universal-01-izris.webp, /img/universal/noriks-universal-02-sprijeda.webp, /img/universal/noriks-universal-03-bok.webp, /img/universal/noriks-universal-04-zglob.webp
- * VIDEO: /img/universal/noriks-universal-video-1.mp4, /img/universal/noriks-universal-video-2.mp4, /img/universal/noriks-universal-video-3.mp4
+ * VIDEO: /img/universal/noriks-universal-video-4.mp4, /img/universal/noriks-universal-video-1.mp4, /img/universal/noriks-universal-video-2.mp4, /img/universal/noriks-universal-video-3.mp4
  * BARVA ORIGINALA: #0b3aa5 (modra - poudarki, gumbi in embalaza na originalu); svetel ton za --bg #eef2fb, akcent #0b3aa5
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
@@ -122,6 +122,7 @@ $un_svg = function ( $d, $s = 24 ) {
 		<div class="wsun__g3 wsun__kar">
 			<?php
 			foreach ( array(
+				array( 'video-4', 'Kupac pokazuje NORIKS štitnik protiv hrkanja i kutiju' ),
 				array( 'video-1', 'Kupkinja pokazuje kako je štitnik oblikovala prema zubima' ),
 				array( 'video-2', 'Kupkinja pokazuje štitnik protiv hrkanja' ),
 				array( 'video-3', 'Kupac stavlja štitnik u usta i pokazuje kako pristaje' ),
@@ -172,11 +173,12 @@ $un_svg = function ( $d, $s = 24 ) {
 .wsun__mm{display:flex;gap:20px;align-items:center;background:#eef2fb;border-radius:16px;padding:18px 22px;margin:4px 0 20px}
 .wsun__mm strong{font-size:40px;font-weight:800;color:#0b3aa5;white-space:nowrap;line-height:1}
 .wsun__mm span{font-size:15px;line-height:1.5;color:#45454a}
-.wsun__tl{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;position:relative}
-.wsun__tl>div{background:#fff;border-radius:14px;padding:16px 14px;box-shadow:0 6px 18px rgba(11,58,165,.09);border-top:3px solid #0b3aa5}
-.wsun__tl span{display:block;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#0b3aa5;margin-bottom:6px}
+.wsun__tl{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;position:relative;align-items:start}
+.wsun__tl>div{background:#fff;border-radius:14px;padding:14px 14px 12px;box-shadow:0 6px 18px rgba(11,58,165,.09);border-top:3px solid #0b3aa5}
+.wsun__tl strong{display:block}
+.wsun__tl span{display:block;font-size:13px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#0b3aa5;margin-bottom:6px}
 .wsun__tl strong{font-size:15px;line-height:1.35;color:#111}
-.wsun__g3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:26px}
+.wsun__g3{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:26px}
 .wsun__vm{border-radius:18px;overflow:hidden;box-shadow:0 14px 36px rgba(11,58,165,.14);aspect-ratio:9/16;background:#dfe6f8}
 .wsun__vm video{width:100%;height:100%;object-fit:cover;display:block}
 @media (max-width:860px){
