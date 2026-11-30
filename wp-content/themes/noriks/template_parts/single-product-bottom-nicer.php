@@ -1158,6 +1158,10 @@ if ( noriks_is_type( 'trousers' ) ) {
     include $noriks_pb_dir . 'why-trousers.php';
 }
 
+if ( noriks_is_type( 'nebulizer' ) ) {
+    include $noriks_pb_dir . 'why-nebulizer.php';
+}
+
 if ( noriks_is_type( 'ioniser' ) ) {
     include $noriks_pb_dir . 'why-ioniser.php';
 }
