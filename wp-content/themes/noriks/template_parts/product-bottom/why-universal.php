@@ -8,12 +8,12 @@
    2. "How it works" - 3 ostevilceni koraki + izris (crno ozadje) - pri nas slika desno, 3 koraki v krogcih levo
    3. "Fits you. Exactly." - 4 lastnosti (Adaptive Fit / bez kuhanja / bez stomatologa / svaki polozaj), brez slike - pri nas izris (pogled na zglob) levo + 4 kartice z ikonami
    4. "So thin, you forget it's there" - izris + 2,3 mm + "What changes" casovnica (1. noc / 3. noc / 1. tjedan / 30. dan) - pri nas slika desno, stevilka + casovnica v 4 korakih
-   5. 4 video mnenja v vrsti - pri nas 4 video mnenja v vrsti v istem vrstnem redu (mobil karusel); v 1. videu vzgani angleski podnapisi zamenjani s hrvaskimi, napis tuje znamke na skatli prekrit z NORIKS
+   5. 4 video mnenja v vrsti - pri nas 4 video mnenja v vrsti v istem vrstnem redu (mobil karusel); v 1. videu vzgani angleski podnapisi zamenjani s hrvaskimi, napis tuje znamke na skatli prekrit z NORIKS; v 2. videu kadri 28,0-31,0 s (nagnjena tuja skatla) izrezani
    6. FAQ (8 vprasanj) - pri nas FAQ_HR_universal.php
    7. "Sleep on it. 60 nights." jamstvo - pri nas NORIKS pogoji (30 dana)
    Izpusceno: 60-nocno jamstvo, "Made in the UK", stevilo mnenj originala (26.000+), tuja znamka.
  * SLIKE: /img/universal/noriks-universal-01-izris.webp, /img/universal/noriks-universal-02-sprijeda.webp, /img/universal/noriks-universal-03-bok.webp, /img/universal/noriks-universal-04-zglob.webp
- * VIDEO: /img/universal/noriks-universal-video-4.mp4, /img/universal/noriks-universal-video-1c.mp4, /img/universal/noriks-universal-video-2c.mp4, /img/universal/noriks-universal-video-3.mp4
+ * VIDEO: /img/universal/noriks-universal-video-4.mp4, /img/universal/noriks-universal-video-1d.mp4, /img/universal/noriks-universal-video-2c.mp4, /img/universal/noriks-universal-video-3.mp4
  * BARVA ORIGINALA: #0b3aa5 (modra - poudarki, gumbi in embalaza na originalu); svetel ton za --bg #eef2fb, akcent #0b3aa5
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
@@ -123,7 +123,7 @@ $un_svg = function ( $d, $s = 24 ) {
 			<?php
 			foreach ( array(
 				array( 'video-4', 'Kupac pokazuje NORIKS štitnik protiv hrkanja i kutiju' ),
-				array( 'video-1c', 'Kupkinja pokazuje kako je štitnik oblikovala prema zubima' ),
+				array( 'video-1d', 'Kupkinja pokazuje kako je štitnik oblikovala prema zubima' ),
 				array( 'video-2c','Kupkinja pokazuje štitnik protiv hrkanja' ),
 				array( 'video-3', 'Kupac stavlja štitnik u usta i pokazuje kako pristaje' ),
 			) as $v ) :
@@ -173,8 +173,8 @@ $un_svg = function ( $d, $s = 24 ) {
 .wsun__mm{display:flex;gap:20px;align-items:center;background:#eef2fb;border-radius:16px;padding:18px 22px;margin:4px 0 20px}
 .wsun__mm strong{font-size:40px;font-weight:800;color:#0b3aa5;white-space:nowrap;line-height:1}
 .wsun__mm span{font-size:15px;line-height:1.5;color:#45454a}
-.wsun__tl{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;position:relative;align-items:start}
-.wsun__tl>div{background:#fff;border-radius:14px;padding:14px 14px 12px;box-shadow:0 6px 18px rgba(11,58,165,.09);border-top:3px solid #0b3aa5}
+.wsun__tl{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;position:relative;align-items:stretch}
+.wsun__tl>div{height:100%;box-sizing:border-box;background:#fff;border-radius:14px;padding:14px 14px 12px;box-shadow:0 6px 18px rgba(11,58,165,.09);border-top:3px solid #0b3aa5}
 .wsun__tl strong{display:block}
 .wsun__tl span{display:block;font-size:13px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#0b3aa5;margin-bottom:6px}
 .wsun__tl strong{font-size:15px;line-height:1.35;color:#111}
@@ -186,7 +186,8 @@ $un_svg = function ( $d, $s = 24 ) {
 .wsun__dva{grid-template-columns:minmax(0,1fr);gap:26px}.wsun__dva--rev>.wsun__media{order:0}
 .wsun__g4{grid-template-columns:1fr 1fr}
 .wsun__tl{grid-template-columns:1fr 1fr}
-.wsun__g3.wsun__kar{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:12px;-webkit-overflow-scrolling:touch}
+.wsun__g3.wsun__kar{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:0;background:transparent;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.wsun__g3.wsun__kar::-webkit-scrollbar{display:none}
 .wsun__kar>.wsun__vm{flex:0 0 72%;scroll-snap-align:start}
 }
 @media (max-width:767px){.wsun__v{padding:0 16px}}

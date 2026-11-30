@@ -4,7 +4,7 @@
  *
  * STRUKTURA ORIGINALA:
    0. galerija (6 slik, med njimi slika s kupci) + izbira barve (crna / vijolicna) + paketi z vlozki - pri nas galerija 6 (slika s kupci lokalizirana: 120.000+, brez Nr. 1) + kartice ponud
-   1. uvod v buyboxu: "Schmerzen, Verspannungen, Stress - aber kein Platz fur eine eigene Sauna?" + 5 prednosti s kljukicami + 4 kratki videi - pri nas slika levo (vijolicna deka), besedilo + 5 prednosti z ikonami desno; 4 videi se niso prevedeni (vzgani nemski podnapisi ves cas + logotip na deki, vir 270p)
+   1. uvod v buyboxu: "Schmerzen, Verspannungen, Stress - aber kein Platz fur eine eigene Sauna?" + 5 prednosti s kljukicami + 4 kratki videi - pri nas slika levo (vijolicna deka), besedilo + 5 prednosti z ikonami desno; pod tem video kupkinje (1. video originala: nemski podnapisi prekriti z neprosojnim pasom + HR besedilo, kadri z logotipom tuje znamke na deki/torbi izrezani - ostane 23 s) + citat; IZPUSCENI: 2. video (oglasuje vlozek - brisaco, ki je ne prodajamo), 3. video (logotip tuje znamke na deki/torbi skoraj v vsakem kadru - po izrezu manj kot 6 s), 4. video (priporocilo resnicne zdravnice za tujo znamko)
    2. "Wie ein Spa, aber in der Privatsphare deines Zuhauses" - video 16:9 + besedilo - pri nas video desno, besedilo levo (kadri z logotipom in koncna kartica izrezani)
    3. "Warum Koanna die bessere Wahl ist" - primerjava deka vs sauna kabina (5 vrstic) - pri nas tabela s slikama v glavi
    4. "Wie du ... dein wahres Potenzial entfaltest" - 6 prednosti z ikonami (opustanje, regeneracija, bolecine, kalorije, spanec, razstrupljanje) - pri nas 6 kartic z ikonami originala (3 v vrsti)
@@ -17,7 +17,7 @@
    11. FAQ (12 vprasanj: garancija, mere, uporaba ...) - pri nas FAQ_HR_saunadecke.php; 2-letna garancija izpuscena
    Izpusceno: Black Friday odstevalnik in darilo, Klarna obroki, vlozek (brisaca - je ne prodajamo), ocena in stevilo mnenj originala, "Nr. 1 v Nemciji / 70.000+", tuja znamka.
  * SLIKE: /img/saunadecke/noriks-saunadecke-02-ljubicasta.webp, /img/saunadecke/noriks-saunadecke-kabina.webp, /img/saunadecke/noriks-saunadecke-opustanje-ik.webp, /img/saunadecke/noriks-saunadecke-deka-cista.webp, /img/saunadecke/noriks-saunadecke-upravljac.webp, /img/saunadecke/noriks-saunadecke-torba-cela.webp, /img/saunadecke/noriks-saunadecke-prijenosna.webp, /img/saunadecke/noriks-saunadecke-opustanje.webp, /img/saunadecke/noriks-saunadecke-sjaj.webp
- * VIDEO: /img/saunadecke/noriks-saunadecke-spa.mp4, /img/saunadecke/noriks-saunadecke-toplina.mp4
+ * VIDEO: /img/saunadecke/noriks-saunadecke-kupkinja.mp4, /img/saunadecke/noriks-saunadecke-spa.mp4, /img/saunadecke/noriks-saunadecke-toplina.mp4
  * BARVA ORIGINALA: #2f6b55 (tamno zelena - ozadja slik in poudarki na originalu); svetel ton za --bg #eef4f1, akcent #2f6b55
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
@@ -50,6 +50,17 @@ $sd_svg = function ( $d, $s = 24 ) {
 				<li><span class="wssd__li"><?php echo $sd_svg( $sd_ik['kap'], 20 ); ?></span><div><strong>Znojite se kao u pravoj sauni</strong> – a glava vam ostaje vani.</div></li>
 				<li><span class="wssd__li"><?php echo $sd_svg( $sd_ik['dom'], 20 ); ?></span><div><strong>Luksuzni spa kod kuće</strong> – samo se uvucite i opustite.</div></li>
 			</ul>
+		</div>
+	</div>
+	<div class="wssd__v">
+		<div class="wssd__ugc">
+			<div class="wssd__ugcv"><video autoplay muted loop playsinline webkit-playsinline preload="metadata" poster="<?php echo esc_url( $sd_u . 'noriks-saunadecke-kupkinja.jpg' ); ?>" aria-label="Kupkinja pokazuje kako koristi NORIKS infracrvenu sauna deku kod kuće"><source src="<?php echo esc_url( $sd_u . 'noriks-saunadecke-kupkinja.mp4' ); ?>" type="video/mp4"></video></div>
+			<div class="wssd__ugct">
+				<div class="wssd__kicker">ISKUSTVO KUPKINJE</div>
+				<p class="wssd__q">„Prije sam stotine eura trošila na spa i masaže. Sad ublažavam bolove i napetost udobno od kuće.“</p>
+				<p class="wssd__p">Samo je raširite, uvucite se i namjestite temperaturu – infracrvena toplina prodire duboko u tkivo, ublažava bolne zglobove i opušta napete mišiće.</p>
+				<p class="wssd__z">Nakon samo 30 minuta – lakše i pokretljivije.</p>
+			</div>
 		</div>
 	</div>
 </section>
@@ -220,6 +231,9 @@ $sd_svg = function ( $d, $s = 24 ) {
 .wssd__kt strong{display:block;font-size:18px;color:#111a16;margin-bottom:6px}
 .wssd__kt p{margin:0;font-size:15px;line-height:1.5;color:#4a5751}
 .wssd__media--169{aspect-ratio:16/9;background:#000}
+.wssd__ugc{display:grid;grid-template-columns:300px minmax(0,1fr);gap:48px;align-items:center;margin-top:48px;background:#fff;border-radius:18px;padding:28px;box-shadow:0 8px 24px rgba(30,70,55,.10)}
+.wssd__ugcv{border-radius:14px;overflow:hidden;aspect-ratio:9/16;background:#000}.wssd__ugcv video{width:100%;height:100%;object-fit:cover;display:block}
+.wssd__q{font-size:clamp(20px,2.2vw,26px);font-weight:800;font-style:italic;line-height:1.35;color:#111a16;margin:0 0 16px}
 .wssd__zc{display:table;margin:26px auto 0}
 .wssd__cmp{margin-top:28px;background:#fff;border-radius:18px;box-shadow:0 8px 24px rgba(30,70,55,.10);overflow:hidden}
 .wssd__cmp table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}
@@ -247,7 +261,9 @@ $sd_svg = function ( $d, $s = 24 ) {
 .wssd__da,.wssd__ne{margin-right:8px;width:20px;height:20px}
 .wssd__s{padding:48px 0}
 .wssd__dva{grid-template-columns:minmax(0,1fr);gap:26px}.wssd__dva--rev>.wssd__media{order:0}
-.wssd__g3.wssd__kar{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding:4px 2px 14px;-webkit-overflow-scrolling:touch}
+.wssd__g3.wssd__kar{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding:4px 2px 4px;background:transparent;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.wssd__g3.wssd__kar::-webkit-scrollbar{display:none}
+.wssd__ugc{grid-template-columns:minmax(0,1fr);gap:22px;padding:18px;margin-top:32px}.wssd__ugcv{max-width:320px;width:100%;margin:0 auto}
 .wssd__kar>.wssd__k{flex:0 0 80%;scroll-snap-align:start}
 }
 @media (max-width:767px){.wssd__v{padding:0 16px}}
