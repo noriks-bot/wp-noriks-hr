@@ -1150,6 +1150,10 @@ if ( noriks_is_type( 'metulje' ) ) {
     include $noriks_pb_dir . 'why-metulje.php';
 }
 
+if ( noriks_is_type( 'valuables' ) ) {
+    include $noriks_pb_dir . 'why-valuables.php';
+}
+
 if ( noriks_is_type( 'warming' ) ) {
     include $noriks_pb_dir . 'why-warming.php';
 }
