@@ -289,7 +289,7 @@ $cu_svg = function ( $d, $s = 24 ) {
 .wscu__g3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:26px;align-items:stretch}
 .wscu__r{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 8px 24px rgba(150,60,20,.10);display:flex;flex-direction:column;transition:transform .2s}
 .wscu__r:hover{transform:translateY(-3px)}
-.wscu__rm{aspect-ratio:4/3}.wscu__rm img{width:100%;height:100%;object-fit:cover;display:block}
+.wscu__rm{aspect-ratio:4/3;position:relative;overflow:hidden;flex:0 0 auto}.wscu__rm img{position:absolute;inset:0;width:100%!important;height:100%!important;max-width:none;object-fit:cover;display:block}
 .wscu__rt{padding:20px 24px 22px;display:flex;flex-direction:column;flex:1}
 .wscu__zv{color:#e0a33c;letter-spacing:2px;font-size:17px;margin-bottom:6px}
 .wscu__rt p{margin:0 0 14px;font-size:15.5px;line-height:1.55;color:#33383f;flex:1}
