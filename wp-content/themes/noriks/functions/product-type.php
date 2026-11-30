@@ -50,6 +50,7 @@ function noriks_product_type_map() : array {
     'calmpulse' => array( 'orto-calmpulse' ),
     'metulje' => array( 'orto-metulje' ),
     'valuables' => array( 'orto-valuables' ),
+    'ioniser' => array( 'orto-ioniser' ),
     'trousers' => array( 'orto-trousers' ),
     'warming' => array( 'orto-warming' ),
     'cozymat' => array( 'orto-cozymat' ),
