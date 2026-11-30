@@ -254,6 +254,10 @@ if ( ! function_exists( 'noriks_size_chart_once' ) ) {
             return;
         }
         // NORIKS ComfortJeans: XXS–XXL po opsegu struka i bokova + mjere hlaca, duljina 26–36 po visini (z originala).
+        if ( function_exists( 'noriks_is_type' ) && noriks_is_type( 'trousers' ) ) {
+            get_template_part( 'template_parts/size-chart-trousers' );
+            return;
+        }
         if ( function_exists( 'noriks_is_type' ) && noriks_is_type( 'comfortjeans' ) ) {
             get_template_part( 'template_parts/size-chart-comfortjeans' );
             return;

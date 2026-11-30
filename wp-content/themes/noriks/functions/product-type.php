@@ -50,6 +50,7 @@ function noriks_product_type_map() : array {
     'calmpulse' => array( 'orto-calmpulse' ),
     'metulje' => array( 'orto-metulje' ),
     'valuables' => array( 'orto-valuables' ),
+    'trousers' => array( 'orto-trousers' ),
     'warming' => array( 'orto-warming' ),
     'cozymat' => array( 'orto-cozymat' ),
     'bidet' => array( 'orto-bidet' ),
@@ -1785,6 +1786,35 @@ if ( ! function_exists( 'noriks_travelbag_sizes' ) ) {
         return array(
             array( 'Classic', '51 × 23 × 32 cm', 'u ruci ili preko ramena', 'Za brza putovanja i putnike u pokretu – lagana, praktična i elegantna. Ravno dno, bez kotačića.' ),
             array( 'Roller',  '51 × 23 × 32 cm', 'na kotačićima, u ruci ili preko ramena', 'Odvojiva ručka i kotačići skidaju se u nekoliko sekundi – torba na kotačićima kad vam treba, putna torba kad ne treba.' ),
+        );
+    }
+}
+
+if ( ! function_exists( 'noriks_trousers_sizes' ) ) {
+    /** NORIKS zimske hlace s flis podstavom: velicina (EU), opseg struka (cm), polovica bokova hlaca polozeno (cm), sirina bedra polozeno (cm).
+     *  1:1 s tablice velicin originala (UK/US velicine pretvorjene v EU, inci v cm). */
+    function noriks_trousers_sizes() {
+        return array(
+            array( 'XXS - 34 do 36', '66 – 69 cm', '47 cm', '21 cm' ),
+            array( 'XS - 36 do 38',  '71 – 74 cm', '50 cm', '22 cm' ),
+            array( 'S - 38 do 40',   '76 – 79 cm', '53 cm', '23 cm' ),
+            array( 'M - 40 do 42',   '81 – 84 cm', '57 cm', '24 cm' ),
+            array( 'L - 42 do 44',   '86 – 89 cm', '59 cm', '25 cm' ),
+            array( 'XL - 44 do 46',  '91 – 94 cm', '62 cm', '26 cm' ),
+            array( 'XXL - 46 do 48', '97 – 102 cm', '65 cm', '27 cm' ),
+            array( 'XXXL - 48 do 50', '104 – 109 cm', '68 cm', '28 cm' ),
+        );
+    }
+}
+
+if ( ! function_exists( 'noriks_trousers_lengths' ) ) {
+    /** NORIKS zimske hlace: duljina unutarnjeg sava (4 duljine originala: Petite 27, Short 30, Regular 32, Tall 34 in). */
+    function noriks_trousers_lengths() {
+        return array(
+            array( 'Petite', '69 cm' ),
+            array( 'Kratka', '76 cm' ),
+            array( 'Standardna', '81 cm' ),
+            array( 'Duga', '86 cm' ),
         );
     }
 }

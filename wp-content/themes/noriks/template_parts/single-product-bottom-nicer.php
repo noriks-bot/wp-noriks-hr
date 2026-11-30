@@ -1154,6 +1154,10 @@ if ( noriks_is_type( 'valuables' ) ) {
     include $noriks_pb_dir . 'why-valuables.php';
 }
 
+if ( noriks_is_type( 'trousers' ) ) {
+    include $noriks_pb_dir . 'why-trousers.php';
+}
+
 if ( noriks_is_type( 'warming' ) ) {
     include $noriks_pb_dir . 'why-warming.php';
 }

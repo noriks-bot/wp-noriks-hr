@@ -215,7 +215,7 @@ $is_mixed_bundle = noriks_is_mixed_bundle( $current_product_id );
 // Novi izdelki brez lastne veje: Detalji o proizvodu = opis izdelka iz WooCommerce,
 // savjeti za pranje za majice se ne prikazejo (prej je bilo tu besedilo za majice 70 % pamuk).
 $noriks_opis_iz_wc = false;
-foreach ( array( 'slouchsocks', 'cardwallet', 'clickwallet', 'filterless', 'purifier', 'uvlight', 'nvision', 'roadpillow', 'periodbelt', 'hothug', 'puncher', 'trainer', 'calmpulse', 'metulje', 'valuables', 'warming', 'cozymat', 'bidet', 'survival', 'aparat', 'duoseat', 'mshirt', 'postpartum', 'chewtoy', 'neurosoothe', 'pawfile', 'rollpro', 'novaflow', 'biochips', 'grandpa', 'perfclogs', 'sleekbrush', 'backrelax', 'straw2', 'tank', 'defender', 'lockd', 'boots', 'pillow', 'wallet', 'pawfence', 'boxbag', 'nyslipper', 'kleanpro', 'leggings', 'travelvac', 'corgifit', 'leakbrief', 'tusfilter', 'mamabelt', 'beltfit', 'tactical', 'ratchet', 'twisthook', 'lumiwand', 'topper', 'brewer', 'runshort', 'comptank', 'spotminder', 'spotpro', 'busyboard', 'capri', 'supreme', 'skinlift', 'gripsocks', 'bodysculpt', 'sconces', 'woodsalve', 'sweeper', 'straw', 'adapter', 'sheer', 'kneewrap', 'elowen', 'emsbunion', 'seamthong', 'slipshort', 'dryseam', 'kneesleeve', 'shiftclog', 'leash', 'titancrep', 'diskret', 'neckgrip', 'steampro', 'tradesman', 'freshseal', 'zipcomp', 'webshot', 'gelcushion', 'noiron', 'sunstep', 'aircircle', 'widebeam', 'wakeband', 'wakealarm', 'earcalm', 'seatsleep', 'sculptleg', 'vinocool', 'mamafit', 'shapeshorts', 'alpakacrew', 'odorpro', 'gelsit', 'struja', 'calm', 'shapetank', 'classics', 'flops', 'destapacan', 'tacpro', 'ondersteun', 'insoles', 'glasspro', 'calendar', 'viinia', 'birdie', 'acryliques', 'midnight', 'gordura', 'womens', 'draps', 'retrobox', 'devotions', 'ritual', 'corrector', 'salon', 'faith', 'travel' ) as $noriks_t ) {
+foreach ( array( 'slouchsocks', 'cardwallet', 'clickwallet', 'filterless', 'purifier', 'uvlight', 'nvision', 'roadpillow', 'periodbelt', 'hothug', 'puncher', 'trainer', 'calmpulse', 'metulje', 'valuables', 'trousers', 'warming', 'cozymat', 'bidet', 'survival', 'aparat', 'duoseat', 'mshirt', 'postpartum', 'chewtoy', 'neurosoothe', 'pawfile', 'rollpro', 'novaflow', 'biochips', 'grandpa', 'perfclogs', 'sleekbrush', 'backrelax', 'straw2', 'tank', 'defender', 'lockd', 'boots', 'pillow', 'wallet', 'pawfence', 'boxbag', 'nyslipper', 'kleanpro', 'leggings', 'travelvac', 'corgifit', 'leakbrief', 'tusfilter', 'mamabelt', 'beltfit', 'tactical', 'ratchet', 'twisthook', 'lumiwand', 'topper', 'brewer', 'runshort', 'comptank', 'spotminder', 'spotpro', 'busyboard', 'capri', 'supreme', 'skinlift', 'gripsocks', 'bodysculpt', 'sconces', 'woodsalve', 'sweeper', 'straw', 'adapter', 'sheer', 'kneewrap', 'elowen', 'emsbunion', 'seamthong', 'slipshort', 'dryseam', 'kneesleeve', 'shiftclog', 'leash', 'titancrep', 'diskret', 'neckgrip', 'steampro', 'tradesman', 'freshseal', 'zipcomp', 'webshot', 'gelcushion', 'noiron', 'sunstep', 'aircircle', 'widebeam', 'wakeband', 'wakealarm', 'earcalm', 'seatsleep', 'sculptleg', 'vinocool', 'mamafit', 'shapeshorts', 'alpakacrew', 'odorpro', 'gelsit', 'struja', 'calm', 'shapetank', 'classics', 'flops', 'destapacan', 'tacpro', 'ondersteun', 'insoles', 'glasspro', 'calendar', 'viinia', 'birdie', 'acryliques', 'midnight', 'gordura', 'womens', 'draps', 'retrobox', 'devotions', 'ritual', 'corrector', 'salon', 'faith', 'travel' ) as $noriks_t ) {
     if ( noriks_is_type( $noriks_t, $current_product_id ) ) { $noriks_opis_iz_wc = true; break; }
 }
 
@@ -2293,6 +2293,58 @@ if( !$is_boxers && !$is_carape && ! noriks_is_type( 'cloath', $current_product_i
             </table>
             </div>
             <p style="margin:14px 0 0;line-height:1.6;">Pravila za ručnu prtljagu razlikuju se od kompanije do kompanije – prije leta provjerite dopuštene dimenzije. Ako vam model ne odgovara, imate 30 dana za povrat ili zamjenu.</p>
+          </div>
+
+        <?php elseif( noriks_is_type( 'trousers', $current_product_id ) ): ?>
+
+          <div class="noriks-size">
+            <p style="margin:0 0 14px;line-height:1.6;"><strong>Naručite svoju uobičajenu veličinu struka</strong> – hlače odgovaraju veličini i lagano se rastežu. Veću veličinu uzmite samo ako želite širi kroj ili sloj ispod.</p>
+            <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;">
+            <table style="width:100%;border-collapse:collapse;font-size:14px;">
+              <thead>
+                <tr style="background:#1c2a3e;color:#fff;">
+                  <th style="padding:9px 8px;text-align:left;">Veličina</th>
+                  <th style="padding:9px 8px;text-align:left;">Opseg struka</th>
+                  <th style="padding:9px 8px;text-align:left;">½ bokova (položeno)</th>
+                  <th style="padding:9px 8px;text-align:left;">Širina bedra</th>
+                </tr>
+              </thead>
+              <tbody>
+                <?php
+                foreach ( noriks_trousers_sizes() as $i => $r ) :
+                  $bg = ( $i % 2 ) ? '#eef1f6' : '#fff'; ?>
+                  <tr style="background:<?php echo $bg; ?>;border-bottom:1px solid #eee;">
+                    <td style="padding:9px 8px;font-weight:700;white-space:nowrap;"><?php echo esc_html( $r[0] ); ?></td>
+                    <td style="padding:9px 8px;white-space:nowrap;"><?php echo esc_html( $r[1] ); ?></td>
+                    <td style="padding:9px 8px;white-space:nowrap;"><?php echo esc_html( $r[2] ); ?></td>
+                    <td style="padding:9px 8px;white-space:nowrap;"><?php echo esc_html( $r[3] ); ?></td>
+                  </tr>
+                <?php endforeach; ?>
+              </tbody>
+            </table>
+            </div>
+            <p style="margin:18px 0 10px;line-height:1.6;"><strong>Duljina nogavice</strong> (unutarnji šav):</p>
+            <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;">
+            <table style="width:100%;border-collapse:collapse;font-size:14px;">
+              <thead>
+                <tr style="background:#1c2a3e;color:#fff;">
+                  <th style="padding:9px 8px;text-align:left;">Duljina</th>
+                  <th style="padding:9px 8px;text-align:left;">Unutarnji šav</th>
+                </tr>
+              </thead>
+              <tbody>
+                <?php
+                foreach ( noriks_trousers_lengths() as $i => $r ) :
+                  $bg = ( $i % 2 ) ? '#eef1f6' : '#fff'; ?>
+                  <tr style="background:<?php echo $bg; ?>;border-bottom:1px solid #eee;">
+                    <td style="padding:9px 8px;font-weight:700;white-space:nowrap;"><?php echo esc_html( $r[0] ); ?></td>
+                    <td style="padding:9px 8px;white-space:nowrap;"><?php echo esc_html( $r[1] ); ?></td>
+                  </tr>
+                <?php endforeach; ?>
+              </tbody>
+            </table>
+            </div>
+            <p style="margin:14px 0 0;line-height:1.6;">Manšeta s elastikom uvlači se u čizme, ravna nogavica ide preko njih. Ako vam veličina ne odgovara, imate 30 dana za povrat ili zamjenu.</p>
           </div>
 
         <?php elseif( noriks_is_type( 'comfortjeans', $current_product_id ) ): ?>
