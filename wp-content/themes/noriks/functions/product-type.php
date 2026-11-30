@@ -44,6 +44,7 @@ function noriks_product_type_map() : array {
     'purifier' => array( 'orto-purifier' ),
     'uvlight' => array( 'orto-uvlight' ),
     'periodbelt' => array( 'orto-periodbelt' ),
+    'saunadecke' => array( 'orto-saunadecke' ),
     'hothug' => array( 'orto-hothug' ),
     'puncher' => array( 'orto-puncher' ),
     'trainer' => array( 'orto-trainer' ),
