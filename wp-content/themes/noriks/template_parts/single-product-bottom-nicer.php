@@ -1162,6 +1162,10 @@ if ( noriks_is_type( 'ioniser' ) ) {
     include $noriks_pb_dir . 'why-ioniser.php';
 }
 
+if ( noriks_is_type( 'cushion' ) ) {
+    include $noriks_pb_dir . 'why-cushion.php';
+}
+
 if ( noriks_is_type( 'warming' ) ) {
     include $noriks_pb_dir . 'why-warming.php';
 }
