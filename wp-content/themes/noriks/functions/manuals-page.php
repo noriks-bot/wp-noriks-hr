@@ -165,6 +165,18 @@ function noriks_manuals_list() {
             'title' => 'NORIKS WineCooler — hladnjak za vino s nalijevačem',
             'sub'   => 'Štapić od nehrđajućeg čelika koji hladi bocu iznutra i nalijeva bez kapanja.',
         ),
+        array(
+            'file'  => 'noriks-shiftclog.pdf',
+            'sku'   => 'NORIKS-CLOGS',
+            'title' => 'NORIKS ShiftClog — radne klompe s mekanim đonom',
+            'sub'   => 'Debeli mekani đon, jastučenje pete i gazište protiv klizanja za cijeli dan na nogama.',
+        ),
+        array(
+            'file'  => 'noriks-shapeshorts.pdf',
+            'sku'   => 'NORIKS-SHORTS-2',
+            'title' => 'NORIKS ShapeShorts — muške kompresijske hlačice visokog struka',
+            'sub'   => 'Ciljana kompresija na struku i trbuhu, visoki struk s ojačanjima i bešavna tkanina.',
+        ),
     );
 }
 

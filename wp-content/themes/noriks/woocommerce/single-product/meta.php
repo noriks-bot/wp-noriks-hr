@@ -3500,6 +3500,8 @@ Bez papirologije, bez stresa – riješimo u par klikova. </p>
         'snug' => array( 'noriks-snug.pdf', 'NORIKS Snug — jastuk za cijelo tijelo u obliku slova S' ),
         'hyd' => array( 'noriks-hyd.pdf', 'NORIKS HYD — boca za vodikovu vodu s PEM elektrolizom' ),
         'winecooler' => array( 'noriks-winecooler.pdf', 'NORIKS WineCooler — hladnjak za vino s nalijevačem' ),
+        'shiftclog' => array( 'noriks-shiftclog.pdf', 'NORIKS ShiftClog — radne klompe s mekanim đonom' ),
+        'shapeshorts' => array( 'noriks-shapeshorts.pdf', 'NORIKS ShapeShorts — muške kompresijske hlačice visokog struka' ),
     );
     $noriks_manual = null;
     if ( function_exists('noriks_is_type') ) {
