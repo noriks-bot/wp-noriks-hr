@@ -136,6 +136,12 @@ function noriks_manuals_list() {
             'sub'   => 'Za spavanje na boku: drži koljena i bokove u liniji, s podesivom trakom koja ga drži na mjestu cijelu noć.',
         ),
         array(
+            'file'  => 'noriks-kneeheat.pdf',
+            'sku'   => 'NORIKS-KNEEHEAT',
+            'title' => 'NORIKS KneeHeat — grijanje, kompresija i masaža koljena',
+            'sub'   => 'Tri terapije u jednoj seansi: toplina do 42 °C, zračna kompresija i vibracija 60 Hz. Seansa traje 12 minuta.',
+        ),
+        array(
             'file'  => 'noriks-mamafit.pdf',
             'sku'   => 'NORIKS-SLIM-2',
             'title' => 'NORIKS MamaFit — poslijeporođajne kompresijske gaćice 360°',
