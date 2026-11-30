@@ -239,7 +239,7 @@ $vl_vid = function ( $ime, $alt ) use ( $vl_u ) {
 			<div class="wsvl__st"><div class="wsvl__ring" style="--p:94"><span>94 %</span></div><p>kaže da je postavljanje bilo brže i lakše nego što su očekivali</p></div>
 			<div class="wsvl__st"><div class="wsvl__ring" style="--p:90"><span>90 %</span></div><p>preporučilo bi je prijatelju ili članu obitelji</p></div>
 		</div>
-		<p class="wsvl__nap">*Rezultati se temelje na uzorku od 50 kupaca nakon 60 dana korištenja.</p>
+		<p class="wsvl__nap">*Rezultati se temelje na uzorku od 50 kupaca nakon dva mjeseca korištenja.</p>
 	</div>
 </div></section>
 
