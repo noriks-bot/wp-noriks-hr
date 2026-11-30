@@ -114,7 +114,7 @@ $io_svg = function ( $d, $s = 24 ) {
 				<tbody>
 				<?php
 				foreach ( array(
-					array( 'Bez kemikalija', 1, 0 ),
+					array( 'Bez kemikalija', 1, 1 ),
 					array( 'Tihi rad', 1, 0 ),
 					array( 'Povoljan i štedi energiju', 1, 0 ),
 					array( 'Kompaktan, samo u utičnicu', 1, 0 ),

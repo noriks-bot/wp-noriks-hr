@@ -280,7 +280,7 @@ $tr_kat = array( 'sve' => 'Sve', 'jahanje' => 'Jahanje', 'plivanje' => 'Plivanje
 .wstr__dgv span{display:inline-flex;align-items:center;gap:8px;font-weight:800;letter-spacing:1.2px}
 .wstr__dgv em{font-style:normal;opacity:.85}
 .wstr__dgv--vi{background:#f4efe4;color:#3b3326;margin-top:12px}
-.wstr__dgt{text-align:center;font-size:12px;letter-spacing:1.4px;font-weight:800;color:#2c4566;margin:16px 0 8px}
+.wstr__dgt{text-align:center;font-size:13px;letter-spacing:1.4px;font-weight:800;color:#2c4566;margin:16px 0 8px}
 .wstr__dsl{display:flex;gap:14px;align-items:center;margin:0 16px 10px;border-radius:14px;padding:14px 16px;background:#f5f7fa}
 .wstr__dsl strong{display:block;font-size:15.5px;color:#111b29}
 .wstr__dsl p{margin:3px 0 0;font-size:14px;line-height:1.5;color:#4a5566}
@@ -288,7 +288,7 @@ $tr_kat = array( 'sve' => 'Sve', 'jahanje' => 'Jahanje', 'plivanje' => 'Plivanje
 .wstr__dsi{flex:0 0 44px;height:44px;border-radius:50%;background:#e3e9f2;color:#1c2a3e;display:flex;align-items:center;justify-content:center}
 .wstr__dst{position:relative;text-align:center;margin:14px 16px}
 .wstr__dst::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:2px dashed #9fb0c6}
-.wstr__dst span{position:relative;background:#fff;border:1.5px solid #1c2a3e;border-radius:20px;padding:5px 14px;font-size:12px;font-weight:800;letter-spacing:1.2px;color:#1c2a3e}
+.wstr__dst span{position:relative;background:#fff;border:1.5px solid #1c2a3e;border-radius:20px;padding:5px 14px;font-size:13px;font-weight:800;letter-spacing:1.2px;color:#1c2a3e}
 .wstr__temp{font-size:clamp(48px,6vw,72px);font-weight:900;line-height:1;color:#1c2a3e;margin:4px 0 10px;letter-spacing:-1px}
 .wstr__cit{margin:6px 0 18px;background:#fff;border-radius:16px;padding:22px 24px;box-shadow:0 6px 20px rgba(20,35,60,.08);position:relative}
 .wstr__citi{width:40px;height:40px;border-radius:50%;background:#e3e9f2;color:#1c2a3e;display:inline-flex;align-items:center;justify-content:center;margin-bottom:8px}
@@ -322,7 +322,7 @@ $tr_kat = array( 'sve' => 'Sve', 'jahanje' => 'Jahanje', 'plivanje' => 'Plivanje
 .wstr__ekk:hover{transform:translateY(-3px)}
 .wstr__ekm{aspect-ratio:4/5}.wstr__ekm img{width:100%;height:100%;object-fit:cover;display:block}
 .wstr__ekt{padding:26px 24px;display:flex;flex-direction:column;justify-content:center;background:#1c2a3e;color:#fff}
-.wstr__ekr{display:inline-block;align-self:flex-start;font-size:12px;letter-spacing:1px;text-transform:uppercase;font-weight:800;background:rgba(255,255,255,.12);border-radius:20px;padding:5px 12px;margin-bottom:14px}
+.wstr__ekr{display:inline-block;align-self:flex-start;font-size:13px;letter-spacing:1px;text-transform:uppercase;font-weight:800;background:rgba(255,255,255,.12);border-radius:20px;padding:5px 12px;margin-bottom:14px}
 .wstr__ekt p{margin:0;font-size:16px;line-height:1.6;font-style:italic}
 .wstr__tw{overflow-x:auto;margin-top:22px;border-radius:16px;box-shadow:0 10px 30px rgba(20,35,60,.10)}
 .wstr__t{width:100%;border-collapse:collapse;background:#fff;font-size:15px}
@@ -343,7 +343,7 @@ $tr_kat = array( 'sve' => 'Sve', 'jahanje' => 'Jahanje', 'plivanje' => 'Plivanje
 .wstr__pus{display:none}
 }
 @media (max-width:767px){.wstr__v{padding:0 16px}}
-@media (max-width:600px){.wstr__h2{font-size:25px}.wstr__cinj,.wstr__stat{gap:8px}.wstr__cinj>div,.wstr__stat>div{padding:14px 6px}.wstr__cinj strong,.wstr__stat strong{font-size:17px}.wstr__cinj small,.wstr__stat small{font-size:12px}
+@media (max-width:600px){.wstr__h2{font-size:25px}.wstr__cinj,.wstr__stat{gap:8px}.wstr__cinj>div,.wstr__stat>div{padding:14px 6px}.wstr__cinj strong,.wstr__stat strong{font-size:17px}.wstr__cinj small,.wstr__stat small{font-size:13px}
 .wstr__ekk{grid-template-columns:1fr}.wstr__ekm{aspect-ratio:4/3}
 .wstr__t{font-size:13px}.wstr__t th,.wstr__t td{padding:11px 8px}.wstr__dsl{margin:0 10px 10px;padding:12px}.wstr__dsi{display:none}}
 </style>
