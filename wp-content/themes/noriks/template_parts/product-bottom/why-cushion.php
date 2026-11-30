@@ -11,7 +11,7 @@
    5. "Why Your Body Stops Hurting After Mile One" - 6 lastnosti z ikonami okoli slike jastuka - pri nas sredina: 3 kartice levo, slika, 3 kartice desno
    6. "Built by a Rider. For Riders" - besedilo + slika (motorist s paketom) - pri nas slika desno, besedilo levo (cik-cak)
    7. "Fits Any Bike. Any Seat." - besedilo + kolaz 6 vrst motorjev - pri nas slika levo, besedilo desno
-   8. "Our Guaranteed Difference" - besedilo + primerjava S jastukom / BEZ jastuka - pri nas slika desno, besedilo levo
+   8. "Our Guaranteed Difference" - besedilo + grafika S jastukom / BEZ jastuka (dve fotografiji s kljukicami in krizci) - pri nas grafika desno, besedilo + dva seznama levo
    9. "Look At How Others Are Loving Their Seat" - karusel 7 mnenj s fotografijo - pri nas 6 kartic s fotografijo (3 x 2)
   10. FAQ (7 vprasanj) - pri nas FAQ_HR_cushion.php (Informacije o proizvodu); 60-dnevno jamstvo -> NORIKS pogoji (30 dana)
    Izpusceno: "See Holie Rise 2 in action" (video drugega izdelka - budilka), opozorilo o ponaredkih, izbirnik znamke/modela motorja, tuja znamka in tuje stevilke kupcev.
