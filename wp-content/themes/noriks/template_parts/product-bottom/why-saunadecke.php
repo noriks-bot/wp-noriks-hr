@@ -6,7 +6,7 @@
    0. galerija (6 slik) + izbira barve (crna / vijolicna) + paketi z vlozki + "Was sie so besonders macht" - pri nas galerija + kartice ponud, posebnosti v opisu
    1. uvod v buyboxu: "Schmerzen, Verspannungen, Stress - aber kein Platz fur eine eigene Sauna?" + 5 prednosti s kljukicami + 4 kratki videi - pri nas slika levo (vijolicna deka), besedilo + 5 prednosti z ikonami desno; videi izpusceni (vzgani nemski podnapisi in tuja znamka na deki v vseh kadrih)
    2. "Deshalb entscheiden sich Athleten & Gesundheits-Experten" - 6 priporocil resnicnih oseb z imeni in fotografijami - IZPUSCENO (resnicne osebe priporocajo tujo znamko, ne NORIKS)
-   3. "Was ist im Lieferumfang enthalten?" - 3 kartice s sliko (deka / upravljalnik / torba) - pri nas 3 kartice s sliko v vrsti
+   3. "Was ist im Lieferumfang enthalten?" - 3 kartice s sliko (deka / upravljalnik / torba) - pri nas 3 kartice s sliko v vrsti (mobil: karusel scroll-snap, kot karusel originala na mobilcu)
    4. "Eine Decke, viele Vorteile" - 3 bloki slika + besedilo (prenosna / od napetosti do sprostitve / sijaj kot po spa dnevu) - pri nas 3 bloki cik-cak
    5. "Kein Grund fur Zweifel. Infrarot ist wissenschaftlich erwiesen." - animacija toplote v misicah + besedilo - pri nas video (animacija) levo, besedilo desno
    6. mnenja kupcev (widget) - pri nas mnenja v reviews.php
@@ -56,7 +56,7 @@ $sd_svg = function ( $d, $s = 24 ) {
 	<div class="wssd__v">
 		<div class="wssd__kicker wssd__c">U PAKETU</div>
 		<h2 class="wssd__h2 wssd__c">Što dobivate uz <em>NORIKS sauna deku?</em></h2>
-		<div class="wssd__g3">
+		<div class="wssd__g3 wssd__kar">
 			<div class="wssd__k"><div class="wssd__km"><img src="<?php echo esc_url( $sd_u . 'noriks-saunadecke-deka.webp' ); ?>" alt="Složena NORIKS infracrvena sauna deka" loading="eager" decoding="async"></div><div class="wssd__kt"><strong>Sauna deka</strong><p>Infracrvena deka od kvalitetne PU kože, vodootporna i laka za čišćenje.</p></div></div>
 			<div class="wssd__k"><div class="wssd__km"><img src="<?php echo esc_url( $sd_u . 'noriks-saunadecke-upravljac.webp' ); ?>" alt="Upravljač NORIKS sauna deke s razinom i vremenom" loading="eager" decoding="async"></div><div class="wssd__kt"><strong>Upravljač</strong><p>6 razina topline i tajmer do 60 minuta – sve jednim dodirom.</p></div></div>
 			<div class="wssd__k"><div class="wssd__km"><img src="<?php echo esc_url( $sd_u . 'noriks-saunadecke-torba.webp' ); ?>" alt="Torba za nošenje NORIKS sauna deke" loading="eager" decoding="async"></div><div class="wssd__kt"><strong>Torba za nošenje</strong><p>Za spremanje kod kuće i za put – deka uvijek ide s vama.</p></div></div>
@@ -155,7 +155,8 @@ $sd_svg = function ( $d, $s = 24 ) {
 @media (max-width:860px){
 .wssd__s{padding:48px 0}
 .wssd__dva{grid-template-columns:minmax(0,1fr);gap:26px}.wssd__dva--rev>.wssd__media{order:0}
-.wssd__g3{grid-template-columns:1fr}
+.wssd__g3.wssd__kar{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding:4px 2px 14px;-webkit-overflow-scrolling:touch}
+.wssd__kar>.wssd__k{flex:0 0 80%;scroll-snap-align:start}
 }
 @media (max-width:767px){.wssd__v{padding:0 16px}}
 @media (max-width:600px){.wssd__h2{font-size:25px}}
