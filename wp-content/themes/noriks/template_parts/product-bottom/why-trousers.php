@@ -340,7 +340,7 @@ $tr_kat = array( 'sve' => 'Sve', 'jahanje' => 'Jahanje', 'plivanje' => 'Plivanje
 .wstr__dva,.wstr__dva--tab{grid-template-columns:minmax(0,1fr);gap:26px}.wstr__dva--rev>.wstr__media{order:0}
 .wstr__usp{grid-template-columns:1fr}
 .wstr__kar{grid-auto-columns:86%}
-.wstr__pus--l{left:4px}.wstr__pus--d{right:4px}
+.wstr__pus{display:none}
 }
 @media (max-width:767px){.wstr__v{padding:0 16px}}
 @media (max-width:600px){.wstr__h2{font-size:25px}.wstr__cinj,.wstr__stat{gap:8px}.wstr__cinj>div,.wstr__stat>div{padding:14px 6px}.wstr__cinj strong,.wstr__stat strong{font-size:17px}.wstr__cinj small,.wstr__stat small{font-size:12px}
