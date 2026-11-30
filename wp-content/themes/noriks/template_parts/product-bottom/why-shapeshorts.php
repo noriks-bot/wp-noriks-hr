@@ -1,111 +1,238 @@
 <?php
 /**
- * NORIKS ShapeShorts — why sekcije po natancni strukturi originala (shapermen.in/products/shapermen-high-compression-shorts-v2). Generirano s struk.py.
+ * product-bottom: NORIKS ShapeShorts — moške kompresijske hlačke visokega pasu (orto-shapeshorts).
  *
- * STRUKTURA ORIGINALA:
-   1. karusel 6 video reelov (kupci in modeli v hlacicah, pod oblacili) - pri nas karusel 3 videov z originala (prvih 15 s, brez napisov in vodnega znaka); 2 videa s tujimi napisi in znamko (Ft. Shapermen, Comment Fit) izpuscena, 6. je spodaj kot video cez celo sirino
-   2. tekoci trak 4 prednosti (Comfort All Day, Invisible Under Clothes, Confidence Boosting Fit, Easy Care Materials) - pri nas trak 4 prednosti z ikonami (tekoci trakovi prepovedani)
-   3. slika levo (moski v hlacah, pod njimi hlacice), besedilo desno + 3 kljukice - pri nas enako
-   4. 4 ikone v vrsti (udobje, oblika pod oblacili, prozracna tkanina, nevidna potpora) - pri nas 4 kartice z ikonami
-   5. drsni trak 4 slik izdelka z napisi (Transform Your Look) - pri nas karusel 4 slik, napisi lokalizirani v HR
-   6. besedilo na sredini brez slike (Transform Your Confidence) - pri nas besedilo ob sliki (bele hlacice), da ima sekcija vizual
-   7. Join the Growing Community + 4 odstotki iz anket (96/93/79/89 %) - pri nas 4 kartice z ikonami brez tujih odstotkov in anket
-   8. slika desno (moski z racunalnikom), besedilo levo + 3 kljukice - pri nas slika desno (cik-cak)
-   9. 4 ikone (dostava po Indiji, podpora 24/7, kakovost, vracila) - pri nas trak 4 NORIKS pogojev z ikonami
-   10. primerjalna tabela Shapermen / Others (5 vrstic) - pri nas tabela NORIKS ShapeShorts / Ostale (iste vrstice), slika izdelka namesto tujega logotipa
-   11. What Our Customers Say 4.8/5 + 3 mnenja v vrsti - pri nas 3 kartice mnenj z zvezdicami (prevedena, hrvaska imena)
-   12. ponovljen tekoci trak prednosti (enak kot 2) - IZPUSCENO, ista vsebina kot 2
-   13. slika (vlece pas hlacic) + 4 kljucne lastnosti - pri nas slika levo + 4 lastnosti s kljukicami
-   14. FAQ 5 vprasanj (harmonika) - pri nas slika desno + 5 vprasanj z odgovori
-   15. video cez celo sirino (model v hlacicah) - pri nas isti video cez celo sirino
- * BARVA ORIGINALA: #f3d94f (rumena akcentna barva originala (zvezdice, oznake popusta #f3d94f) na crno-beli strani); svetel ton za --bg #fdf9e3, akcent #83752b
+ * 30.11.2026 (Jože, vrstica 13): opisni bloki zamenjani z novimi sekcijami po zgledu
+ * (NORIKS-shapeshorts-za-programerja: sekcije-HR.html + sekcije.css, razredi fis-*, isti sistem kot why-shiftclog.php).
+ * Vrstni red: 4 razlogi -> video hero -> kompresija + 3 videi -> uz svaku odjeću (3 videi)
+ * -> 4 podrobnosti (ikone) -> nega (video) -> paket 3 kosov (slika + cena).
+ * Odstranjeno: videi z dobaviteljeve strani (ne pravi kupci), 120.000 kupcev, primerjalna tabela, prevedena mnenja.
+ * Izbira paketa, zavihki, ocene in FAQ ostanejo (reviews.php / auto_reviews).
+ * Videi, ikone in slika paketa: img/shapeshorts/.
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
+$nss = get_template_directory_uri() . '/img/shapeshorts/';
 ?>
-<div class="wsshapeshorts">
-<section class="wsshapeshorts__s wsshapeshorts__s--bg"><div class="wsshapeshorts__v"><div class="wsshapeshorts__kicker wsshapeshorts__c">U stvarnom životu</div><h2 class="wsshapeshorts__h2 wsshapeshorts__c">Pogledajte ih <em>na muškarcima poput vas</em></h2><p class="wsshapeshorts__p wsshapeshorts__c">Muškarci različitih građa pokazuju kako ShapeShorts izgledaju ispod košulje, polo majice i traperica. Bez filtera, bez retuša – samo ravniji trbuh i uredniji kroj odjeće.</p><p class="wsshapeshorts__p wsshapeshorts__c">Pogledajte kako visoki struk drži trbuh i kako hlačice ostaju na mjestu dok se krećete, sjedite i stojite.</p><div class="wsshapeshorts__grid wsshapeshorts__g3 wsshapeshorts__kar"><div class="wsshapeshorts__k"><div class="wsshapeshorts__km wsshapeshorts__km--v"><video src="<?php echo esc_url( get_template_directory_uri() . '/img/shapeshorts/noriks-shapeshorts-video-1.mp4' ); ?>" autoplay muted loop playsinline preload="metadata"></video></div></div><div class="wsshapeshorts__k"><div class="wsshapeshorts__km wsshapeshorts__km--v"><video src="<?php echo esc_url( get_template_directory_uri() . '/img/shapeshorts/noriks-shapeshorts-video-2.mp4' ); ?>" autoplay muted loop playsinline preload="metadata"></video></div></div><div class="wsshapeshorts__k"><div class="wsshapeshorts__km wsshapeshorts__km--v"><video src="<?php echo esc_url( get_template_directory_uri() . '/img/shapeshorts/noriks-shapeshorts-video-3.mp4' ); ?>" autoplay muted loop playsinline preload="metadata"></video></div></div></div><p class="wsshapeshorts__zak">Ista odjeća – sasvim drugačiji izgled.</p></div></section>
-<section class="wsshapeshorts__s wsshapeshorts__traka"><div class="wsshapeshorts__v wsshapeshorts__tmreza"><div class="wsshapeshorts__tk"><span class="wsshapeshorts__ti"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="5.5"/><path d="M8.6 13.4L7 21l5-2.6 5 2.6-1.6-7.6"/></svg></span><div class="wsshapeshorts__tt"><strong>Udobne cijeli dan</strong><span>od jutra do večeri</span></div></div><div class="wsshapeshorts__tk"><span class="wsshapeshorts__ti"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M7.8 12.3l2.8 2.8 5.6-5.8"/></svg></span><div class="wsshapeshorts__tt"><strong>Nevidljive ispod odjeće</strong><span>bez tragova i rubova</span></div></div><div class="wsshapeshorts__tk"><span class="wsshapeshorts__ti"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M8.6 12.2l2.4 2.4 4.4-4.6"/></svg></span><div class="wsshapeshorts__tt"><strong>Bolji izgled</strong><span>ravniji trbuh, uredniji kroj</span></div></div><div class="wsshapeshorts__tk"><span class="wsshapeshorts__ti"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h11a3 3 0 1 0-3-3"/><path d="M3 12h15a3 3 0 1 1-3 3"/><path d="M3 16h7"/></svg></span><div class="wsshapeshorts__tt"><strong>Lako održavanje</strong><span>pranje u perilici</span></div></div></div></section>
-<section class="wsshapeshorts__s wsshapeshorts__s--bg"><div class="wsshapeshorts__v wsshapeshorts__dva"><div class="wsshapeshorts__media"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/shapeshorts/noriks-shapeshorts-najbolja-verzija.webp' ); ?>" alt="Pokažite najbolju verziju sebe" loading="eager" decoding="async"></div><div><div class="wsshapeshorts__kicker">Samopouzdanje u svakoj odjeći</div><h2 class="wsshapeshorts__h2">Pokažite <em>najbolju verziju sebe</em></h2><p class="wsshapeshorts__p">Košulja koja se napinje na trbuhu, majica koja ističe svaki nabor – poznato? NORIKS ShapeShorts su muške kompresijske hlačice visokog struka koje se nose ispod odjeće i daju tijelu glatku, urednu liniju.</p><p class="wsshapeshorts__p">Obucite ih ujutro i zaboravite na njih: drže struk i trbuh, ne vide se ispod traperica ni ispod odijela, a vi u bilo kojoj odjeći izgledate i osjećate se bolje.</p><ul class="wsshapeshorts__kv"><li><em>Oblikuju figuru</em> bez napora</li><li><em>Udobne cijeli dan</em> – od posla do večere</li><li><em>Odmah više samopouzdanja</em> u uskoj odjeći</li></ul><p class="wsshapeshorts__zak">Novi omiljeni komad donjeg rublja – za savršen kroj svake odjeće.</p></div></div></section>
-<section class="wsshapeshorts__s"><div class="wsshapeshorts__v"><div class="wsshapeshorts__kicker wsshapeshorts__c">Zašto ih muškarci nose</div><h2 class="wsshapeshorts__h2 wsshapeshorts__c">Četiri razloga za <em>bolji izgled</em></h2><p class="wsshapeshorts__p wsshapeshorts__c">Sve što trebate od kompresijskih hlačica – udobnost, oblik, prozračnost i diskreciju – u jednom komadu.</p><div class="wsshapeshorts__grid wsshapeshorts__g4"><div class="wsshapeshorts__k wsshapeshorts__k--ik"><div class="wsshapeshorts__kt"><span class="wsshapeshorts__pi"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M8.6 12.2l2.4 2.4 4.4-4.6"/></svg></span><strong>Udobnost cijeli dan</strong><p>Čvrsta, ali nježna kompresija koju nosite od jutra do večeri.</p></div></div><div class="wsshapeshorts__k wsshapeshorts__k--ik"><div class="wsshapeshorts__kt"><span class="wsshapeshorts__pi"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 15.5l12-12 5 5-12 12z"/><path d="M7 12l2 2M9.5 9.5l1.4 1.4M12 7l2 2M14.5 4.5l1.4 1.4"/></svg></span><strong>Oblik ispod odjeće</strong><p>Ravniji trbuh i uredniji kroj košulje, majice i odijela.</p></div></div><div class="wsshapeshorts__k wsshapeshorts__k--ik"><div class="wsshapeshorts__kt"><span class="wsshapeshorts__pi"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h11a3 3 0 1 0-3-3"/><path d="M3 12h15a3 3 0 1 1-3 3"/><path d="M3 16h7"/></svg></span><strong>Prozračna tkanina</strong><p>Zrak prolazi kroz materijal pa vam nije vruće ni ljeti.</p></div></div><div class="wsshapeshorts__k wsshapeshorts__k--ik"><div class="wsshapeshorts__kt"><span class="wsshapeshorts__pi"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20L20 4"/><path d="M15.5 3.5l5 5"/><path d="M6 12.5l1.8 1.8M9 9.5l1.8 1.8M12 6.5l1.8 1.8"/></svg></span><strong>Nevidljiva potpora</strong><p>Bez šavova i rubova koji bi se ocrtavali ispod odjeće.</p></div></div></div></div></section>
-<section class="wsshapeshorts__s wsshapeshorts__s--bg"><div class="wsshapeshorts__v"><div class="wsshapeshorts__kicker wsshapeshorts__c">Detalji</div><h2 class="wsshapeshorts__h2 wsshapeshorts__c">Promijenite izgled, <em>vratite samopouzdanje</em></h2><p class="wsshapeshorts__p wsshapeshorts__c">Visoki struk s ojačanjima, kompresija na trbuhu, bešavna izrada i potpora bedrima – pogledajte detalje koji čine razliku.</p><div class="wsshapeshorts__grid wsshapeshorts__g4 wsshapeshorts__kar"><div class="wsshapeshorts__k"><div class="wsshapeshorts__km"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/shapeshorts/noriks-shapeshorts-kompresija-trbuh.webp' ); ?>" alt="" loading="eager" decoding="async"></div></div><div class="wsshapeshorts__k"><div class="wsshapeshorts__km"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/shapeshorts/noriks-shapeshorts-besavne.webp' ); ?>" alt="" loading="eager" decoding="async"></div></div><div class="wsshapeshorts__k"><div class="wsshapeshorts__km"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/shapeshorts/noriks-shapeshorts-prije-poslije.webp' ); ?>" alt="" loading="eager" decoding="async"></div></div><div class="wsshapeshorts__k"><div class="wsshapeshorts__km"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/shapeshorts/noriks-shapeshorts-detalji.webp' ); ?>" alt="" loading="eager" decoding="async"></div></div></div></div></section>
-<section class="wsshapeshorts__s"><div class="wsshapeshorts__v wsshapeshorts__dva wsshapeshorts__dva--rev"><div class="wsshapeshorts__media"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/shapeshorts/noriks-shapeshorts-bijele.webp' ); ?>" alt="Stil bez muke, samopouzdanje svaki dan" loading="eager" decoding="async"></div><div><div class="wsshapeshorts__kicker">Samopouzdanje bez napora</div><h2 class="wsshapeshorts__h2">Stil bez muke, <em>samopouzdanje svaki dan</em></h2><p class="wsshapeshorts__p">Zamislite da svaki dan izađete iz kuće sigurni da vam figura izgleda dotjerano – u košulji za posao, u majici vikendom ili u odijelu na vjenčanju.</p><p class="wsshapeshorts__p">ShapeShorts vam daju uredan, zategnut izgled koji se osjeća jednako dobro kao što izgleda. Elastična tkanina prati pokrete, a visoki struk ostaje na mjestu i kad sjedite.</p><ul class="wsshapeshorts__kv"><li>Crna i bijela boja – za tamnu i svijetlu odjeću</li><li>Pet veličina, od 64 do 140 cm opsega struka</li></ul><p class="wsshapeshorts__zak">Izgledate dotjerano – i osjećate se tako.</p></div></div></section>
-<section class="wsshapeshorts__s wsshapeshorts__s--bg"><div class="wsshapeshorts__v"><div class="wsshapeshorts__kicker wsshapeshorts__c">Iskustva kupaca</div><h2 class="wsshapeshorts__h2 wsshapeshorts__c">Pridružite se <em>zadovoljnim kupcima</em></h2><p class="wsshapeshorts__p wsshapeshorts__c">Ovo su stvari koje kupci najčešće ističu nakon što ih počnu nositi – i zbog kojih ih nose svaki dan.</p><div class="wsshapeshorts__grid wsshapeshorts__g4"><div class="wsshapeshorts__k wsshapeshorts__k--ik"><div class="wsshapeshorts__kt"><span class="wsshapeshorts__pi"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M8.6 12.2l2.4 2.4 4.4-4.6"/></svg></span><strong>Više samopouzdanja</strong><p>Sigurniji su u sebe u uskoj odjeći već od prvog nošenja.</p></div></div><div class="wsshapeshorts__k wsshapeshorts__k--ik"><div class="wsshapeshorts__kt"><span class="wsshapeshorts__pi"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M7.8 12.3l2.8 2.8 5.6-5.8"/></svg></span><strong>Udobno cijeli dan</strong><p>Bez žuljanja, bez stalnog namještanja i podizanja hlačica.</p></div></div><div class="wsshapeshorts__k wsshapeshorts__k--ik"><div class="wsshapeshorts__kt"><span class="wsshapeshorts__pi"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></span><strong>Bolja linija tijela</strong><p>Uredniji izgled struka i bedara već od prvih dana.</p></div></div><div class="wsshapeshorts__k wsshapeshorts__k--ik"><div class="wsshapeshorts__kt"><span class="wsshapeshorts__pi"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1 3.2 4.5 5.2 4.5 9.6a4.5 4.5 0 0 1-9 0c0-2.2 1-3.6 2.1-4.8.3 1.6 1 2.6 2 3.1C11.4 8.3 11.2 5.6 12 3z"/></svg></span><strong>Prozračna tkanina</strong><p>Manje pregrijavanja i znojenja i u toplim danima.</p></div></div></div></div></section>
-<section class="wsshapeshorts__s"><div class="wsshapeshorts__v wsshapeshorts__dva"><div class="wsshapeshorts__media"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/shapeshorts/noriks-shapeshorts-ispod-kosulje.webp' ); ?>" alt="Samopouzdanje odmah" loading="eager" decoding="async"></div><div><div class="wsshapeshorts__kicker">Odmah vidljiva razlika</div><h2 class="wsshapeshorts__h2">Samopouzdanje <em>odmah</em></h2><p class="wsshapeshorts__p">Tražiti odjeću koja dobro stoji uz trbuh zna biti frustrirajuće. ShapeShorts rješavaju problem ispod odjeće: visoki struk drži trbuh, a vi dobivate glatku liniju bez napora.</p><p class="wsshapeshorts__p">Nosite ih ispod traperica, uredskih hlača ili odijela – nitko neće primijetiti hlačice, samo da vam odjeća bolje stoji.</p><ul class="wsshapeshorts__kv"><li>Bolji oblik i potpora</li><li>Prozračne za udobnost cijeli dan</li><li>Nevidljive ispod bilo koje odjeće</li></ul><p class="wsshapeshorts__zak">Obucite ih ujutro – razliku vidite u ogledalu.</p></div></div></section>
-<section class="wsshapeshorts__s wsshapeshorts__traka wsshapeshorts__s--bg"><div class="wsshapeshorts__v wsshapeshorts__tmreza"><div class="wsshapeshorts__tk"><span class="wsshapeshorts__ti"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5h11v9h-11z"/><path d="M13.5 9.5h4l3 3.2v2.8h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></span><div class="wsshapeshorts__tt"><strong>Besplatna dostava</strong><span>za narudžbe iznad 70 €</span></div></div><div class="wsshapeshorts__tk"><span class="wsshapeshorts__ti"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4.5h4.5"/><path d="M12 8v4l2.6 2"/></svg></span><div class="wsshapeshorts__tt"><strong>30 dana</strong><span>za povrat novca</span></div></div><div class="wsshapeshorts__tk"><span class="wsshapeshorts__ti"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="5.5"/><path d="M8.6 13.4L7 21l5-2.6 5 2.6-1.6-7.6"/></svg></span><div class="wsshapeshorts__tt"><strong>Provjerena kvaliteta</strong><span>120.000 kupaca, ocjena 4,8</span></div></div><div class="wsshapeshorts__tk"><span class="wsshapeshorts__ti"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.5v5M18 9.5v5"/></svg></span><div class="wsshapeshorts__tt"><strong>Plaćanje pouzećem</strong><span>platite kad paket stigne</span></div></div></div></section>
-<section class="wsshapeshorts__s"><div class="wsshapeshorts__v"><div class="wsshapeshorts__kicker wsshapeshorts__c">Usporedba</div><h2 class="wsshapeshorts__h2 wsshapeshorts__c">Zašto smo <em>bolji od ostalih</em></h2><p class="wsshapeshorts__p wsshapeshorts__c">Kompresija tamo gdje treba, prozračna tkanina i kroj koji se ne vidi – usporedite s običnim oblikujućim rubljem.</p><div class="wsshapeshorts__tw"><table class="wsshapeshorts__tab"><thead><tr><th><span></span></th><th><img class="wsshapeshorts__thimg" src="<?php echo esc_url( get_template_directory_uri() . '/img/shapeshorts/noriks-shapeshorts-tri-boje.webp' ); ?>" alt="NORIKS ShapeShorts" loading="eager"><span>NORIKS ShapeShorts</span></th><th><span>Ostali</span></th></tr></thead><tbody><tr><td>Ciljana kompresija</td><td class="wsshapeshorts__da">✓</td><td class="wsshapeshorts__ne">✕</td></tr><tr><td>Prozračna tkanina</td><td class="wsshapeshorts__da">✓</td><td class="wsshapeshorts__ne">✕</td></tr><tr><td>Nevidljive ispod odjeće</td><td class="wsshapeshorts__da">✓</td><td class="wsshapeshorts__ne">✕</td></tr><tr><td>Kroj koji podiže stražnjicu</td><td class="wsshapeshorts__da">✓</td><td class="wsshapeshorts__ne">✕</td></tr><tr><td>Udobne cijeli dan</td><td class="wsshapeshorts__da">✓</td><td class="wsshapeshorts__ne">✕</td></tr></tbody></table></div><p class="wsshapeshorts__zak">Jedne hlačice – a odjeća stoji kao krojena.</p></div></section>
-<section class="wsshapeshorts__s wsshapeshorts__s--bg"><div class="wsshapeshorts__v"><div class="wsshapeshorts__kicker wsshapeshorts__c">Iskustva kupaca</div><h2 class="wsshapeshorts__h2 wsshapeshorts__c">Što kažu <em>naši kupci</em></h2><p class="wsshapeshorts__p wsshapeshorts__c">Prosječna ocjena 4,8 od 5 – evo što kažu muškarci koji ih nose.</p><div class="wsshapeshorts__grid wsshapeshorts__g3"><div class="wsshapeshorts__k"><div class="wsshapeshorts__kt"><span class="wsshapeshorts__zv">★★★★★</span><strong>Napokon oblikujuće rublje za muškarce!</strong><p>Prije sam probao skupe ženske modele, ali ništa nije bilo ovako udobno. Kompresija je čvrsta, ali ne guši, i stvarno ostaje na mjestu cijeli dan.</p><span class="wsshapeshorts__ime"><i class="wsshapeshorts__av" aria-hidden="true">D</i>Dario K.</span></div></div><div class="wsshapeshorts__k"><div class="wsshapeshorts__kt"><span class="wsshapeshorts__zv">★★★★★</span><strong>Super i kad je vruće</strong><p>Većina takvih hlačica je pretopla, a ove su stvarno prozračne. Nosio sam ih ispod košulje na vjenčanju i cijelo vrijeme se osjećao sigurno. Bez znojenja, bez zavrtanja.</p><span class="wsshapeshorts__ime"><i class="wsshapeshorts__av" aria-hidden="true">A</i>Ante K.</span></div></div><div class="wsshapeshorts__k"><div class="wsshapeshorts__kt"><span class="wsshapeshorts__zv">★★★★★</span><strong>Odlična kvaliteta za ovu cijenu</strong><p>Iznenadila me kvaliteta. Isto se drugdje prodaje puno skuplje, a ove daju jednak rezultat. Odličan omjer cijene i kvalitete.</p><span class="wsshapeshorts__ime"><i class="wsshapeshorts__av" aria-hidden="true">K</i>Krešimir M.</span></div></div></div><p class="wsshapeshorts__zak">Ocjena 4,8 – i odjeća koja napokon dobro stoji.</p></div></section>
-<section class="wsshapeshorts__s"><div class="wsshapeshorts__v wsshapeshorts__dva wsshapeshorts__dva--rev"><div class="wsshapeshorts__media"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/shapeshorts/noriks-shapeshorts-visoki-struk.webp' ); ?>" alt="Otključajte samopouzdanje i svoj stil" loading="eager" decoding="async"></div><div><div class="wsshapeshorts__kicker">Ključne prednosti</div><h2 class="wsshapeshorts__h2">Otključajte samopouzdanje i <em>svoj stil</em></h2><p class="wsshapeshorts__p">Visoki elastični struk s ojačanjima ne savija se i ne zavrće, a kompresija je usmjerena na struk i trbuh. Kroj podiže stražnjicu i daje potporu bedrima, a otvor sprijeda olakšava odlazak na WC.</p><p class="wsshapeshorts__p">Tkanina je bešavna i prozračna, pa hlačice nosite ispod svake odjeće – i cijeli dan.</p><ul class="wsshapeshorts__kv"><li><em>Oblikuju tijelo</em> – struk, trbuh i stražnjica</li><li><em>Prozračna tkanina</em> – bez pregrijavanja</li><li><em>Nevidljive ispod odjeće</em> – bez šavova</li><li><em>Udobne cijeli dan</em> – ne zavrću se</li></ul><p class="wsshapeshorts__zak">Sve što trebate – u jednom komadu donjeg rublja.</p></div></div></section>
-<section class="wsshapeshorts__s wsshapeshorts__s--bg"><div class="wsshapeshorts__v wsshapeshorts__dva"><div class="wsshapeshorts__media"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/shapeshorts/noriks-shapeshorts-bijele-cijele.webp' ); ?>" alt="Imate pitanja? Imamo odgovore" loading="eager" decoding="async"></div><div><div class="wsshapeshorts__kicker">Pitanja</div><h2 class="wsshapeshorts__h2">Imate pitanja? <em>Imamo odgovore</em></h2><p class="wsshapeshorts__p">Najčešća pitanja prije kupnje – kratko i jasno.</p><ol class="wsshapeshorts__tocke"><li><span class="wsshapeshorts__st">01</span><div><strong>Po čemu se razlikuju od običnog oblikujućeg rublja?</strong><p>Krojene su za mušku građu: kompresija je usmjerena na struk i trbuh, a kroj ističe prirodan oblik tijela.</p></div></li><li><span class="wsshapeshorts__st">02</span><div><strong>Jesu li udobne cijeli dan?</strong><p>Da. Prozračna tkanina drži vas svježima i kad je toplo, a kompresija je čvrsta, ali nježna.</p></div></li><li><span class="wsshapeshorts__st">03</span><div><strong>Mogu li ih nositi ispod svake odjeće?</strong><p>Da – ispod traperica, uredskih hlača ili odijela. Ne vide se i ostaju na mjestu.</p></div></li><li><span class="wsshapeshorts__st">04</span><div><strong>Kako odabrati veličinu?</strong><p>Izmjerite opseg struka i pogledajte tablicu veličina. Ako ste između dvije veličine, uzmite veću.</p></div></li><li><span class="wsshapeshorts__st">05</span><div><strong>Kako ih održavati?</strong><p>Perite u perilici na hladnom i sušite na zraku. Bez izbjeljivača i omekšivača, da ostanu elastične.</p></div></li></ol><p class="wsshapeshorts__zak">Još pitanja? Odgovore o dostavi i povratu naći ćete ispod recenzija.</p></div></div></section>
-<section class="wsshapeshorts__s"><div class="wsshapeshorts__v wsshapeshorts__dva wsshapeshorts__dva--rev"><div class="wsshapeshorts__media wsshapeshorts__media--vid"><video src="<?php echo esc_url( get_template_directory_uri() . '/img/shapeshorts/noriks-shapeshorts-video-4.mp4' ); ?>" autoplay muted loop playsinline preload="metadata"></video></div><div><div class="wsshapeshorts__kicker">Pogledajte izbliza</div><h2 class="wsshapeshorts__h2">Visoki struk, <em>glatka linija</em></h2><p class="wsshapeshorts__p">Ovako ShapeShorts izgledaju na tijelu i ispod traperica – od visokog struka do potpore bedrima.</p><p class="wsshapeshorts__zak">Glatka linija ispod svake odjeće.</p></div></div></section>
-<section class="wsshapeshorts__s npg-s wsshapeshorts__s--bg"><?php $npg = array( 'izdelek' => 'NORIKS ShapeShorts', 'barva' => '#f3d94f' ); include __DIR__ . '/noriks-pogoji.php'; ?></section>
-</div>
+<section class="fis-science"><div class="fis-wrap"><div class="fis-box"><h2 class="fis-title">4 razloga zašto ih muškarci nose svaki dan</h2><div class="fis-grid">
+<div class="fis-card"><h3 class="fis-card-title">Ravniji trbuh</h3><p class="fis-card-text">Visoki struk <strong>drži trbuh i struk</strong> čim ih obučete.</p></div>
+<div class="fis-card"><h3 class="fis-card-title">Ne zavrću se</h3><p class="fis-card-text">Ojačanja u struku – <strong>ostaju na mjestu</strong> i kad sjednete.</p></div>
+<div class="fis-card"><h3 class="fis-card-title">Nevidljive</h3><p class="fis-card-text">Bešavne – <strong>ne ocrtavaju se</strong> ispod košulje ni traperica.</p></div>
+<div class="fis-card"><h3 class="fis-card-title">Prozračne</h3><p class="fis-card-text">Zrak prolazi kroz tkaninu, pa <strong>nije vruće</strong> ni ljeti.</p></div>
+</div></div></div></section>
+
+<section class="fis-hero"><video class="fis-hero-vid" src="<?php echo esc_url( $nss . 'noriks-shapeshorts-hero.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-hero-overlay"></div><div class="fis-hero-inner"><h2 class="fis-hero-title">Košulja koja napokon stoji ravno.</h2></div></section>
+
+<section class="fis-experts"><div class="fis-wrap fis-exp-grid"><div class="fis-exp-quote"><h2 class="fis-h2">Kompresija tamo gdje treba</h2>
+<p>Visoki elastični struk s ojačanjima drži trbuh i struk, a kroj <strong>podiže stražnjicu i daje potporu bedrima</strong>. Odjeća pada ravnije, a vi izgledate dotjeranije – bez stezanja koje smeta.</p>
+<p>✔ Ravniji trbuh i uredniji struk<br>✔ Otvor sprijeda<br>✔ Crna i bijela, 5 veličina</p>
+<p class="fis-exp-author"><strong>Pogledajte izbliza</strong><br>Kroj, struk i boje.</p></div>
+<div class="fis-exp-cards">
+<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-product.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Visoki struk</div><div class="fis-exp-role">Ojačanja, ne zavrće se</div></div></div>
+<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-fabric.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Elastična tkanina</div><div class="fis-exp-role">Prati svaki pokret</div></div></div>
+<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-colors.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Crna i bijela</div><div class="fis-exp-role">Za tamnu i svijetlu odjeću</div></div></div>
+</div></div></section>
+
+<section class="fis-thermo"><div class="fis-wrap"><p class="fis-eyebrow">Uz svaku odjeću</p><h2 class="fis-h2 fis-center">Ispod polo majice, u uredu i u odijelu</h2><div class="fis-thermo-grid">
+<div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-street.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">Ispod polo majice</div></div>
+<div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-office.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">Cijeli dan u uredu</div></div>
+<div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-wedding.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">U odijelu na vjenčanju</div></div>
+</div></div></section>
+
+<section class="fis-upg"><div class="fis-wrap"><h2 class="fis-h2 fis-center">Detalji koji čine razliku</h2><div class="fis-upg-grid">
+<div class="fis-upg-card"><img class="fis-upg-ico" alt="" src="<?php echo esc_url( $nss . 'ikona-1.svg' ); ?>"><div class="fis-upg-title">Visoki struk s ojačanjima</div><p class="fis-upg-text">Ne savija se i ne zavrće ni kad sjedite.</p></div>
+<div class="fis-upg-card"><img class="fis-upg-ico" alt="" src="<?php echo esc_url( $nss . 'ikona-2.svg' ); ?>"><div class="fis-upg-title">Ciljana kompresija</div><p class="fis-upg-text">Na trbuhu i struku – za ravniju liniju.</p></div>
+<div class="fis-upg-card"><img class="fis-upg-ico" alt="" src="<?php echo esc_url( $nss . 'ikona-3.svg' ); ?>"><div class="fis-upg-title">Bešavna i prozračna</div><p class="fis-upg-text">Ne vidi se ispod odjeće i ne grije.</p></div>
+<div class="fis-upg-card"><img class="fis-upg-ico" alt="" src="<?php echo esc_url( $nss . 'ikona-4.svg' ); ?>"><div class="fis-upg-title">Otvor sprijeda</div><p class="fis-upg-text">Praktično tijekom cijelog dana.</p></div>
+</div></div></section>
+
+<section class="fis-eng"><div class="fis-wrap fis-row2"><div class="fis-row2-copy"><h2 class="fis-h2">Jednostavno održavanje</h2><p>Perite ih u perilici na hladnom, bez izbjeljivača i omekšivača. Sušite ih na zraku – tako tkanina dulje zadržava kompresiju.</p></div><div class="fis-row2-media nk-media nk-wide"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-dry.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video></div></div></section>
+
+<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><img src="<?php echo esc_url( $nss . 'noriks-shapeshorts-3-kosi.jpg' ); ?>" alt="NORIKS ShapeShorts" loading="lazy"></div><div class="fis-row2-copy"><p class="fis-eyebrow">ISPLATIVA KUPNJA</p><h2 class="fis-h2">Dvije crne i jedne bijele</h2><p>Jedne hlačice stoje <span data-price="1">29,99 €</span>. U paketu od 3 komada plaćate <span data-price="3">62,97 €</span>, odnosno samo <span data-price="3-unit">20,99 €</span> po komadu. Uz 30 dana za povrat novca ili zamjenu veličine.</p></div></div></section>
+
 <style>
-.wsshapeshorts{color:#1c1c1c;font-family:inherit}
-.wsshapeshorts__s{padding:56px 0;background:#fff}.wsshapeshorts__s--bg{background:#f4f3ef}
-.wsshapeshorts__v{width:100%;max-width:1240px;margin:0 auto;padding:0 24px;box-sizing:border-box}
-.wsshapeshorts__c{text-align:center}
-.wsshapeshorts__kicker{font-size:13px;letter-spacing:1px;text-transform:uppercase;color:#555;margin:0 0 8px;font-weight:700}
-.wsshapeshorts__h2{font-size:clamp(24px,3vw,34px);font-weight:800;line-height:1.2;margin:0 0 18px;color:#1c1c1c}.wsshapeshorts__h2 em{font-style:italic}
-.wsshapeshorts__p{font-size:15.5px;line-height:1.65;color:#333;margin:0 0 14px}
-.wsshapeshorts__zak{font-size:16px;font-weight:800;line-height:1.5;margin:16px 0 0}
-.wsshapeshorts__traka{padding:36px 0;background:linear-gradient(135deg,#eef1f7 0%,#f8f6f1 100%);color:#1c1c1c}.wsshapeshorts__tmreza{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.wsshapeshorts__tk{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid rgba(29,43,79,.08);border-radius:16px;padding:20px 18px;box-shadow:0 8px 24px rgba(29,43,79,.08)}.wsshapeshorts__ti{flex:0 0 52px;width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#1d2b4f,#33477a);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 14px rgba(29,43,79,.25)}.wsshapeshorts__tt strong{display:block;font-size:16.5px;font-weight:800;line-height:1.25;color:#1c1c1c}.wsshapeshorts__tt span{display:block;font-size:13.5px;line-height:1.4;color:#5a5f6b;margin-top:3px}@media (max-width:860px){.wsshapeshorts__traka{padding:28px 0}.wsshapeshorts__tmreza{grid-template-columns:1fr 1fr;gap:12px}.wsshapeshorts__tk{flex-direction:column;text-align:center;padding:18px 12px;gap:10px}.wsshapeshorts__tt strong{font-size:15px}}
-.wsshapeshorts__red4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center}.wsshapeshorts__red4 strong{display:block;font-size:18px;font-weight:800}.wsshapeshorts__red4 span{font-size:13.5px;opacity:.85}
-.wsshapeshorts__dva{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.wsshapeshorts__dva--12{grid-template-columns:1fr 2fr;margin-top:10px}.wsshapeshorts__dva--rev>div:first-child{order:2}
-.wsshapeshorts__media{border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.10);aspect-ratio:4/5;background:#fff}
-.wsshapeshorts__media img,.wsshapeshorts__media video{width:100%;height:100%;object-fit:cover;display:block}
-.wsshapeshorts__media--cela{aspect-ratio:auto}.wsshapeshorts__media--cela img,.wsshapeshorts__media--cela video{height:auto;object-fit:contain}
-.wsshapeshorts__polna{border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.10);margin-top:10px}.wsshapeshorts__polna img,.wsshapeshorts__polna video{width:100%;height:auto;display:block}
-.wsshapeshorts__grid{display:grid;gap:22px;margin-top:22px}.wsshapeshorts__g2{grid-template-columns:repeat(2,1fr)}.wsshapeshorts__g3{grid-template-columns:repeat(3,1fr)}.wsshapeshorts__g4{grid-template-columns:repeat(4,1fr)}.wsshapeshorts__g5{grid-template-columns:repeat(5,1fr)}
-.wsshapeshorts__k{background:#fff;border:1px solid #e6e6e6;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
-.wsshapeshorts__k--temna{background:#1d2b4f;border:0}.wsshapeshorts__k--temna p,.wsshapeshorts__k--temna strong{color:#fff}
-.wsshapeshorts__km img,.wsshapeshorts__km video{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}.wsshapeshorts__km--v video{aspect-ratio:9/16}.wsshapeshorts__km--l img,.wsshapeshorts__km--l video{aspect-ratio:16/9}
-.wsshapeshorts__kt{padding:16px 18px 20px}.wsshapeshorts__kt strong{display:block;font-size:16.5px;margin-bottom:6px}.wsshapeshorts__kt p{margin:0;font-size:15px;line-height:1.6;color:#333}
-.wsshapeshorts__ime{display:block;margin-top:8px;font-weight:700;font-size:14px}.wsshapeshorts__zv{color:#e0a33c;letter-spacing:2px;display:block;margin-bottom:6px}
-.wsshapeshorts__red3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:6px 0 18px}.wsshapeshorts__red3 div{background:#fff;border-radius:12px;padding:12px;text-align:center;border:1px solid #eee}.wsshapeshorts__red3 strong{display:block;font-size:15px}.wsshapeshorts__red3 span{font-size:13px;color:#555}
-.wsshapeshorts__tocke{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}.wsshapeshorts__tocke li{display:flex;gap:14px;align-items:flex-start;list-style:none}
-.wsshapeshorts__st{flex:0 0 40px;height:40px;border-radius:50%;background:#1d2b4f;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:14px}.wsshapeshorts__tocke p{margin:4px 0 0;font-size:15px;line-height:1.6;color:#333}
-.wsshapeshorts__kv{list-style:none;margin:0 0 6px;padding:0}.wsshapeshorts__kv li{position:relative;padding-left:30px;margin:0 0 12px;font-size:15.5px;line-height:1.55;list-style:none}
-.wsshapeshorts__kv li::before{content:"\2713";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:#1d2b4f;color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center}
-.wsshapeshorts__tw{overflow-x:auto}.wsshapeshorts__tab{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;font-size:15px}
-.wsshapeshorts__tab th,.wsshapeshorts__tab td{padding:12px 14px;border-bottom:1px solid #eee;text-align:center}.wsshapeshorts__tab th{background:#1d2b4f!important;color:#fff!important;font-weight:700}.wsshapeshorts__tab td:first-child,.wsshapeshorts__tab th:first-child{text-align:left}
-.wsshapeshorts__thimg{display:block;width:96px;max-width:100%;height:auto;margin:0 auto 8px;border-radius:10px}.wsshapeshorts__th span{display:block}
-.wsshapeshorts__km--ikona{padding:22px 0 0;text-align:center}.wsshapeshorts__km--ikona img{width:72px;height:72px;aspect-ratio:auto;object-fit:contain;margin:0 auto}.wsshapeshorts__km--ikona+.wsshapeshorts__kt{text-align:center}
-.wsshapeshorts__da{color:#1f8a4c;font-weight:800}.wsshapeshorts__ne{color:#c0392b;font-weight:800}
-.wsshapeshorts__plavo{background:#1d2b4f;color:#fff;text-align:center;font-weight:700;padding:12px 16px;margin:-56px 0 40px;font-size:15px}
-.wsshapeshorts__pog{margin-top:22px}.wsshapeshorts__pog>div{background:#fff;border-radius:14px;box-shadow:0 6px 20px rgba(0,0,0,.07);padding:22px 16px}.wsshapeshorts__pog span{color:#444;opacity:1}
-.wsshapeshorts__sred{display:grid;grid-template-columns:1fr minmax(240px,340px) 1fr;gap:36px;align-items:center;margin-top:18px}.wsshapeshorts__sc{display:flex;flex-direction:column;gap:28px}.wsshapeshorts__sf strong{display:block;font-size:19px;font-weight:800;margin:0 0 6px}.wsshapeshorts__sf strong::after{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;background:#d58a28;margin-left:8px;vertical-align:middle}.wsshapeshorts__sf p{margin:0;font-size:15px;line-height:1.6;color:#333}.wsshapeshorts__sm img,.wsshapeshorts__sm video{width:100%;height:auto;display:block}
-.wsshapeshorts__karw{position:relative}.wsshapeshorts__kar{grid-auto-flow:column;grid-auto-columns:calc((100% - 44px)/3);grid-template-columns:none!important;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.wsshapeshorts__kar::-webkit-scrollbar{display:none}.wsshapeshorts__kar>*{scroll-snap-align:start}
-.wsshapeshorts__pus{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.18);font-size:22px;line-height:42px;cursor:pointer;z-index:2;color:#1d2b4f;padding:0}.wsshapeshorts__pus--l{left:-14px}.wsshapeshorts__pus--d{right:-14px}
-@media (max-width:860px){.wsshapeshorts__kar{grid-auto-columns:82%}.wsshapeshorts__pus--l{left:4px}.wsshapeshorts__pus--d{right:4px}}
-@media (max-width:860px){.wsshapeshorts__s{padding:38px 0}.wsshapeshorts__dva{grid-template-columns:1fr;gap:22px}.wsshapeshorts__dva--rev>div:first-child{order:0}
-.wsshapeshorts__sred{grid-template-columns:1fr;gap:22px}.wsshapeshorts__sm{max-width:300px;margin:0 auto;order:-1}.wsshapeshorts__g3,.wsshapeshorts__g4,.wsshapeshorts__g5{grid-template-columns:1fr 1fr}.wsshapeshorts__red4{grid-template-columns:1fr 1fr}.wsshapeshorts__plavo{margin-top:-38px}}
-@media (max-width:560px){.wsshapeshorts__g2,.wsshapeshorts__g3,.wsshapeshorts__g4{grid-template-columns:1fr}}
-/* dizajn.py */
-.wsshapeshorts__s{padding:72px 0}.wsshapeshorts__s.wsshapeshorts__s--bg{background:#fdf9e3}.wsshapeshorts__s.wsshapeshorts__traka{padding:40px 0}.wsshapeshorts__s.wsshapeshorts__traka:not(.wsshapeshorts__s--bg){background:#fff}
-.wsshapeshorts__kicker{color:#83752b;letter-spacing:1.8px;font-size:12.5px}.wsshapeshorts__kicker::before{content:"";display:inline-block;width:22px;height:2px;background:#f3d94f;vertical-align:middle;margin:-2px 10px 0 0;border-radius:2px}
-.wsshapeshorts__h2 em{color:#83752b}.wsshapeshorts__dva .wsshapeshorts__zak{border-left:3px solid #f3d94f;padding-left:14px}
-.wsshapeshorts__media,.wsshapeshorts__polna{box-shadow:0 14px 34px rgba(243,217,79,.22);border:1px solid rgba(243,217,79,.25)}
-.wsshapeshorts__k{border:1px solid rgba(243,217,79,.35);border-radius:16px;box-shadow:0 6px 18px rgba(0,0,0,.05);transition:transform .2s,box-shadow .2s}.wsshapeshorts__k:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(243,217,79,.22)}
-.wsshapeshorts__pog>div{border:1px solid rgba(243,217,79,.35);border-radius:16px;padding:28px 18px;transition:transform .2s,box-shadow .2s}.wsshapeshorts__pog>div:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(243,217,79,.22)}
-span.wsshapeshorts__pi{opacity:1;width:58px;height:58px;border-radius:50%;background:#fbf4ca;border:1px solid #f3d94f;color:#83752b;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}.wsshapeshorts__pi svg{width:28px;height:28px}
-.wsshapeshorts__red4:not(.wsshapeshorts__pog)>div{background:#fff;border:1px solid rgba(243,217,79,.35);border-radius:16px;padding:24px 16px;box-shadow:0 6px 18px rgba(0,0,0,.05)}.wsshapeshorts__red3 span.wsshapeshorts__pi{width:44px;height:44px;margin-bottom:8px}.wsshapeshorts__red3 .wsshapeshorts__pi svg{width:22px;height:22px}.wsshapeshorts__red3>div{border-color:rgba(243,217,79,.35)}
-.wsshapeshorts__pog strong{color:#1c1c1c}.wsshapeshorts__st,.wsshapeshorts__kv li::before{background:#83752b}.wsshapeshorts__tab th{background:#83752b!important}
-.wsshapeshorts__ti{background:linear-gradient(135deg,#83752b,#9e935a);box-shadow:0 6px 14px rgba(131,117,43,.30)}.wsshapeshorts__tk{border-color:rgba(243,217,79,.30)}
-.wsshapeshorts__ime{display:flex;align-items:center;gap:10px}.wsshapeshorts__av{flex:0 0 34px;width:34px;height:34px;border-radius:50%;background:#fbf4ca;border:1px solid #f3d94f;color:#83752b;font-style:normal;font-weight:800;font-size:14px;display:inline-flex;align-items:center;justify-content:center}
-div.wsshapeshorts__pog{text-align:center;border:1px solid rgba(243,217,79,.35);border-radius:16px;transition:transform .2s,box-shadow .2s}div.wsshapeshorts__pog:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(243,217,79,.22)}div.wsshapeshorts__pog>strong,div.wsshapeshorts__pog>span:not(.wsshapeshorts__pi){display:block}
-.wsshapeshorts__k--ik .wsshapeshorts__kt{text-align:center;padding:28px 20px}
-.wsshapeshorts__pus{color:#83752b}.wsshapeshorts__plavo{background:#83752b;margin-top:-72px}.wsshapeshorts__k--temna{background:#83752b}
-@media (max-width:860px){.wsshapeshorts__s{padding:46px 0}.wsshapeshorts__s.wsshapeshorts__traka{padding:30px 0}.wsshapeshorts__plavo{margin-top:-46px}.wsshapeshorts__pog>div{padding:22px 12px}}
-@media (max-width:767px){.wsshapeshorts__v{padding:0 16px}}
-/* /dizajn.py */
-.wsshapeshorts__v>.wsshapeshorts__zak{text-align:center}
-.wsshapeshorts__polna{display:flex;justify-content:center;background:#fdf9e3}.wsshapeshorts__polna video{width:auto;max-width:100%;height:680px;object-fit:cover}.wsshapeshorts__kar .wsshapeshorts__km:not(.wsshapeshorts__km--v) img{aspect-ratio:1/1;object-fit:cover}@media (max-width:860px){.wsshapeshorts__polna video{height:auto;width:100%;max-height:560px}}
-.wsshapeshorts__media--vid video{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.10)}
+/* 2) Video hero */
+  .fis-hero { position: relative; width: 100vw; left: 50%; margin-left: -50vw; min-height: 520px; display: flex; align-items: center; overflow: hidden; }
+  .fis-hero-vid { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .fis-hero-overlay { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,0.5), rgba(0,0,0,0.05) 55%); }
+  .fis-hero-inner { position: relative; z-index: 2; max-width: 1180px; margin: 0 auto; padding: 0 40px; width: 100%; box-sizing: border-box; }
+  .fis-hero-title { color: #fff; font-weight: 800; font-size: clamp(27px,4vw,46px); line-height: 1.15; max-width: 640px; margin: 0; text-shadow: 0 2px 14px rgba(0,0,0,0.4); }
+  @media (max-width: 768px) { .fis-hero { min-height: 380px; } .fis-hero-inner { padding: 0 22px; } }
+
+  /* zajednički */
+  .fis-h2 { font-size: clamp(24px,3vw,34px); font-weight: 800; color: #1c1c1c; line-height: 1.2; margin: 0 0 18px; }
+  .fis-center { text-align: center; }
+  .fis-eyebrow { font-size: 13px; letter-spacing: 1px; text-transform: uppercase; color: #555; margin: 0 0 8px; }
+
+  /* 3) Stručnjaci */
+  .fis-experts { padding: 44px 0; }
+  .fis-exp-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 40px; align-items: start; }
+  .fis-exp-quote p { font-size: 15.5px; line-height: 1.6; color: #333; margin: 0 0 14px; }
+  .fis-exp-author { color: #1c1c1c; }
+  .fis-exp-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .fis-exp-card { position: relative; border-radius: 14px; overflow: hidden; aspect-ratio: 3/4; background: #222; }
+  .fis-exp-card video,
+  .fis-exp-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .fis-exp-cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 14px; color: #fff; background: linear-gradient(0deg, rgba(0,0,0,.75), rgba(0,0,0,0)); }
+  .fis-exp-name { font-weight: 800; font-size: 18px; }
+  .fis-exp-role { font-size: 13px; }
+  .fis-exp-org { font-size: 12px; font-style: italic; opacity: .9; }
+
+  /* 4) UGC */
+  .fis-ugc { background: #223047; padding: 40px 0; }
+  .fis-ugc-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  .fis-ugc-media { border-radius: 12px; overflow: hidden; aspect-ratio: 3/4; background: #000; }
+  .fis-ugc-media video,
+  .fis-ugc-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .fis-ugc-cap { color: #eee; font-size: 14px; line-height: 1.5; margin: 10px 0 0; }
+
+  /* 5) ThermoTrac */
+  .fis-thermo { background: #f0efe9; padding: 44px 0; }
+  .fis-thermo-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .fis-thermo-card { position: relative; border-radius: 16px; overflow: hidden; aspect-ratio: 4/3; background: #111; }
+  .fis-thermo-card video { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .fis-thermo-label { position: absolute; left: 16px; bottom: 14px; color: #fff; font-weight: 800; font-size: 18px; text-shadow: 0 1px 8px rgba(0,0,0,.6); }
+
+  /* 6) Upgrades */
+  .fis-upg { padding: 44px 0; }
+  .fis-upg-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; text-align: center; }
+  .fis-upg-ico { width: 56px; height: 56px; object-fit: contain; display: block; margin: 0 auto 14px; }
+  .fis-upg-title { font-weight: 800; color: #1c1c1c; margin: 0 0 8px; font-size: 16px; }
+  .fis-upg-text { font-size: 14px; line-height: 1.5; color: #444; margin: 0; }
+
+  /* 7 + 8) row2 */
+  .fis-eng, .fis-cheaper { padding: 40px 0; }
+  .fis-cheaper { background: #f4f4f4; }
+  .fis-row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: center; }
+  .fis-row2-copy p { font-size: 15.5px; line-height: 1.65; color: #333; }
+  .fis-row2-media { border-radius: 16px; overflow: hidden; }
+  .fis-row2-media video,
+  .fis-row2-media img { width: 100%; height: auto; display: block; }
+  .fis-cheaper .fis-row2-media { aspect-ratio: 1 / 1; }
+  .fis-cheaper .fis-row2-media video,
+  .fis-cheaper .fis-row2-media img { height: 100%; object-fit: cover; }
+
+  @media (max-width: 900px) {
+    .fis-exp-grid { grid-template-columns: 1fr; gap: 24px; }
+    .fis-ugc-grid { grid-template-columns: 1fr 1fr; }
+    .fis-thermo-grid { grid-template-columns: 1fr; }
+    .fis-upg-grid { grid-template-columns: 1fr 1fr; gap: 22px; }
+    .fis-row2 { grid-template-columns: 1fr; gap: 22px; }
+    .fis-cheaper .fis-row2-media { order: 2; }
+  }
+  @media (max-width: 560px) {
+    .fis-exp-cards { grid-template-columns: 1fr 1fr; }
+    .fis-ugc-grid { grid-template-columns: 1fr; }
+  }
+
+  /* 1) Znanstveno potkrijepljeno — siva kartica */
+  .fis-science { background: #f4f4f4; padding: 44px 0; }
+  .fis-wrap { max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+  .fis-box { background: transparent; border-radius: 0; padding: 0; }
+  .fis-title { font-size: clamp(23px,2.9vw,32px); font-weight: 800; color: #1c1c1c; line-height: 1.2; margin: 0 0 26px; }
+  .fis-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; }
+  .fis-card { padding: 0 22px; border-left: 1px solid #dcdcdc; }
+  .fis-card:first-child { border-left: 0; padding-left: 0; }
+  .fis-card-title { font-size: 17px; font-weight: 800; color: #1c1c1c; margin: 0 0 10px; }
+  .fis-card-text { font-size: 15px; line-height: 1.55; color: #333; margin: 0; }
+  @media (max-width: 820px) {
+    .fis-grid { grid-template-columns: 1fr 1fr; gap: 22px 0; }
+    .fis-card:nth-child(odd) { border-left: 0; padding-left: 0; }
+  }
+  @media (max-width: 480px) {
+    .fis-grid { grid-template-columns: 1fr; }
+    .fis-card { border-left: 0; padding-left: 0; }
+  }
+
+  /* Kratki opis: sakrij standardne točke (•), razmaci. */
+  .woocommerce-product-details__short-description ul { list-style: none; margin: 8px 0 26px; padding-left: 0; }
+  .woocommerce-product-details__short-description ul li { list-style: none; padding-left: 0; margin-left: 0; }
+  .woocommerce-product-details__short-description p:has(+ ul) { margin-top: 20px; margin-bottom: 4px; }
+/* NORIKS majica — dodatki za nove sekcije */
+.nk-media{position:relative;overflow:hidden;background:#eee}
+.nk-media>video,.nk-media>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.fis-cheaper .nk-media{aspect-ratio:1/1}
+.pv-wide,.nk-wide{aspect-ratio:16/10}
+.fis-hero{left:auto!important;margin-left:0!important;width:100%!important}
+
+/* ===== NORIKS – mobilna prilagoditev sekcij (telefon, do 767 px) =====
+   Velja za majico in boksarice (isti razredi). Dodaj na KONEC sekcije.css. */
+@media (max-width:767px){
+  /* 1) 4 razlike: kartice 2 x 2 namesto dolgega seznama */
+  .fis-science{padding:30px 0!important}
+  .fis-science .fis-title{font-size:22px!important;line-height:1.25!important;margin-bottom:16px!important}
+  .fis-science .fis-grid{grid-template-columns:1fr 1fr!important;gap:10px!important}
+  .fis-science .fis-card{background:#fff;border:0!important;border-radius:14px;padding:14px 12px!important}
+  .fis-science .fis-card-title{font-size:15px!important;line-height:1.25;margin:0 0 6px!important}
+  .fis-science .fis-card-text{font-size:13.5px!important;line-height:1.45!important}
+
+  /* 2) hero video: višji, besedilo spodaj */
+  .fis-hero{min-height:62vh!important;align-items:flex-end!important;padding-bottom:28px}
+  .fis-hero-overlay{background:linear-gradient(0deg,rgba(0,0,0,.6),rgba(0,0,0,0) 60%)!important}
+  .fis-hero-title{font-size:clamp(24px,7.4vw,32px)!important}
+
+  /* 3) vrstice, ki se drsajo vstran (videi materiala, mnenja kupcev, 3 stvari) */
+  .fis-exp-cards,.fis-ugc-grid,.fis-thermo-grid{display:flex!important;gap:12px!important;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -16px!important;padding:0 16px 4px!important;scroll-padding-left:16px}
+  .fis-exp-cards::-webkit-scrollbar,.fis-ugc-grid::-webkit-scrollbar,.fis-thermo-grid::-webkit-scrollbar{display:none}
+  .fis-exp-card{flex:0 0 64%!important;scroll-snap-align:start}
+  .fis-ugc-card{flex:0 0 76%!important;scroll-snap-align:start}
+  .fis-thermo-card{flex:0 0 80%!important;scroll-snap-align:start;aspect-ratio:4/5!important}
+  .fis-ugc-cap{font-size:14px!important;line-height:1.4}
+  .fis-exp-grid{gap:18px!important}
+
+  /* 4) barve: polne vrstice, zadnja na sredini */
+  .nk-col-grid{display:flex!important;flex-wrap:wrap;justify-content:center;gap:10px!important}
+  .nk-col{flex:0 0 calc((100% - 30px)/4);box-sizing:border-box;padding:6px!important}
+  .nk-col-grid:has(> .nk-col:nth-child(5):last-child) .nk-col,
+  .nk-col-grid:has(> .nk-col:nth-child(6):last-child) .nk-col{flex-basis:calc((100% - 20px)/3)}
+  .nk-col{min-width:0}
+  .nk-col span{font-size:clamp(10px,3.1vw,12px)!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+  .nk-col-note{gap:6px 14px!important;font-size:13.5px}
+
+  /* 5) primerjalna tabela: ozki stolpci, brez lomljenja besed */
+  .nk-cmp-row{grid-template-columns:minmax(0,1fr) 96px 84px!important}
+  .nk-cmp-row>div{padding:12px 8px!important;font-size:13.5px!important;line-height:1.35}
+  .nk-cmp-head>div{padding:14px 6px!important}
+  .nk-cmp-brand{font-size:12px!important;letter-spacing:0!important;line-height:1.2;word-break:keep-all;overflow-wrap:normal;hyphens:none}
+  .nk-cmp-price{font-size:15px!important;line-height:1.2}
+  .nk-cmp-note{font-size:11px!important;line-height:1.25}
+
+  /* 6) splošno: manj praznega prostora, berljivi naslovi */
+  .fis-h2{font-size:clamp(21px,6.4vw,26px)!important;line-height:1.2!important}
+  .fis-thermo,.fis-ugc,.fis-experts,.nk-colors,.fis-upg,.fis-eng,.fis-cheaper,.nk-cmp{padding-top:36px!important;padding-bottom:36px!important}
+
+  /* 7) sekcija ocen */
+  .nk-rev .nk-sum{gap:10px!important}
+  .nk-rev .nk-sum .nk-box{padding:16px!important}
+  .nk-rev .nk-feat{display:flex!important;gap:12px!important;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -16px!important;padding:0 16px 4px!important;scroll-padding-left:16px}
+  .nk-rev .nk-feat::-webkit-scrollbar,.nk-rev .nk-chips::-webkit-scrollbar{display:none}
+  .nk-rev .nk-feat>.nk-box{flex:0 0 80%;scroll-snap-align:start}
+  .nk-rev .nk-chips{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;margin-left:-16px!important;margin-right:-16px!important;padding:0 16px!important}
+  .nk-rev .nk-chip{flex:none;white-space:nowrap}
+  .nk-rev .nk-list .nk-card:nth-child(n+4){display:none}  /* na telefonu prve 3, ostale z gumbom »Več ocen« */
+}
+
+/* zelo ozki telefoni (320–374 px, npr. iPhone SE 1. gen., manjši Android) */
+@media (max-width:374px){
+  .fis-wrap{padding-left:12px!important;padding-right:12px!important}
+  .fis-science .fis-grid{gap:8px!important}
+  .fis-science .fis-card{padding:12px 10px!important}
+  .fis-science .fis-card-title{font-size:14px!important}
+  .fis-science .fis-card-text{font-size:12.5px!important}
+  .fis-exp-cards,.fis-ugc-grid,.fis-thermo-grid,.nk-rev .nk-feat{margin:0 -12px!important;padding:0 12px 4px!important;scroll-padding-left:12px}
+  .fis-exp-card{flex-basis:72%!important}.fis-ugc-card{flex-basis:82%!important}.fis-thermo-card{flex-basis:86%!important}.nk-rev .nk-feat>.nk-box{flex-basis:86%}
+  .nk-col-grid{gap:6px!important}.nk-col{flex-basis:calc((100% - 18px)/4);padding:4px!important}
+  .nk-col-grid:has(> .nk-col:nth-child(5):last-child) .nk-col,.nk-col-grid:has(> .nk-col:nth-child(6):last-child) .nk-col{flex-basis:calc((100% - 12px)/3)}
+  .nk-cmp-row{grid-template-columns:minmax(0,1fr) 86px 72px!important}
+  .nk-cmp-row>div{font-size:12.5px!important;padding:10px 6px!important}
+  .nk-cmp-price{font-size:13.5px!important}
+}
+/* veliki telefoni (430–767 px, npr. Pro Max, Galaxy Ultra, zložljivi): več kartic naenkrat */
+@media (min-width:430px) and (max-width:767px){
+  .fis-exp-card{flex-basis:46%!important}.fis-ugc-card{flex-basis:58%!important}.fis-thermo-card{flex-basis:64%!important}.nk-rev .nk-feat>.nk-box{flex-basis:62%}
+}
+@media (min-width:560px) and (max-width:767px){
+  .fis-exp-card{flex-basis:36%!important}.fis-ugc-card{flex-basis:40%!important}.fis-thermo-card{flex-basis:46%!important;aspect-ratio:3/4!important}.nk-rev .nk-feat>.nk-box{flex-basis:46%}
+  .fis-science .fis-grid{grid-template-columns:repeat(4,1fr)!important}
+  .nk-col{flex-basis:calc((100% - 60px)/7)!important}
+}
 </style>
-<script>
-(function(){document.querySelectorAll('.wsshapeshorts__kar').forEach(function(k){
-  var w=document.createElement('div');w.className='wsshapeshorts__karw';k.parentNode.insertBefore(w,k);w.appendChild(k);
-  ['l','d'].forEach(function(s){var b=document.createElement('button');b.type='button';b.className='wsshapeshorts__pus wsshapeshorts__pus--'+s;b.setAttribute('aria-label',s==='l'?'Prethodno':'Sljedeće');b.innerHTML=s==='l'?'&#8249;':'&#8250;';
-    b.addEventListener('click',function(){var x=k.firstElementChild;var d=x?x.getBoundingClientRect().width+22:300;k.scrollBy({left:s==='l'?-d:d,behavior:'smooth'});});w.appendChild(b);});
-});})();
-</script>

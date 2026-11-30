@@ -1098,7 +1098,7 @@ if ( ! function_exists( 'noriks_shapeshorts_sizes' ) ) {
             array( 'XS-S',   '64 – 76 cm' ),
             array( 'M-L',    '77 – 90 cm' ),
             array( 'XL-2XL', '91 – 112 cm' ),
-            array( '3XL',    '112 – 127 cm' ),
+            array( '3XL',    '113 – 127 cm' ),
             array( '4XL',    '128 – 140 cm' ),
         );
     }
@@ -2131,7 +2131,7 @@ if ( ! function_exists( 'noriks_velikost_oznake' ) ) {
             'shiftclog'    => array( 'XS' => '36 do 37', 'S' => '38 do 39', 'M' => '40 do 41', 'L' => '42 do 43', 'XL' => '44 do 45', '2XL' => '46 do 47' ),
             'diskret'      => array( 'S' => 'košarice AA do B', 'M' => 'košarice B do F', 'L' => 'košarice F do G' ),
             'alpakacrew'   => array( 'S' => '35 do 37,5', 'M' => '39 do 42,5', 'L' => '43 do 46', 'XL' => '46,5 do 49,5' ),
-            'shapeshorts'  => array( 'XS-S' => '64 do 76 cm', 'M-L' => '77 do 90 cm', 'XL-2XL' => '91 do 112 cm', '3XL' => '112 do 127 cm', '4XL' => '128 do 140 cm' ),
+            'shapeshorts'  => array( 'XS-S' => '64 do 76 cm', 'M-L' => '77 do 90 cm', 'XL-2XL' => '91 do 112 cm', '3XL' => '113 do 127 cm', '4XL' => '128 do 140 cm' ),
             'utilitypants' => array( 'S' => '78 do 82 cm', 'M' => '82 do 86 cm', 'L' => '86 do 91 cm', 'XL' => '91 do 96 cm', '2XL' => '96 do 102 cm', '3XL' => '102 do 107 cm' ),
             'bratank'      => array( 'S' => '76 do 80 cm', 'M' => '81 do 85 cm', 'L' => '86 do 91 cm', 'XL' => '92 do 97 cm', '2XL' => '98 do 103 cm', '3XL' => '104 do 109 cm', '4XL' => '110 do 115 cm' ),
             'brassiere'    => array( 'XS' => '77 do 83 cm', 'S' => '82 do 88 cm', 'M' => '87 do 93 cm', 'L' => '92 do 98 cm', 'XL' => '97 do 103 cm', '2XL' => '102 do 108 cm', '3XL' => '107 do 113 cm', '4XL' => '112 do 118 cm', '5XL' => '117 do 123 cm' ),

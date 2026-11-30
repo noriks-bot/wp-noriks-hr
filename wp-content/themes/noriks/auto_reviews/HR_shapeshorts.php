@@ -2,9 +2,6 @@
 // Review pool za NORIKS ShapeShorts — muske kompresijske hlacice visokog struka (orto-shapeshorts). Prevedeno z originala
 // (mnenja kupcev, brez tuje znamke); hrvaska imena in kraji. Dopisana mnenja se drzijo podatkov z originala.
 $auto_reviews_en = array(
-    array("name" => "Dario K.", "text" => "Napokon oblikujuće rublje za muškarce! Prije sam probao skupe ženske modele, ali ništa nije bilo ovako udobno. Kompresija je čvrsta, ali ne guši, i stvarno ostaje na mjestu cijeli dan."),
-    array("name" => "Ante K.", "text" => "Većina takvih hlačica je pretopla, a ove su stvarno prozračne. Nosio sam ih ispod košulje na vjenčanju i cijelo vrijeme se osjećao sigurno. Bez znojenja, bez zavrtanja."),
-    array("name" => "Krešimir M.", "text" => "Iznenadila me kvaliteta za ovu cijenu. Isto se drugdje prodaje puno skuplje, a ove daju jednak rezultat."),
     array("name" => "Robert Š.", "text" => "Nisam ni znao da tako nešto postoji. Super stvar."),
     array("name" => "Igor B.", "text" => "Odlične za posao i za svečane prilike – ispod odijela se uopće ne vide."),
     array("name" => "Goran S.", "text" => "Spas! Osjećaju se kao druga koža."),
