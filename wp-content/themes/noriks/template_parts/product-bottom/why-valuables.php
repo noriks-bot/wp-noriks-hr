@@ -70,19 +70,19 @@ $vl_vid = function ( $ime, $alt ) use ( $vl_u ) {
 		<h2 class="wsvl__h2">Ne dopustite da vas netko <em>okrade u vlastitom domu</em></h2>
 		<span class="wsvl__oz wsvl__oz--ne">Prije</span>
 		<ul class="wsvl__lst">
-			<li><span class="wsvl__x"><?php echo $vl_svg( $vl_ik['ne'], 12 ); ?></span>U vlastitom domu se <strong>ne osjećate sigurno</strong></li>
-			<li><span class="wsvl__x"><?php echo $vl_svg( $vl_ik['ne'], 12 ); ?></span>Dosta vam je <strong>mjesečnih pretplata</strong> za lažne uzbune i mutne snimke</li>
-			<li><span class="wsvl__x"><?php echo $vl_svg( $vl_ik['ne'], 12 ); ?></span>Ne možete se opustiti kad niste kod kuće jer <strong>brinete zbog krađe paketa ili provale</strong></li>
-			<li><span class="wsvl__x"><?php echo $vl_svg( $vl_ik['ne'], 12 ); ?></span>Ne želite <strong>bušiti rupe</strong>, penjati se na ljestve ni komplicirano montirati</li>
-			<li><span class="wsvl__x"><?php echo $vl_svg( $vl_ik['ne'], 12 ); ?></span>Propustili ste snimke zbog <strong>kašnjenja, zrnate slike ili punjenja baterije</strong></li>
+			<li><span class="wsvl__x"><?php echo $vl_svg( $vl_ik['ne'], 12 ); ?></span><span>U vlastitom domu se <strong>ne osjećate sigurno</strong></span></li>
+			<li><span class="wsvl__x"><?php echo $vl_svg( $vl_ik['ne'], 12 ); ?></span><span>Dosta vam je <strong>mjesečnih pretplata</strong> za lažne uzbune i mutne snimke</span></li>
+			<li><span class="wsvl__x"><?php echo $vl_svg( $vl_ik['ne'], 12 ); ?></span><span>Ne možete se opustiti kad niste kod kuće jer <strong>brinete zbog krađe paketa ili provale</strong></span></li>
+			<li><span class="wsvl__x"><?php echo $vl_svg( $vl_ik['ne'], 12 ); ?></span><span>Ne želite <strong>bušiti rupe</strong>, penjati se na ljestve ni komplicirano montirati</span></li>
+			<li><span class="wsvl__x"><?php echo $vl_svg( $vl_ik['ne'], 12 ); ?></span><span>Propustili ste snimke zbog <strong>kašnjenja, zrnate slike ili punjenja baterije</strong></span></li>
 		</ul>
 		<span class="wsvl__oz">Poslije</span>
 		<ul class="wsvl__lst">
-			<li><span class="wsvl__ok"><?php echo $vl_svg( $vl_ik['da'], 12 ); ?></span>Zaštićeni ste <strong>kristalno jasnom 2K snimkom</strong> danju i noću</li>
-			<li><span class="wsvl__ok"><?php echo $vl_svg( $vl_ik['da'], 12 ); ?></span>Platite jednom i imate zaštitu 0–24 – <strong>bez mjesečne pretplate i skrivenih troškova</strong></li>
-			<li><span class="wsvl__ok"><?php echo $vl_svg( $vl_ik['da'], 12 ); ?></span><strong>Mirno spavate</strong> jer znate da ćete dobiti trenutnu obavijest za ono što je važno</li>
-			<li><span class="wsvl__ok"><?php echo $vl_svg( $vl_ik['da'], 12 ); ?></span>Imate <strong>jasne dokaze</strong> s kojima policija i osiguranje mogu raditi</li>
-			<li><span class="wsvl__ok"><?php echo $vl_svg( $vl_ik['da'], 12 ); ?></span>Postavljate je za <strong>manje od 5 minuta</strong> – odlijepite, zalijepite, povežite, gotovo</li>
+			<li><span class="wsvl__ok"><?php echo $vl_svg( $vl_ik['da'], 12 ); ?></span><span>Zaštićeni ste <strong>kristalno jasnom 2K snimkom</strong> danju i noću</span></li>
+			<li><span class="wsvl__ok"><?php echo $vl_svg( $vl_ik['da'], 12 ); ?></span><span>Platite jednom i imate zaštitu 0–24 – <strong>bez mjesečne pretplate i skrivenih troškova</strong></span></li>
+			<li><span class="wsvl__ok"><?php echo $vl_svg( $vl_ik['da'], 12 ); ?></span><span><strong>Mirno spavate</strong> jer znate da ćete dobiti trenutnu obavijest za ono što je važno</span></li>
+			<li><span class="wsvl__ok"><?php echo $vl_svg( $vl_ik['da'], 12 ); ?></span><span>Imate <strong>jasne dokaze</strong> s kojima policija i osiguranje mogu raditi</span></li>
+			<li><span class="wsvl__ok"><?php echo $vl_svg( $vl_ik['da'], 12 ); ?></span><span>Postavljate je za <strong>manje od 5 minuta</strong> – odlijepite, zalijepite, povežite, gotovo</span></li>
 		</ul>
 	</div>
 </div></section>
