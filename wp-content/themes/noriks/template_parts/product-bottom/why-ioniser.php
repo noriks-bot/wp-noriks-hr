@@ -60,7 +60,7 @@ $io_svg = function ( $d, $s = 24 ) {
 <!-- 2. 4 tezave z ikonami + slika -->
 <section class="wsio__s">
 	<div class="wsio__v wsio__dva wsio__dva--rev">
-		<div class="wsio__media"><img src="<?php echo esc_url( $io_u . 'noriks-ioniser-preporuka.webp' ); ?>" alt="Kupkinja preporučuje NORIKS ionizator zraka" loading="eager" decoding="async"></div>
+		<div class="wsio__media wsio__media--kv"><img src="<?php echo esc_url( $io_u . 'noriks-ioniser-preporuka.webp' ); ?>" alt="Kupkinja preporučuje NORIKS ionizator zraka" loading="eager" decoding="async"></div>
 		<div>
 			<div class="wsio__kicker">ČIST ZRAK</div>
 			<h2 class="wsio__h2">Jer čist dom nije stvarno čist <em>bez čistog zraka</em></h2>
@@ -133,7 +133,7 @@ $io_svg = function ( $d, $s = 24 ) {
 <!-- 5. Statistika + slika -->
 <section class="wsio__s wsio__s--bg">
 	<div class="wsio__v wsio__dva">
-		<div class="wsio__media"><img src="<?php echo esc_url( $io_u . 'noriks-ioniser-razlika.webp' ); ?>" alt="Mišljenje kupkinje s psom i mačkom o NORIKS ionizatoru" loading="eager" decoding="async"></div>
+		<div class="wsio__media wsio__media--kv"><img src="<?php echo esc_url( $io_u . 'noriks-ioniser-razlika.webp' ); ?>" alt="Mišljenje kupkinje s psom i mačkom o NORIKS ionizatoru" loading="eager" decoding="async"></div>
 		<div>
 			<div class="wsio__kicker">REZULTATI KUPACA</div>
 			<h2 class="wsio__h2">Svježiji dom <em>stvarno se osjeti</em></h2>
