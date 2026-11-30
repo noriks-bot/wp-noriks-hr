@@ -261,7 +261,7 @@ $sd_svg = function ( $d, $s = 24 ) {
 .wssd__da,.wssd__ne{margin-right:8px;width:20px;height:20px}
 .wssd__s{padding:48px 0}
 .wssd__dva{grid-template-columns:minmax(0,1fr);gap:26px}.wssd__dva--rev>.wssd__media{order:0}
-.wssd__g3.wssd__kar{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding:4px 2px 4px;background:transparent;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.wssd__g3.wssd__kar{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding:4px 2px 36px;margin-bottom:-32px;background:transparent;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .wssd__g3.wssd__kar::-webkit-scrollbar{display:none}
 .wssd__ugc{grid-template-columns:minmax(0,1fr);gap:22px;padding:18px;margin-top:32px}.wssd__ugcv{max-width:320px;width:100%;margin:0 auto}
 .wssd__kar>.wssd__k{flex:0 0 80%;scroll-snap-align:start}
