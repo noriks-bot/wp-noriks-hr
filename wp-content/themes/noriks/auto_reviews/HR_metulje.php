@@ -1,0 +1,20 @@
+<?php
+// NORIKS kucica za leptire | prirodno drvo, oblik kapljice — mnenja kupcev (11 prevedenih z originala + 5 po vsebini originala). Hrvaska imena, brez tujih znamk.
+$auto_reviews_en = array(
+    array("name" => "Karmen L.", "text" => "Prvo što gosti primijete kad uđu u dvorište. Prije sam imala dvije plastične kućice za leptire i nijedna nije izdržala dulje od jedne sezone. Ova je vani od proljeća i još uvijek izgleda kao nova. Sestra me pitala gdje sam je kupila prije nego što je uopće sjela."),
+    array("name" => "Jelena H.", "text" => "Kupila sam je mami za Majčin dan i još uvijek je tema nedjeljnih razgovora. Ima vrt desetljećima i zapravo ima sve. Objesila ju je pored gredice i sad mi svaki tjedan šalje fotografije posudice. Jednostavan poklon, a veći pogodak nego što sam očekivala."),
+    array("name" => "Biserka M.", "text" => "Visi potpuno mirno, čak i na našem vjetru. Bojala sam se da će se ljuljati za vjetrovitih dana, ali oblik kapljice zaista radi ono što piše. Nakon šest mjeseci drvo lijepo stari, ništa se nije iskrivilo kao kod jeftinije kućice koju sam imala prije."),
+    array("name" => "Mihael V.", "text" => "Držite posudicu punom i stvarno ćete vidjeti posjetitelje. Nisam znao što da očekujem. Počeo sam stavljati malo vlažnog pijeska i vode u posudicu kako piše u uputama i sad mi nekoliko puta tjedno svrate mali leptiri i noćni leptirići. Dobra cijena za ono što dobijete."),
+    array("name" => "Lidija S.", "text" => "Cijenim što proizvod nije bio prenapuhan. Pročitala sam dovoljno da znam da se većina leptira zapravo ne skriva u ovakvim kućicama i stranica je to iskreno rekla. Ovo je stvarno lijep komad za vrt, a posudica je zgodan i koristan dodatak, točno ono što sam htjela."),
+    array("name" => "Renata M.", "text" => "Najljepša stvar u mom dvorištu. Kupila sam je za mjesto pored cvjetnih gredica. Iskreno, nisam puno očekivala, ali drvo i detalji uživo izgledaju puno bolje nego na fotografijama."),
+    array("name" => "Tomislav D.", "text" => "Kupio sam jednu za punicu. Njoj je nemoguće nešto kupiti, ima svaku vrtnu sitnicu koje se možete sjetiti. Ovo je bilo dovoljno drugačije da se stvarno iznenadila. Jednostavno, dobro izrađeno, samo je objesite."),
+    array("name" => "Danijela A.", "text" => "Samo da upozorim, kućica je manja nego što izgleda na slikama. Kad sam je objesila, ta veličina se ipak bolje uklopila uz moje gredice nego što bi nešto veće. Jednu zvjezdicu manje samo zato što bih voljela da sam unaprijed znala veličinu."),
+    array("name" => "Petra K.", "text" => "Pravo drvo, a ne obojena roba. Imala sam jeftinu obojenu kućicu za leptire koja se počela ljuštiti nakon jednog ljeta. Ova je od neobrađenog drva i to se vidi, nema ni mirisa kemikalija. Izgleda kao da pripada vani."),
+    array("name" => "Goran H.", "text" => "Prije kupnje sam se informirao i znao sam da se većina leptira zapravo ne sklanja u ovakve kućice. Nisam to ni tražio, samo sam htio nešto lijepo uz cvijeće. Posudicu stvarno posjećuju. Radi točno ono što sam htio."),
+    array("name" => "Ljerka F.", "text" => "Prije kupnje sam usporedila nekoliko drvenih kućica za leptire i ova se pokazala bolje za manje novca. Objesila sam je uz ogradu pokraj vrta."),
+    array("name" => "Snježana B.", "text" => "Stigla je spremna za vješanje, bez ikakvog sastavljanja. Objesila sam je na granu jabuke za dvije minute i od tada je ujutro s kavom prvo pogledam."),
+    array("name" => "Vesna R.", "text" => "Imam samo mali balkon u stanu, a kućica se lijepo uklopila na ogradu među tegle s cvijećem. Nisam mislila da će na balkonu izgledati tako lijepo."),
+    array("name" => "Marija Š.", "text" => "Uzela sam paket od dvije, jednu za sebe i jednu za susjedu. Obje vise uz gredice i svaka posudica ima svoje posjetitelje."),
+    array("name" => "Zdenka P.", "text" => "Drvo je lijepo izbrušeno, bez boje i laka, pa unuci mogu slobodno dirati. Svako jutro trče provjeriti je li netko svratio do posudice."),
+    array("name" => "Ankica T.", "text" => "Paket je stigao brzo, platila sam pouzećem. Kućica je bila lijepo zapakirana, s užetom za vješanje, i odmah je otišla na stup pokraj vrta."),
+);

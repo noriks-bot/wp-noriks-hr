@@ -48,6 +48,7 @@ function noriks_product_type_map() : array {
     'puncher' => array( 'orto-puncher' ),
     'trainer' => array( 'orto-trainer' ),
     'calmpulse' => array( 'orto-calmpulse' ),
+    'metulje' => array( 'orto-metulje' ),
     'warming' => array( 'orto-warming' ),
     'cozymat' => array( 'orto-cozymat' ),
     'bidet' => array( 'orto-bidet' ),
