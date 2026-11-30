@@ -1,100 +1,237 @@
 <?php
 /**
- * NORIKS ShiftClog — why sekcije po natancni strukturi originala (thesnuggisandals.com/products/the-snuggi-work-clogs). Generirano s struk.py.
+ * product-bottom: NORIKS ShiftClog — radne klompe s mekanim đonom (orto-shiftclog).
  *
- * STRUKTURA ORIGINALA:
-   1. naslov HAPPY FEET FROM ALL OVER AUSTRALIA + karusel 10 fotografij kupcev s klompami - pri nas karusel 6 fotografij z originala (fotografije s tujo znamko na vrecki, majici in vlozkih izpuscene)
-   2. besedilo levo, slika desno: Say goodbye to rigid footwear + infografika tenisica proti klompi (slika z napisi; napisi lokalizirani, 'priporocilo ortopeda' zamenjano z 'za cijeli dan na nogama'); zdravstvene trditve (zivci, kolena, kukovi) izpuscene
-   3. slika levo (obicne cipele vs klompe, stopala), besedilo desno: Experience the freedom of natural movement
-   4. besedilo levo, slika desno (moski s klompami v ambulanti): Recommended by orthopedists - pri nas brez trditve o priporocilu strokovnjakov: za vsakodnevno nosenje, delo in zunaj
-   5. slika levo (4 detajli: lako obuvanje, sirok prednji dio, potpora pete, protiv klizanja), besedilo desno s 5 kljukicami (All day comfort) - zdravstvene trditve (artritis, nevropatija, plantarni fasciitis, cirkulacija) izpuscene
-   6. besedilo levo, znacka 30 dni + podpis desno (100% Satisfaction Guarantee) - pri nas 30 dana za povrat ob sliki 120.000 kupaca (tuj podpis in znacka izpusceni)
-   7. mreza mnenj kupcev s fotografijami (153 mnenj) - pri nas 4 mnenja s fotografijami z originala, prevedena
-   8. Why choose us: 3 ikone (dostava, povrat, podpora) - pri nas skupna sekcija NORIKS pogoji na koncu
-   9. As seen in (logotipi tujih medijev) - IZPUSCENO: tuje znamke
-   10. FAQ 8 vprasanj - pri nas FAQ v sekciji mnenj (Informacije o proizvodu)
- * BARVA ORIGINALA: #5981f7 (modra plosca in gumbi na originalu); svetel ton za --bg #e4ebfe, akcent #4a6bcd
+ * 30.11.2026 (Jože, vrstica 12): opisni bloki zamenjani z novimi sekcijami po zgledu
+ * (NORIKS-shiftclog-za-programerja: sekcije-HR.html + sekcije.css, razredi fis-*, isti sistem kot why-winecooler.php).
+ * Vrstni red: 4 razlogi -> video hero -> narejene za cel dan + 3 videi -> kje jih nositi (3 videi)
+ * -> 4 podrobnosti (ikone) -> čiščenje (video) -> paket 3 parov (slika + cena).
+ * Izbira paketa, zavihki, ocene in FAQ ostanejo (reviews.php / auto_reviews).
+ * Videi, ikone in slika paketa: img/shiftclog/.
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
+$nsc = get_template_directory_uri() . '/img/shiftclog/';
 ?>
-<div class="wsshiftclog">
-<section class="wsshiftclog__s wsshiftclog__s--bg"><div class="wsshiftclog__v"><div class="wsshiftclog__kicker wsshiftclog__c">Iskustva kupaca</div><h2 class="wsshiftclog__h2 wsshiftclog__c">Sretna stopala <em>nakon cijele smjene</em></h2><p class="wsshiftclog__p wsshiftclog__c">Medicinske sestre, kuhari, njegovatelji i svi koji cijeli dan stoje – nose ih na poslu, kod kuće i vani.</p><div class="wsshiftclog__grid wsshiftclog__g4 wsshiftclog__kar"><div class="wsshiftclog__k"><div class="wsshiftclog__km"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/shiftclog/noriks-shiftclog-kupac-1.webp' ); ?>" alt="" loading="eager" decoding="async"></div></div><div class="wsshiftclog__k"><div class="wsshiftclog__km"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/shiftclog/noriks-shiftclog-kupac-2.webp' ); ?>" alt="" loading="eager" decoding="async"></div></div><div class="wsshiftclog__k"><div class="wsshiftclog__km"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/shiftclog/noriks-shiftclog-kupac-3.webp' ); ?>" alt="" loading="eager" decoding="async"></div></div><div class="wsshiftclog__k"><div class="wsshiftclog__km"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/shiftclog/noriks-shiftclog-kupac-4.webp' ); ?>" alt="" loading="eager" decoding="async"></div></div><div class="wsshiftclog__k"><div class="wsshiftclog__km"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/shiftclog/noriks-shiftclog-kupac-7.webp' ); ?>" alt="" loading="eager" decoding="async"></div></div><div class="wsshiftclog__k"><div class="wsshiftclog__km"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/shiftclog/noriks-shiftclog-kupac-8.webp' ); ?>" alt="" loading="eager" decoding="async"></div></div></div></div></section>
-<section class="wsshiftclog__s"><div class="wsshiftclog__v wsshiftclog__dva"><div class="wsshiftclog__media wsshiftclog__media--cela"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/shiftclog/noriks-shiftclog-usporedba-tenisice.webp' ); ?>" alt="Recite zbogom tvrdim i neudobnim cipelama" loading="eager" decoding="async"></div><div><div class="wsshiftclog__kicker">Zbogom krutoj obući</div><h2 class="wsshiftclog__h2">Recite zbogom <em>tvrdim i neudobnim</em> cipelama</h2><p class="wsshiftclog__p">Muče li vas krute, neudobne cipele koje do kraja dana postanu teške i stežu? Klasična obuća često ne prati prirodan pokret stopala – i nakon duge smjene to osjetite u cijelom tijelu.</p><p class="wsshiftclog__p">Vrijeme je da ostavite tvrde đonove koji ne prate vaš korak. NORIKS ShiftClog su lagane i fleksibilne klompe s debelim, mekanim đonom – napravljene za one koji su cijeli dan na nogama.</p><p class="wsshiftclog__zak">Lagane, fleksibilne i mekane – od prvog koraka.</p></div></div></section>
-<section class="wsshiftclog__s wsshiftclog__s--bg"><div class="wsshiftclog__v wsshiftclog__dva wsshiftclog__dva--rev"><div class="wsshiftclog__media wsshiftclog__media--cela"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/shiftclog/noriks-shiftclog-obicne-cipele-vs-klompe.webp' ); ?>" alt="Osjetite slobodu prirodnog koraka" loading="eager" decoding="async"></div><div><div class="wsshiftclog__kicker">Prirodan pokret</div><h2 class="wsshiftclog__h2">Osjetite slobodu <em>prirodnog koraka</em></h2><p class="wsshiftclog__p">Odabrati NORIKS ShiftClog znači odabrati udobnost i prirodan osjećaj pri hodu. Klompe su toliko mekane da imate osjećaj kao da hodate po jastucima – a stopalo je i dalje zaštićeno i dobro poduprto.</p><p class="wsshiftclog__p">Prednji dio je širok pa prsti imaju dovoljno mjesta za pokret i zrak, upravo onako kako stopalo prirodno želi. Fleksibilan đon prati svaki korak, a mekano jastučenje drži stopalo stabilnim.</p><p class="wsshiftclog__zak">Širok prednji dio, fleksibilan đon, mekano jastučenje.</p></div></div></section>
-<section class="wsshiftclog__s"><div class="wsshiftclog__v wsshiftclog__dva"><div class="wsshiftclog__media"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/shiftclog/noriks-shiftclog-cijeli-dan-na-nogama.webp' ); ?>" alt="Napravljene za cijeli dan na nogama" loading="eager" decoding="async"></div><div><div class="wsshiftclog__kicker">Za posao i slobodno vrijeme</div><h2 class="wsshiftclog__h2">Napravljene za <em>cijeli dan na nogama</em></h2><p class="wsshiftclog__p">NORIKS ShiftClog su osmišljene za svakodnevno nošenje – na poslu, kod kuće i vani. Ergonomski oblik i mekan đon pružaju iznimnu udobnost i potporu kroz cijeli dan.</p><p class="wsshiftclog__p">Nose ih oni koji najviše stoje i hodaju: u bolnici, kuhinji, domu za starije, trgovini ili vrtu. Lako se obuju, lako se čiste i ostaju udobne i nakon duge smjene.</p><p class="wsshiftclog__zak">Hodajte sigurno – stopala su dobro poduprta od jutra do večeri.</p></div></div></section>
-<section class="wsshiftclog__s wsshiftclog__s--bg"><div class="wsshiftclog__v wsshiftclog__dva wsshiftclog__dva--rev"><div class="wsshiftclog__media wsshiftclog__media--cela"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/shiftclog/noriks-shiftclog-detalji.webp' ); ?>" alt="Cjelodnevna udobnost, jednostavno" loading="eager" decoding="async"></div><div><div class="wsshiftclog__kicker">Udobnost bez kompliciranja</div><h2 class="wsshiftclog__h2">Cjelodnevna udobnost, <em>jednostavno</em></h2><p class="wsshiftclog__p">Sve što stopalu treba za dugu smjenu – u jednoj laganoj klompi.</p><ul class="wsshiftclog__kv"><li><em>Fleksibilna potpora</em> – stopala ostaju opuštena, a đon prati svaki pokret.</li><li><em>Mekan korak</em> – debeli, mekani đon i jastučenje pete ublažavaju svaki korak.</li><li><em>Lako obuvanje</em> – samo uvucite stopalo, bez vezica i kopčanja.</li><li><em>Prostor za prste</em> – širok prednji dio pušta prste da se prirodno rašire.</li><li><em>Spremne za svaki dan</em> – lagane, s đonom protiv klizanja, za posao, kuću i vani.</li></ul><p class="wsshiftclog__zak">Lagane, mekane i spremne za svaku smjenu.</p></div></div></section>
-<section class="wsshiftclog__s"><div class="wsshiftclog__v wsshiftclog__dva"><div class="wsshiftclog__media wsshiftclog__media--cela"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/shiftclog/noriks-shiftclog-udobnost.webp' ); ?>" alt="Zadovoljni ste – ili vraćamo novac" loading="eager" decoding="async"></div><div><div class="wsshiftclog__kicker">Bez rizika</div><h2 class="wsshiftclog__h2">Zadovoljni ste – <em>ili vraćamo novac</em></h2><p class="wsshiftclog__p">Želimo da kupujete bez ikakvog rizika. Zato imate 30 dana da NORIKS ShiftClog isprobate – na poslu, kod kuće ili u šetnji.</p><p class="wsshiftclog__p">Ako vam se ne sviđaju ili vam ne odgovaraju, jednostavno ih vratite i dobivate novac natrag. Plaćate pouzećem kad paket stigne, a dostava je besplatna za narudžbe iznad 70 €.</p><p class="wsshiftclog__zak">Više od 120.000 kupaca već kupuje uz NORIKS – prosječna ocjena 4,8.</p></div></div></section>
-<section class="wsshiftclog__s wsshiftclog__s--bg"><div class="wsshiftclog__v"><div class="wsshiftclog__kicker wsshiftclog__c">Recenzije kupaca</div><h2 class="wsshiftclog__h2 wsshiftclog__c">Što kažu oni <em>koji ih nose</em></h2><p class="wsshiftclog__p wsshiftclog__c">Fotografije i iskustva kupaca koji su ih već isprobali na poslu.</p><div class="wsshiftclog__grid wsshiftclog__g4"><div class="wsshiftclog__k"><div class="wsshiftclog__km"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/shiftclog/noriks-shiftclog-mnenje-1.webp' ); ?>" alt="Kolegica ih je nosila prva i pitala sam gdje ih je kupila. Sad ih nosi pola odjela. Jako udobne, hvala!" loading="eager" decoding="async"></div><div class="wsshiftclog__kt"><span class="wsshiftclog__zv">★★★★★</span><p>Kolegica ih je nosila prva i pitala sam gdje ih je kupila. Sad ih nosi pola odjela. Jako udobne, hvala!</p><span class="wsshiftclog__ime"><i class="wsshiftclog__av" aria-hidden="true">A</i>Anđela H.</span></div></div><div class="wsshiftclog__k"><div class="wsshiftclog__km"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/shiftclog/noriks-shiftclog-mnenje-2.webp' ); ?>" alt="Kupila sam 2 para i obožavam ih. I nekoliko kolegica ih je uzelo – kupite, nećete požaliti." loading="eager" decoding="async"></div><div class="wsshiftclog__kt"><span class="wsshiftclog__zv">★★★★★</span><p>Kupila sam 2 para i obožavam ih. I nekoliko kolegica ih je uzelo – kupite, nećete požaliti.</p><span class="wsshiftclog__ime"><i class="wsshiftclog__av" aria-hidden="true">S</i>Suzana M.</span></div></div><div class="wsshiftclog__k"><div class="wsshiftclog__km"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/shiftclog/noriks-shiftclog-mnenje-3.webp' ); ?>" alt="Odlične radne cipele – lako se čiste i udobne su za nošenje cijeli dan." loading="eager" decoding="async"></div><div class="wsshiftclog__kt"><span class="wsshiftclog__zv">★★★★★</span><p>Odlične radne cipele – lako se čiste i udobne su za nošenje cijeli dan.</p><span class="wsshiftclog__ime"><i class="wsshiftclog__av" aria-hidden="true">S</i>Sandra L.</span></div></div><div class="wsshiftclog__k"><div class="wsshiftclog__km"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/shiftclog/noriks-shiftclog-mnenje-ured.webp' ); ?>" alt="Radim u zdravstvu i satima sam na nogama. Iznimno udobne, lagane i mekane – kao da hodam po oblacima." loading="eager" decoding="async"></div><div class="wsshiftclog__kt"><span class="wsshiftclog__zv">★★★★★</span><p>Radim u zdravstvu i satima sam na nogama. Iznimno udobne, lagane i mekane – kao da hodam po oblacima.</p><span class="wsshiftclog__ime"><i class="wsshiftclog__av" aria-hidden="true">R</i>Ružica K.</span></div></div></div></div></section>
-<section class="wsshiftclog__s npg-s"><?php $npg = array( 'izdelek' => 'NORIKS ShiftClog', 'barva' => '#5981f7' ); include __DIR__ . '/noriks-pogoji.php'; ?></section>
-</div>
+<section class="fis-science"><div class="fis-wrap"><div class="fis-box"><h2 class="fis-title">4 razloga zašto ih nose oni koji cijeli dan stoje</h2><div class="fis-grid">
+<div class="fis-card"><h3 class="fis-card-title">Mekan đon</h3><p class="fis-card-text">Debeli, mekani đon i <strong>jastučenje pete</strong> ublažavaju svaki korak.</p></div>
+<div class="fis-card"><h3 class="fis-card-title">Prostor za prste</h3><p class="fis-card-text">Širok prednji dio – <strong>prsti se prirodno rašire</strong>.</p></div>
+<div class="fis-card"><h3 class="fis-card-title">Protiv klizanja</h3><p class="fis-card-text">Gazište <strong>drži vas sigurnima</strong> na pločicama i mokrom podu.</p></div>
+<div class="fis-card"><h3 class="fis-card-title">Lagane</h3><p class="fis-card-text">Fleksibilne i lagane – <strong>prate pokret stopala</strong>.</p></div>
+</div></div></div></section>
+
+<section class="fis-hero"><video class="fis-hero-vid" src="<?php echo esc_url( $nsc . 'noriks-shiftclog-hero.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-hero-overlay"></div><div class="fis-hero-inner"><h2 class="fis-hero-title">Kraj smjene, a stopala još dobro.</h2></div></section>
+
+<section class="fis-experts"><div class="fis-wrap fis-exp-grid"><div class="fis-exp-quote"><h2 class="fis-h2">Napravljene za cijeli dan na nogama</h2>
+<p>Za razliku od krutih cipela s tvrdim đonom, NORIKS ShiftClog <strong>prate prirodan pokret stopala</strong>. Debeli mekani đon ublažava korak, širok prednji dio daje prstima mjesta, a gazište drži vas sigurnima.</p>
+<p>✔ Mekan đon i jastučenje pete<br>✔ Samo uvucite stopalo – bez vezica<br>✔ Crna, bež i krem, veličine 36–47</p>
+<p class="fis-exp-author"><strong>Pogledajte izbliza</strong><br>Đon, fleksibilnost i boje.</p></div>
+<div class="fis-exp-cards">
+<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-product.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Mekan đon</div><div class="fis-exp-role">Jastučenje pete</div></div></div>
+<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-flex.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Fleksibilne</div><div class="fis-exp-role">Prate svaki korak</div></div></div>
+<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-colors.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Tri boje</div><div class="fis-exp-role">Crna, bež i krem</div></div></div>
+</div></div></section>
+
+<section class="fis-thermo"><div class="fis-wrap"><p class="fis-eyebrow">Gdje ih nositi</p><h2 class="fis-h2 fis-center">U kuhinji, na mokrom podu i u vrtu</h2><div class="fis-thermo-grid">
+<div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-chef.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">Cijela smjena u kuhinji</div></div>
+<div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-wet.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">Sigurno na mokrom podu</div></div>
+<div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-garden.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">Kod kuće i u vrtu</div></div>
+</div></div></section>
+
+<section class="fis-upg"><div class="fis-wrap"><h2 class="fis-h2 fis-center">Detalji koji čine razliku</h2><div class="fis-upg-grid">
+<div class="fis-upg-card"><img class="fis-upg-ico" alt="" src="<?php echo esc_url( $nsc . 'ikona-1.svg' ); ?>"><div class="fis-upg-title">Debeli mekani đon</div><p class="fis-upg-text">Ublažava svaki korak, i nakon duge smjene.</p></div>
+<div class="fis-upg-card"><img class="fis-upg-ico" alt="" src="<?php echo esc_url( $nsc . 'ikona-2.svg' ); ?>"><div class="fis-upg-title">Širok prednji dio</div><p class="fis-upg-text">Prsti imaju dovoljno mjesta za pokret i zrak.</p></div>
+<div class="fis-upg-card"><img class="fis-upg-ico" alt="" src="<?php echo esc_url( $nsc . 'ikona-3.svg' ); ?>"><div class="fis-upg-title">Gazište protiv klizanja</div><p class="fis-upg-text">Sigurno na pločicama i mokrim podlogama.</p></div>
+<div class="fis-upg-card"><img class="fis-upg-ico" alt="" src="<?php echo esc_url( $nsc . 'ikona-4.svg' ); ?>"><div class="fis-upg-title">Lako obuvanje</div><p class="fis-upg-text">Samo uvucite stopalo – bez vezica i kopčanja.</p></div>
+</div></div></section>
+
+<section class="fis-eng"><div class="fis-wrap fis-row2"><div class="fis-row2-copy"><h2 class="fis-h2">Čiste se za minutu</h2><p>Isperite ih pod mlazom vode ili obrišite vlažnom krpom – i spremne su za sljedeću smjenu.</p></div><div class="fis-row2-media nk-media nk-wide"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-rinse.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video></div></div></section>
+
+<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><img src="<?php echo esc_url( $nsc . 'noriks-shiftclog-3-para.jpg' ); ?>" alt="NORIKS ShiftClog" loading="lazy"></div><div class="fis-row2-copy"><p class="fis-eyebrow">ISPLATIVA KUPNJA</p><h2 class="fis-h2">Jedan par za posao, jedan za kuću, jedan za vrt</h2><p>Jedan par stoji <span data-price="1">47,99 €</span>. U paketu od 3 para plaćate <span data-price="3">101,97 €</span>, odnosno samo <span data-price="3-unit">33,99 €</span> po paru. Uz 30 dana za povrat novca ili zamjenu veličine.</p></div></div></section>
+
 <style>
-.wsshiftclog{color:#1c1c1c;font-family:inherit}
-.wsshiftclog__s{padding:56px 0;background:#fff}.wsshiftclog__s--bg{background:#f4f3ef}
-.wsshiftclog__v{width:100%;max-width:1240px;margin:0 auto;padding:0 24px;box-sizing:border-box}
-.wsshiftclog__c{text-align:center}
-.wsshiftclog__kicker{font-size:13px;letter-spacing:1px;text-transform:uppercase;color:#555;margin:0 0 8px;font-weight:700}
-.wsshiftclog__h2{font-size:clamp(24px,3vw,34px);font-weight:800;line-height:1.2;margin:0 0 18px;color:#1c1c1c}.wsshiftclog__h2 em{font-style:italic}
-.wsshiftclog__p{font-size:15.5px;line-height:1.65;color:#333;margin:0 0 14px}
-.wsshiftclog__zak{font-size:16px;font-weight:800;line-height:1.5;margin:16px 0 0}
-.wsshiftclog__traka{padding:36px 0;background:linear-gradient(135deg,#eef1f7 0%,#f8f6f1 100%);color:#1c1c1c}.wsshiftclog__tmreza{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.wsshiftclog__tk{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid rgba(29,43,79,.08);border-radius:16px;padding:20px 18px;box-shadow:0 8px 24px rgba(29,43,79,.08)}.wsshiftclog__ti{flex:0 0 52px;width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#1d2b4f,#33477a);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 14px rgba(29,43,79,.25)}.wsshiftclog__tt strong{display:block;font-size:16.5px;font-weight:800;line-height:1.25;color:#1c1c1c}.wsshiftclog__tt span{display:block;font-size:13.5px;line-height:1.4;color:#5a5f6b;margin-top:3px}@media (max-width:860px){.wsshiftclog__traka{padding:28px 0}.wsshiftclog__tmreza{grid-template-columns:1fr 1fr;gap:12px}.wsshiftclog__tk{flex-direction:column;text-align:center;padding:18px 12px;gap:10px}.wsshiftclog__tt strong{font-size:15px}}
-.wsshiftclog__red4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center}.wsshiftclog__red4 strong{display:block;font-size:18px;font-weight:800}.wsshiftclog__red4 span{font-size:13.5px;opacity:.85}
-.wsshiftclog__dva{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.wsshiftclog__dva--12{grid-template-columns:1fr 2fr;margin-top:10px}.wsshiftclog__dva--rev>div:first-child{order:2}.wsshiftclog__dva--tab{grid-template-columns:1fr 1.15fr}
-.wsshiftclog__media{border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.10);aspect-ratio:4/5;background:#fff}
-.wsshiftclog__media img,.wsshiftclog__media video{width:100%;height:100%;object-fit:cover;display:block}
-.wsshiftclog__media--cela{aspect-ratio:auto}.wsshiftclog__media--cela img,.wsshiftclog__media--cela video{height:auto;object-fit:contain}
-.wsshiftclog__polna{border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.10);margin-top:10px}.wsshiftclog__polna img,.wsshiftclog__polna video{width:100%;height:auto;display:block}
-.wsshiftclog__grid{display:grid;gap:22px;margin-top:22px}.wsshiftclog__g2{grid-template-columns:repeat(2,1fr)}.wsshiftclog__g3{grid-template-columns:repeat(3,1fr)}.wsshiftclog__g4{grid-template-columns:repeat(4,1fr)}.wsshiftclog__g5{grid-template-columns:repeat(5,1fr)}
-.wsshiftclog__k{background:#fff;border:1px solid #e6e6e6;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
-.wsshiftclog__k--temna{background:#1d2b4f;border:0}.wsshiftclog__k--temna p,.wsshiftclog__k--temna strong{color:#fff}
-.wsshiftclog__km img,.wsshiftclog__km video{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}.wsshiftclog__km--v video{aspect-ratio:9/16}.wsshiftclog__km--l img,.wsshiftclog__km--l video{aspect-ratio:16/9}
-.wsshiftclog__kt{padding:16px 18px 20px}.wsshiftclog__kt strong{display:block;font-size:16.5px;margin-bottom:6px}.wsshiftclog__kt p{margin:0;font-size:15px;line-height:1.6;color:#333}
-.wsshiftclog__ime{display:block;margin-top:8px;font-weight:700;font-size:14px}.wsshiftclog__zv{color:#e0a33c;letter-spacing:2px;display:block;margin-bottom:6px}
-.wsshiftclog__red3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:6px 0 18px}.wsshiftclog__red3 div{background:#fff;border-radius:12px;padding:12px;text-align:center;border:1px solid #eee}.wsshiftclog__red3 strong{display:block;font-size:15px}.wsshiftclog__red3 span{font-size:13px;color:#555}
-.wsshiftclog__tocke{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}.wsshiftclog__tocke li{display:flex;gap:14px;align-items:flex-start;list-style:none}
-.wsshiftclog__st{flex:0 0 40px;height:40px;border-radius:50%;background:#1d2b4f;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:14px}.wsshiftclog__tocke p{margin:4px 0 0;font-size:15px;line-height:1.6;color:#333}
-.wsshiftclog__kv{list-style:none;margin:0 0 6px;padding:0}.wsshiftclog__kv li{position:relative;padding-left:30px;margin:0 0 12px;font-size:15.5px;line-height:1.55;list-style:none}
-.wsshiftclog__kv li::before{content:"\2713";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:#1d2b4f;color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center}
-.wsshiftclog__tw{overflow-x:auto}.wsshiftclog__tab{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;font-size:15px}
-.wsshiftclog__tab th,.wsshiftclog__tab td{padding:12px 14px;border-bottom:1px solid #eee;text-align:center}.wsshiftclog__tab th{background:#1d2b4f!important;color:#fff!important;font-weight:700}.wsshiftclog__tab td:first-child,.wsshiftclog__tab th:first-child{text-align:left}
-.wsshiftclog__thimg{display:block;width:96px;max-width:100%;height:auto;margin:0 auto 8px;border-radius:10px}.wsshiftclog__th span{display:block}
-.wsshiftclog__km--ikona{padding:22px 0 0;text-align:center}.wsshiftclog__km--ikona img{width:72px;height:72px;aspect-ratio:auto;object-fit:contain;margin:0 auto}.wsshiftclog__km--ikona+.wsshiftclog__kt{text-align:center}
-.wsshiftclog__da{color:#1f8a4c;font-weight:800}.wsshiftclog__ne{color:#c0392b;font-weight:800}
-.wsshiftclog__plavo{background:#1d2b4f;color:#fff;text-align:center;font-weight:700;padding:12px 16px;margin:-56px 0 40px;font-size:15px}
-.wsshiftclog__pog{margin-top:22px}.wsshiftclog__pog>div{background:#fff;border-radius:14px;box-shadow:0 6px 20px rgba(0,0,0,.07);padding:22px 16px}.wsshiftclog__pog span{color:#444;opacity:1}
-.wsshiftclog__sred{display:grid;grid-template-columns:1fr minmax(240px,340px) 1fr;gap:36px;align-items:center;margin-top:18px}.wsshiftclog__sc{display:flex;flex-direction:column;gap:28px}.wsshiftclog__sf strong{display:block;font-size:19px;font-weight:800;margin:0 0 6px}.wsshiftclog__sf strong::after{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;background:#d58a28;margin-left:8px;vertical-align:middle}.wsshiftclog__sf p{margin:0;font-size:15px;line-height:1.6;color:#333}.wsshiftclog__sm img,.wsshiftclog__sm video{width:100%;height:auto;display:block}
-.wsshiftclog__karw{position:relative}.wsshiftclog__kar{grid-auto-flow:column;grid-auto-columns:calc((100% - 44px)/3);grid-template-columns:none!important;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.wsshiftclog__kar::-webkit-scrollbar{display:none}.wsshiftclog__kar>*{scroll-snap-align:start}
-.wsshiftclog__pus{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.18);font-size:22px;line-height:42px;cursor:pointer;z-index:2;color:#1d2b4f;padding:0}.wsshiftclog__pus--l{left:-14px}.wsshiftclog__pus--d{right:-14px}
-@media (max-width:860px){.wsshiftclog__kar{grid-auto-columns:82%}.wsshiftclog__pus--l{left:4px}.wsshiftclog__pus--d{right:4px}}
-@media (max-width:860px){.wsshiftclog__s{padding:38px 0}.wsshiftclog__dva{grid-template-columns:1fr;gap:22px}.wsshiftclog__dva--rev>div:first-child{order:0}
-.wsshiftclog__sred{grid-template-columns:1fr;gap:22px}.wsshiftclog__sm{max-width:300px;margin:0 auto;order:-1}.wsshiftclog__g3,.wsshiftclog__g4,.wsshiftclog__g5{grid-template-columns:1fr 1fr}.wsshiftclog__red4{grid-template-columns:1fr 1fr}.wsshiftclog__plavo{margin-top:-38px}}
-@media (max-width:560px){.wsshiftclog__g2,.wsshiftclog__g3,.wsshiftclog__g4{grid-template-columns:1fr}}
-.wsshiftclog__polna--ar img,.wsshiftclog__polna--ar video{aspect-ratio:var(--ar);object-fit:cover;height:auto}
-@media (max-width:560px){.wsshiftclog__polna--ar img,.wsshiftclog__polna--ar video{aspect-ratio:4/3}}
-@media (max-width:560px){.wsshiftclog__tab{font-size:13px}.wsshiftclog__tab th,.wsshiftclog__tab td{padding:10px 6px}.wsshiftclog__tab th:first-child,.wsshiftclog__tab td:first-child{padding-left:10px}}
-/* dizajn.py */
-.wsshiftclog__s{padding:72px 0}.wsshiftclog__s.wsshiftclog__s--bg{background:#e4ebfe}.wsshiftclog__s.wsshiftclog__traka{padding:40px 0}.wsshiftclog__s.wsshiftclog__traka:not(.wsshiftclog__s--bg){background:#fff}
-.wsshiftclog__kicker{color:#4a6bcd;letter-spacing:1.8px;font-size:12.5px}.wsshiftclog__kicker::before{content:"";display:inline-block;width:22px;height:2px;background:#5981f7;vertical-align:middle;margin:-2px 10px 0 0;border-radius:2px}
-.wsshiftclog__h2 em{color:#4a6bcd}.wsshiftclog__dva .wsshiftclog__zak{border-left:3px solid #5981f7;padding-left:14px}
-.wsshiftclog__media,.wsshiftclog__polna{box-shadow:0 14px 34px rgba(89,129,247,.22);border:1px solid rgba(89,129,247,.25)}
-.wsshiftclog__k{border:1px solid rgba(89,129,247,.35);border-radius:16px;box-shadow:0 6px 18px rgba(0,0,0,.05);transition:transform .2s,box-shadow .2s}.wsshiftclog__k:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(89,129,247,.22)}
-.wsshiftclog__pog>div{border:1px solid rgba(89,129,247,.35);border-radius:16px;padding:28px 18px;transition:transform .2s,box-shadow .2s}.wsshiftclog__pog>div:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(89,129,247,.22)}
-span.wsshiftclog__pi{opacity:1;width:58px;height:58px;border-radius:50%;background:#cdd9fd;border:1px solid #5981f7;color:#4a6bcd;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}.wsshiftclog__pi svg{width:28px;height:28px}
-.wsshiftclog__red4:not(.wsshiftclog__pog)>div{background:#fff;border:1px solid rgba(89,129,247,.35);border-radius:16px;padding:24px 16px;box-shadow:0 6px 18px rgba(0,0,0,.05)}.wsshiftclog__red3 span.wsshiftclog__pi{width:44px;height:44px;margin-bottom:8px}.wsshiftclog__red3 .wsshiftclog__pi svg{width:22px;height:22px}.wsshiftclog__red3>div{border-color:rgba(89,129,247,.35)}
-.wsshiftclog__pog strong{color:#1c1c1c}.wsshiftclog__st,.wsshiftclog__kv li::before{background:#4a6bcd}.wsshiftclog__tab th{background:#4a6bcd!important}
-.wsshiftclog__ti{background:linear-gradient(135deg,#4a6bcd,#728cd8);box-shadow:0 6px 14px rgba(74,107,205,.30)}.wsshiftclog__tk{border-color:rgba(89,129,247,.30)}
-.wsshiftclog__ime{display:flex;align-items:center;gap:10px}.wsshiftclog__av{flex:0 0 34px;width:34px;height:34px;border-radius:50%;background:#cdd9fd;border:1px solid #5981f7;color:#4a6bcd;font-style:normal;font-weight:800;font-size:14px;display:inline-flex;align-items:center;justify-content:center}
-div.wsshiftclog__pog{text-align:center;border:1px solid rgba(89,129,247,.35);border-radius:16px;transition:transform .2s,box-shadow .2s}div.wsshiftclog__pog:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(89,129,247,.22)}div.wsshiftclog__pog>strong,div.wsshiftclog__pog>span:not(.wsshiftclog__pi){display:block}
-.wsshiftclog__k--ik .wsshiftclog__kt{text-align:center;padding:28px 20px}
-.wsshiftclog__pus{color:#4a6bcd}.wsshiftclog__plavo{background:#4a6bcd;margin-top:-72px}.wsshiftclog__k--temna{background:#4a6bcd}
-@media (max-width:860px){.wsshiftclog__s{padding:46px 0}.wsshiftclog__s.wsshiftclog__traka{padding:30px 0}.wsshiftclog__plavo{margin-top:-46px}.wsshiftclog__pog>div{padding:22px 12px}}
-@media (max-width:767px){.wsshiftclog__v{padding:0 16px}}
-/* /dizajn.py */
-.wsshiftclog__v>.wsshiftclog__zak{text-align:center}
+/* 2) Video hero */
+  .fis-hero { position: relative; width: 100vw; left: 50%; margin-left: -50vw; min-height: 520px; display: flex; align-items: center; overflow: hidden; }
+  .fis-hero-vid { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .fis-hero-overlay { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,0.5), rgba(0,0,0,0.05) 55%); }
+  .fis-hero-inner { position: relative; z-index: 2; max-width: 1180px; margin: 0 auto; padding: 0 40px; width: 100%; box-sizing: border-box; }
+  .fis-hero-title { color: #fff; font-weight: 800; font-size: clamp(27px,4vw,46px); line-height: 1.15; max-width: 640px; margin: 0; text-shadow: 0 2px 14px rgba(0,0,0,0.4); }
+  @media (max-width: 768px) { .fis-hero { min-height: 380px; } .fis-hero-inner { padding: 0 22px; } }
+
+  /* zajednički */
+  .fis-h2 { font-size: clamp(24px,3vw,34px); font-weight: 800; color: #1c1c1c; line-height: 1.2; margin: 0 0 18px; }
+  .fis-center { text-align: center; }
+  .fis-eyebrow { font-size: 13px; letter-spacing: 1px; text-transform: uppercase; color: #555; margin: 0 0 8px; }
+
+  /* 3) Stručnjaci */
+  .fis-experts { padding: 44px 0; }
+  .fis-exp-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 40px; align-items: start; }
+  .fis-exp-quote p { font-size: 15.5px; line-height: 1.6; color: #333; margin: 0 0 14px; }
+  .fis-exp-author { color: #1c1c1c; }
+  .fis-exp-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .fis-exp-card { position: relative; border-radius: 14px; overflow: hidden; aspect-ratio: 3/4; background: #222; }
+  .fis-exp-card video,
+  .fis-exp-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .fis-exp-cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 14px; color: #fff; background: linear-gradient(0deg, rgba(0,0,0,.75), rgba(0,0,0,0)); }
+  .fis-exp-name { font-weight: 800; font-size: 18px; }
+  .fis-exp-role { font-size: 13px; }
+  .fis-exp-org { font-size: 12px; font-style: italic; opacity: .9; }
+
+  /* 4) UGC */
+  .fis-ugc { background: #223047; padding: 40px 0; }
+  .fis-ugc-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  .fis-ugc-media { border-radius: 12px; overflow: hidden; aspect-ratio: 3/4; background: #000; }
+  .fis-ugc-media video,
+  .fis-ugc-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .fis-ugc-cap { color: #eee; font-size: 14px; line-height: 1.5; margin: 10px 0 0; }
+
+  /* 5) ThermoTrac */
+  .fis-thermo { background: #f0efe9; padding: 44px 0; }
+  .fis-thermo-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .fis-thermo-card { position: relative; border-radius: 16px; overflow: hidden; aspect-ratio: 4/3; background: #111; }
+  .fis-thermo-card video { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .fis-thermo-label { position: absolute; left: 16px; bottom: 14px; color: #fff; font-weight: 800; font-size: 18px; text-shadow: 0 1px 8px rgba(0,0,0,.6); }
+
+  /* 6) Upgrades */
+  .fis-upg { padding: 44px 0; }
+  .fis-upg-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; text-align: center; }
+  .fis-upg-ico { width: 56px; height: 56px; object-fit: contain; display: block; margin: 0 auto 14px; }
+  .fis-upg-title { font-weight: 800; color: #1c1c1c; margin: 0 0 8px; font-size: 16px; }
+  .fis-upg-text { font-size: 14px; line-height: 1.5; color: #444; margin: 0; }
+
+  /* 7 + 8) row2 */
+  .fis-eng, .fis-cheaper { padding: 40px 0; }
+  .fis-cheaper { background: #f4f4f4; }
+  .fis-row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: center; }
+  .fis-row2-copy p { font-size: 15.5px; line-height: 1.65; color: #333; }
+  .fis-row2-media { border-radius: 16px; overflow: hidden; }
+  .fis-row2-media video,
+  .fis-row2-media img { width: 100%; height: auto; display: block; }
+  .fis-cheaper .fis-row2-media { aspect-ratio: 1 / 1; }
+  .fis-cheaper .fis-row2-media video,
+  .fis-cheaper .fis-row2-media img { height: 100%; object-fit: cover; }
+
+  @media (max-width: 900px) {
+    .fis-exp-grid { grid-template-columns: 1fr; gap: 24px; }
+    .fis-ugc-grid { grid-template-columns: 1fr 1fr; }
+    .fis-thermo-grid { grid-template-columns: 1fr; }
+    .fis-upg-grid { grid-template-columns: 1fr 1fr; gap: 22px; }
+    .fis-row2 { grid-template-columns: 1fr; gap: 22px; }
+    .fis-cheaper .fis-row2-media { order: 2; }
+  }
+  @media (max-width: 560px) {
+    .fis-exp-cards { grid-template-columns: 1fr 1fr; }
+    .fis-ugc-grid { grid-template-columns: 1fr; }
+  }
+
+  /* 1) Znanstveno potkrijepljeno — siva kartica */
+  .fis-science { background: #f4f4f4; padding: 44px 0; }
+  .fis-wrap { max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+  .fis-box { background: transparent; border-radius: 0; padding: 0; }
+  .fis-title { font-size: clamp(23px,2.9vw,32px); font-weight: 800; color: #1c1c1c; line-height: 1.2; margin: 0 0 26px; }
+  .fis-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; }
+  .fis-card { padding: 0 22px; border-left: 1px solid #dcdcdc; }
+  .fis-card:first-child { border-left: 0; padding-left: 0; }
+  .fis-card-title { font-size: 17px; font-weight: 800; color: #1c1c1c; margin: 0 0 10px; }
+  .fis-card-text { font-size: 15px; line-height: 1.55; color: #333; margin: 0; }
+  @media (max-width: 820px) {
+    .fis-grid { grid-template-columns: 1fr 1fr; gap: 22px 0; }
+    .fis-card:nth-child(odd) { border-left: 0; padding-left: 0; }
+  }
+  @media (max-width: 480px) {
+    .fis-grid { grid-template-columns: 1fr; }
+    .fis-card { border-left: 0; padding-left: 0; }
+  }
+
+  /* Kratki opis: sakrij standardne točke (•), razmaci. */
+  .woocommerce-product-details__short-description ul { list-style: none; margin: 8px 0 26px; padding-left: 0; }
+  .woocommerce-product-details__short-description ul li { list-style: none; padding-left: 0; margin-left: 0; }
+  .woocommerce-product-details__short-description p:has(+ ul) { margin-top: 20px; margin-bottom: 4px; }
+/* NORIKS majica — dodatki za nove sekcije */
+.nk-media{position:relative;overflow:hidden;background:#eee}
+.nk-media>video,.nk-media>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.fis-cheaper .nk-media{aspect-ratio:1/1}
+.pv-wide,.nk-wide{aspect-ratio:16/10}
+.fis-hero{left:auto!important;margin-left:0!important;width:100%!important}
+
+/* ===== NORIKS – mobilna prilagoditev sekcij (telefon, do 767 px) =====
+   Velja za majico in boksarice (isti razredi). Dodaj na KONEC sekcije.css. */
+@media (max-width:767px){
+  /* 1) 4 razlike: kartice 2 x 2 namesto dolgega seznama */
+  .fis-science{padding:30px 0!important}
+  .fis-science .fis-title{font-size:22px!important;line-height:1.25!important;margin-bottom:16px!important}
+  .fis-science .fis-grid{grid-template-columns:1fr 1fr!important;gap:10px!important}
+  .fis-science .fis-card{background:#fff;border:0!important;border-radius:14px;padding:14px 12px!important}
+  .fis-science .fis-card-title{font-size:15px!important;line-height:1.25;margin:0 0 6px!important}
+  .fis-science .fis-card-text{font-size:13.5px!important;line-height:1.45!important}
+
+  /* 2) hero video: višji, besedilo spodaj */
+  .fis-hero{min-height:62vh!important;align-items:flex-end!important;padding-bottom:28px}
+  .fis-hero-overlay{background:linear-gradient(0deg,rgba(0,0,0,.6),rgba(0,0,0,0) 60%)!important}
+  .fis-hero-title{font-size:clamp(24px,7.4vw,32px)!important}
+
+  /* 3) vrstice, ki se drsajo vstran (videi materiala, mnenja kupcev, 3 stvari) */
+  .fis-exp-cards,.fis-ugc-grid,.fis-thermo-grid{display:flex!important;gap:12px!important;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -16px!important;padding:0 16px 4px!important;scroll-padding-left:16px}
+  .fis-exp-cards::-webkit-scrollbar,.fis-ugc-grid::-webkit-scrollbar,.fis-thermo-grid::-webkit-scrollbar{display:none}
+  .fis-exp-card{flex:0 0 64%!important;scroll-snap-align:start}
+  .fis-ugc-card{flex:0 0 76%!important;scroll-snap-align:start}
+  .fis-thermo-card{flex:0 0 80%!important;scroll-snap-align:start;aspect-ratio:4/5!important}
+  .fis-ugc-cap{font-size:14px!important;line-height:1.4}
+  .fis-exp-grid{gap:18px!important}
+
+  /* 4) barve: polne vrstice, zadnja na sredini */
+  .nk-col-grid{display:flex!important;flex-wrap:wrap;justify-content:center;gap:10px!important}
+  .nk-col{flex:0 0 calc((100% - 30px)/4);box-sizing:border-box;padding:6px!important}
+  .nk-col-grid:has(> .nk-col:nth-child(5):last-child) .nk-col,
+  .nk-col-grid:has(> .nk-col:nth-child(6):last-child) .nk-col{flex-basis:calc((100% - 20px)/3)}
+  .nk-col{min-width:0}
+  .nk-col span{font-size:clamp(10px,3.1vw,12px)!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+  .nk-col-note{gap:6px 14px!important;font-size:13.5px}
+
+  /* 5) primerjalna tabela: ozki stolpci, brez lomljenja besed */
+  .nk-cmp-row{grid-template-columns:minmax(0,1fr) 96px 84px!important}
+  .nk-cmp-row>div{padding:12px 8px!important;font-size:13.5px!important;line-height:1.35}
+  .nk-cmp-head>div{padding:14px 6px!important}
+  .nk-cmp-brand{font-size:12px!important;letter-spacing:0!important;line-height:1.2;word-break:keep-all;overflow-wrap:normal;hyphens:none}
+  .nk-cmp-price{font-size:15px!important;line-height:1.2}
+  .nk-cmp-note{font-size:11px!important;line-height:1.25}
+
+  /* 6) splošno: manj praznega prostora, berljivi naslovi */
+  .fis-h2{font-size:clamp(21px,6.4vw,26px)!important;line-height:1.2!important}
+  .fis-thermo,.fis-ugc,.fis-experts,.nk-colors,.fis-upg,.fis-eng,.fis-cheaper,.nk-cmp{padding-top:36px!important;padding-bottom:36px!important}
+
+  /* 7) sekcija ocen */
+  .nk-rev .nk-sum{gap:10px!important}
+  .nk-rev .nk-sum .nk-box{padding:16px!important}
+  .nk-rev .nk-feat{display:flex!important;gap:12px!important;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -16px!important;padding:0 16px 4px!important;scroll-padding-left:16px}
+  .nk-rev .nk-feat::-webkit-scrollbar,.nk-rev .nk-chips::-webkit-scrollbar{display:none}
+  .nk-rev .nk-feat>.nk-box{flex:0 0 80%;scroll-snap-align:start}
+  .nk-rev .nk-chips{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;margin-left:-16px!important;margin-right:-16px!important;padding:0 16px!important}
+  .nk-rev .nk-chip{flex:none;white-space:nowrap}
+  .nk-rev .nk-list .nk-card:nth-child(n+4){display:none}  /* na telefonu prve 3, ostale z gumbom »Več ocen« */
+}
+
+/* zelo ozki telefoni (320–374 px, npr. iPhone SE 1. gen., manjši Android) */
+@media (max-width:374px){
+  .fis-wrap{padding-left:12px!important;padding-right:12px!important}
+  .fis-science .fis-grid{gap:8px!important}
+  .fis-science .fis-card{padding:12px 10px!important}
+  .fis-science .fis-card-title{font-size:14px!important}
+  .fis-science .fis-card-text{font-size:12.5px!important}
+  .fis-exp-cards,.fis-ugc-grid,.fis-thermo-grid,.nk-rev .nk-feat{margin:0 -12px!important;padding:0 12px 4px!important;scroll-padding-left:12px}
+  .fis-exp-card{flex-basis:72%!important}.fis-ugc-card{flex-basis:82%!important}.fis-thermo-card{flex-basis:86%!important}.nk-rev .nk-feat>.nk-box{flex-basis:86%}
+  .nk-col-grid{gap:6px!important}.nk-col{flex-basis:calc((100% - 18px)/4);padding:4px!important}
+  .nk-col-grid:has(> .nk-col:nth-child(5):last-child) .nk-col,.nk-col-grid:has(> .nk-col:nth-child(6):last-child) .nk-col{flex-basis:calc((100% - 12px)/3)}
+  .nk-cmp-row{grid-template-columns:minmax(0,1fr) 86px 72px!important}
+  .nk-cmp-row>div{font-size:12.5px!important;padding:10px 6px!important}
+  .nk-cmp-price{font-size:13.5px!important}
+}
+/* veliki telefoni (430–767 px, npr. Pro Max, Galaxy Ultra, zložljivi): več kartic naenkrat */
+@media (min-width:430px) and (max-width:767px){
+  .fis-exp-card{flex-basis:46%!important}.fis-ugc-card{flex-basis:58%!important}.fis-thermo-card{flex-basis:64%!important}.nk-rev .nk-feat>.nk-box{flex-basis:62%}
+}
+@media (min-width:560px) and (max-width:767px){
+  .fis-exp-card{flex-basis:36%!important}.fis-ugc-card{flex-basis:40%!important}.fis-thermo-card{flex-basis:46%!important;aspect-ratio:3/4!important}.nk-rev .nk-feat>.nk-box{flex-basis:46%}
+  .fis-science .fis-grid{grid-template-columns:repeat(4,1fr)!important}
+  .nk-col{flex-basis:calc((100% - 60px)/7)!important}
+}
 </style>
-<script>
-(function(){document.querySelectorAll('.wsshiftclog__kar').forEach(function(k){
-  var w=document.createElement('div');w.className='wsshiftclog__karw';k.parentNode.insertBefore(w,k);w.appendChild(k);
-  ['l','d'].forEach(function(s){var b=document.createElement('button');b.type='button';b.className='wsshiftclog__pus wsshiftclog__pus--'+s;b.setAttribute('aria-label',s==='l'?'Prethodno':'Sljedeće');b.innerHTML=s==='l'?'&#8249;':'&#8250;';
-    b.addEventListener('click',function(){var x=k.firstElementChild;var d=x?x.getBoundingClientRect().width+22:300;k.scrollBy({left:s==='l'?-d:d,behavior:'smooth'});});w.appendChild(b);});
-});})();
-</script>
