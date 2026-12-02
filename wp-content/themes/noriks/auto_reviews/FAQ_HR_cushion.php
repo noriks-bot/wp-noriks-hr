@@ -8,6 +8,7 @@ return array(
   array( 'Grije li se jastuk?', 'Ne. Otvorena struktura saća stalno propušta zrak ispod vas – bez nakupljanja topline, čak i ljeti.' ),
   array( 'Kako se postavlja?', '1. Stavite jastuk na sjedalo, kanalom za trtičnu kost prema natrag. 2. Provucite podesive remene ispod sjedala. 3. Zategnite – podloga GripLock sprječava klizanje. 4. Vozite. Sve traje manje od 60 sekundi, bez alata i bez skidanja sjedala.' ),
   array( 'Koje su dimenzije jastuka?', 'Širina 36,5 cm, duljina 40 cm, debljina 4 cm. Sjedalo podiže za oko 3 cm. Jastuk dolazi s podesivim remenima za univerzalno postavljanje.' ),
+  array( 'Što točno dobivam u paketu?', 'Svaki komad je jastuk za vozača (36,5 x 40 x 4 cm) s podesivim remenima: 1 jastuk = 1 jastuk za vozača, 2 jastuka = 2 jastuka za vozača, 3 jastuka = 3 jastuka za vozača. Jastuk za suvozača (21 x 31 cm) sa slika nije dio ove ponude – ako suvozač ima šire sjedalo, i za njega je najbolji drugi jastuk za vozača.' ),
   array( 'Koliko brzo ću osjetiti razliku?', 'Većina motorista razliku osjeti već u prvih 10 minuta vožnje.' ),
   array( 'Kako mogu platiti i vratiti proizvod?', 'Plaćate pouzećem kad paket stigne, a dostava je besplatna iznad 70 €. Ako vam jastuk ne odgovara, imate 30 dana za povrat novca.' ),
 );

@@ -1143,7 +1143,12 @@ function gck_render_bundle_selector() {
     } elseif ( has_term( array( 'orto-ioniser' ), 'product_cat', $product_id ) ) {
         $gck_offer_subs = array( '1 ionizator · za jednu sobu', '2 ionizatora – dnevni boravak i spavaća soba', '3 ionizatora – za cijeli dom' );
     } elseif ( has_term( array( 'orto-cushion' ), 'product_cat', $product_id ) ) {
-        $gck_offer_subs = array( '1 jastuk · za vozača', '2 jastuka – za vozača i suvozača', '3 jastuka – za vas i prijatelje s kojima vozite' );
+        // Mitja/David 2.12.: natancno, kaj kupec dobi - samo jastuk za vozaca 36,5 x 40 cm (jastuk za suvozaca 21 x 31 cm ni v ponudbi).
+        $gck_offer_subs = array(
+            '1 jastuk za vozača (36,5 x 40 x 4 cm) · u paketu: podesivi remeni',
+            '2 jastuka za vozača (36,5 x 40 x 4 cm) – drugi za šire sjedalo suvozača ili drugi motor · svaki s podesivim remenima',
+            '3 jastuka za vozača (36,5 x 40 x 4 cm) – za vas i prijatelje s kojima vozite · svaki s podesivim remenima',
+        );
     } elseif ( has_term( array( 'orto-valuables' ), 'product_cat', $product_id ) ) {
         // David 2.12.: v ponudbi podrobno, kaj kupec dobi (vsebina paketa iz FAQ - original "What's in the box").
         $gck_offer_subs = array(
