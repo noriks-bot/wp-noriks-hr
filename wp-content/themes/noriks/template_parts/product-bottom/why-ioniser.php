@@ -12,9 +12,10 @@
    6. "The Air You Have vs The Air You Deserve" - drsnik pred/po (2 fotografiji dnevne sobe) - pri nas drsnik pred/po
    7. FAQ (8 vprasanj) - pri nas FAQ_HR_ioniser.php; 60-dnevno jamstvo -> NORIKS pogoji (30 dana)
    Izpusceno: trak 60-Day Money Back / Fast & Free Shipping, slika embalaze z logotipom tuje znamke, tuja znamka.
- * SLIKE: /img/ioniser/noriks-ioniser-preporuka.webp, /img/ioniser/noriks-ioniser-mnenje-1.webp, /img/ioniser/noriks-ioniser-mnenje-2.webp, /img/ioniser/noriks-ioniser-mnenje-3.webp, /img/ioniser/noriks-ioniser-razlika.webp, /img/ioniser/noriks-ioniser-prije.webp, /img/ioniser/noriks-ioniser-poslije.webp
- * VIDEO: /img/ioniser/noriks-ioniser-ljubimci.mp4
+ * SLIKE: /img/ioniser/noriks-ioniser-preporuka.webp, /img/ioniser/noriks-ioniser-mnenje-1b.webp, /img/ioniser/noriks-ioniser-mnenje-2b.webp, /img/ioniser/noriks-ioniser-mnenje-3b.webp, /img/ioniser/noriks-ioniser-razlika-b.webp, /img/ioniser/noriks-ioniser-prije.webp, /img/ioniser/noriks-ioniser-poslije.webp
+ * VIDEO: /img/ioniser/noriks-ioniser-ljubimci-b.mp4
  * BARVA ORIGINALA: #1f6fd6 (modra - ozadja slik galerije, gumbi in poudarki na originalu); svetel ton za --bg #edf4fd, akcent #1a5bb0
+ * NORIKS NAPIS (David 2.12.2026): na vseh slikah in v videu enak - NORIKS krepko, pokoncno, modra #1F5FA8, brez loka (lok je bil ostanek tuje znamke).
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 $io_u  = get_template_directory_uri() . '/img/ioniser/';
@@ -39,7 +40,7 @@ $io_svg = function ( $d, $s = 24 ) {
 <section class="wsio__s wsio__s--bg">
 	<div class="wsio__v wsio__dva">
 		<div class="wsio__media wsio__media--kv">
-			<video autoplay muted loop playsinline webkit-playsinline preload="metadata" poster="<?php echo esc_url( $io_u . 'noriks-ioniser-ljubimci.jpg' ); ?>" aria-label="NORIKS ionizator u utičnici iznad posipa za mačke"><source src="<?php echo esc_url( $io_u . 'noriks-ioniser-ljubimci.mp4' ); ?>" type="video/mp4"></video>
+			<video autoplay muted loop playsinline webkit-playsinline preload="metadata" poster="<?php echo esc_url( $io_u . 'noriks-ioniser-ljubimci-b.jpg' ); ?>" aria-label="NORIKS ionizator u utičnici iznad posipa za mačke"><source src="<?php echo esc_url( $io_u . 'noriks-ioniser-ljubimci-b.mp4' ); ?>" type="video/mp4"></video>
 		</div>
 		<div>
 			<div class="wsio__kicker">NOSNA SLJEPOĆA</div>
@@ -83,9 +84,9 @@ $io_svg = function ( $d, $s = 24 ) {
 		<div class="wsio__g3">
 			<?php
 			foreach ( array(
-				array( 'mnenje-1', 'Kakva razlika!', 'Ovo je nevjerojatno – imam mačku u stanu i nema više smrada. Vrlo malo prašine i dlačica, oduševljena sam.', 'Elena T.', 'Kupkinja s mačkom drži NORIKS ionizator' ),
-				array( 'mnenje-2', 'Zrak je svježiji', 'Imam ih četiri i moram priznati da je miris u kući osjetno slabiji. Zrak je svježiji iako u kući imamo psa. Hvala!', 'Katarina S.', 'Kupkinja sa psom drži NORIKS ionizator' ),
-				array( 'mnenje-3', 'Nema više mirisa posipa', 'Posude s posipom za mačke su mi u praonici. Stalno sam ih čistila, a uvijek se nešto osjetilo – više ne.', 'Jelena H.', 'NORIKS ionizator u utičnici iznad posipa za mačke' ),
+				array( 'mnenje-1b', 'Kakva razlika!', 'Ovo je nevjerojatno – imam mačku u stanu i nema više smrada. Vrlo malo prašine i dlačica, oduševljena sam.', 'Elena T.', 'Kupkinja s mačkom drži NORIKS ionizator' ),
+				array( 'mnenje-2b', 'Zrak je svježiji', 'Imam ih četiri i moram priznati da je miris u kući osjetno slabiji. Zrak je svježiji iako u kući imamo psa. Hvala!', 'Katarina S.', 'Kupkinja sa psom drži NORIKS ionizator' ),
+				array( 'mnenje-3b', 'Nema više mirisa posipa', 'Posude s posipom za mačke su mi u praonici. Stalno sam ih čistila, a uvijek se nešto osjetilo – više ne.', 'Jelena H.', 'NORIKS ionizator u utičnici iznad posipa za mačke' ),
 			) as $m ) :
 				?>
 				<div class="wsio__r">
@@ -133,7 +134,7 @@ $io_svg = function ( $d, $s = 24 ) {
 <!-- 5. Statistika + slika -->
 <section class="wsio__s wsio__s--bg">
 	<div class="wsio__v wsio__dva">
-		<div class="wsio__media wsio__media--kv"><img src="<?php echo esc_url( $io_u . 'noriks-ioniser-razlika.webp' ); ?>" alt="Mišljenje kupkinje s psom i mačkom o NORIKS ionizatoru" loading="eager" decoding="async"></div>
+		<div class="wsio__media wsio__media--kv"><img src="<?php echo esc_url( $io_u . 'noriks-ioniser-razlika-b.webp' ); ?>" alt="Mišljenje kupkinje s psom i mačkom o NORIKS ionizatoru" loading="eager" decoding="async"></div>
 		<div>
 			<div class="wsio__kicker">REZULTATI KUPACA</div>
 			<h2 class="wsio__h2">Svježiji dom <em>stvarno se osjeti</em></h2>
