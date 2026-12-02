@@ -8,12 +8,12 @@
    2. "How it works" - 3 ostevilceni koraki + izris (crno ozadje) - pri nas slika desno, 3 koraki v krogcih levo
    3. "Fits you. Exactly." - 4 lastnosti (Adaptive Fit / bez kuhanja / bez stomatologa / svaki polozaj), brez slike - pri nas izris (pogled na zglob) levo + 4 kartice z ikonami
    4. "So thin, you forget it's there" - izris + 2,3 mm + "What changes" casovnica (1. noc / 3. noc / 1. tjedan / 30. dan) - pri nas slika desno, stevilka + casovnica v 4 korakih
-   5. 4 video mnenja v vrsti - pri nas 4 video mnenja v vrsti v istem vrstnem redu (mobil karusel); v 1. videu vzgani angleski podnapisi zamenjani s hrvaskimi, napis tuje znamke na skatli prekrit z NORIKS; v 2. videu kadri 28,0-31,0 s (nagnjena tuja skatla) izrezani
+   5. 4 video mnenja v vrsti - pri nas 4 video mnenja v vrsti v istem vrstnem redu (mobil karusel); v 1. videu vzgani angleski podnapisi zamenjani s hrvaskimi, napis tuje znamke na skatli prekrit z NORIKS; v 2. videu kadri 28,0-31,0 s (nagnjena tuja skatla) izrezani. David 2.12.2026: HR podnapisi na VSEH 4 videih (2., 3., 4. po prepisu govora); napis na skatli (1. in 3. video) na mestu izvirnega napisa: NORIKS + STITNIK PROTIV HRKANJA, poravnano z nagibom in velikostjo skatle
    6. FAQ (8 vprasanj) - pri nas FAQ_HR_universal.php
    7. "Sleep on it. 60 nights." jamstvo - pri nas NORIKS pogoji (30 dana)
    Izpusceno: 60-nocno jamstvo, "Made in the UK", stevilo mnenj originala (26.000+), tuja znamka.
  * SLIKE: /img/universal/noriks-universal-01-izris.webp, /img/universal/noriks-universal-02-sprijeda.webp, /img/universal/noriks-universal-03-bok.webp, /img/universal/noriks-universal-04-zglob.webp
- * VIDEO: /img/universal/noriks-universal-video-4.mp4, /img/universal/noriks-universal-video-1d.mp4, /img/universal/noriks-universal-video-2c.mp4, /img/universal/noriks-universal-video-3.mp4
+ * VIDEO: /img/universal/noriks-universal-video-4b.mp4, /img/universal/noriks-universal-video-1e.mp4, /img/universal/noriks-universal-video-2d.mp4, /img/universal/noriks-universal-video-3b.mp4
  * BARVA ORIGINALA: #0b3aa5 (modra - poudarki, gumbi in embalaza na originalu); svetel ton za --bg #eef2fb, akcent #0b3aa5
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
@@ -122,10 +122,10 @@ $un_svg = function ( $d, $s = 24 ) {
 		<div class="wsun__g3 wsun__kar">
 			<?php
 			foreach ( array(
-				array( 'video-4', 'Kupac pokazuje NORIKS štitnik protiv hrkanja i kutiju' ),
-				array( 'video-1d', 'Kupkinja pokazuje kako je štitnik oblikovala prema zubima' ),
-				array( 'video-2c','Kupkinja pokazuje štitnik protiv hrkanja' ),
-				array( 'video-3', 'Kupac stavlja štitnik u usta i pokazuje kako pristaje' ),
+				array( 'video-4b', 'Kupac pokazuje NORIKS štitnik protiv hrkanja i kutiju' ),
+				array( 'video-1e', 'Kupkinja pokazuje kako je štitnik oblikovala prema zubima' ),
+				array( 'video-2d','Kupkinja pokazuje štitnik protiv hrkanja' ),
+				array( 'video-3b', 'Kupac stavlja štitnik u usta i pokazuje kako pristaje' ),
 			) as $v ) :
 				?>
 				<div class="wsun__vm"><video autoplay muted loop playsinline webkit-playsinline preload="metadata" poster="<?php echo esc_url( $un_u . 'noriks-universal-' . $v[0] . '.jpg' ); ?>" aria-label="<?php echo esc_attr( $v[1] ); ?>"><source src="<?php echo esc_url( $un_u . 'noriks-universal-' . $v[0] . '.mp4' ); ?>" type="video/mp4"></video></div>
