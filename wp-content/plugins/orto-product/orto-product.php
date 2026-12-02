@@ -1145,7 +1145,12 @@ function gck_render_bundle_selector() {
     } elseif ( has_term( array( 'orto-cushion' ), 'product_cat', $product_id ) ) {
         $gck_offer_subs = array( '1 jastuk · za vozača', '2 jastuka – za vozača i suvozača', '3 jastuka – za vas i prijatelje s kojima vozite' );
     } elseif ( has_term( array( 'orto-valuables' ), 'product_cat', $product_id ) ) {
-        $gck_offer_subs = array( '1 kamera · ulaz ILI dvorište', '2 kamere – ulaz I dvorište', '3 kamere – zaštita cijele kuće' );
+        // David 2.12.: v ponudbi podrobno, kaj kupec dobi (vsebina paketa iz FAQ - original "What's in the box").
+        $gck_offer_subs = array(
+            '1 kamera za ulaz ILI dvorište · u paketu: microSD kartica (već u kameri), ravni i kosi nosač za prozor, 2 ljepljive podloge, kabel USB-C 3 m i upute',
+            '2 kamere za ulaz I dvorište · svaka s microSD karticom, 2 nosača za prozor, 2 ljepljive podloge, kabelom USB-C 3 m i uputama',
+            '3 kamere za zaštitu cijele kuće · svaka s microSD karticom, 2 nosača za prozor, 2 ljepljive podloge, kabelom USB-C 3 m i uputama',
+        );
     } elseif ( has_term( array( 'orto-metulje' ), 'product_cat', $product_id ) ) {
         $gck_offer_subs = array( '1 kućica · za vaš vrt', '2 kućice – za vas i nekoga dragog', '3 kućice – za cijeli vrt' );
     } elseif ( has_term( array( 'orto-calmpulse' ), 'product_cat', $product_id ) ) {
