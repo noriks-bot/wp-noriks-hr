@@ -1143,11 +1143,11 @@ function gck_render_bundle_selector() {
     } elseif ( has_term( array( 'orto-ioniser' ), 'product_cat', $product_id ) ) {
         $gck_offer_subs = array( '1 ionizator · za jednu sobu', '2 ionizatora – dnevni boravak i spavaća soba', '3 ionizatora – za cijeli dom' );
     } elseif ( has_term( array( 'orto-cushion' ), 'product_cat', $product_id ) ) {
-        // Mitja/David 2.12.: natancno, kaj kupec dobi - samo jastuk za vozaca 36,5 x 40 cm (jastuk za suvozaca 21 x 31 cm ni v ponudbi).
+        // Mitja/David 2.12. (3/3): ponudbe kot original - 1 vozac / komplet vozac + suvozac / 2x vozac za siroko sjedalo.
         $gck_offer_subs = array(
-            '1 jastuk za vozača (36,5 x 40 x 4 cm) · u paketu: podesivi remeni',
-            '2 jastuka za vozača (36,5 x 40 x 4 cm) – drugi za šire sjedalo suvozača ili drugi motor · svaki s podesivim remenima',
-            '3 jastuka za vozača (36,5 x 40 x 4 cm) – za vas i prijatelje s kojima vozite · svaki s podesivim remenima',
+            'U paketu: 1 jastuk za vozača (36,5 x 40 x 4 cm) s podesivim remenima',
+            'U paketu: 1 jastuk za vozača (36,5 x 40 x 4 cm) + 1 jastuk za suvozača (21 x 31 cm), oba s podesivim remenima',
+            'U paketu: 2 jastuka za vozača (36,5 x 40 x 4 cm) s podesivim remenima – za motore sa širokim sjedalom',
         );
     } elseif ( has_term( array( 'orto-valuables' ), 'product_cat', $product_id ) ) {
         // David 2.12.: v ponudbi podrobno, kaj kupec dobi (vsebina paketa iz FAQ - original "What's in the box").
@@ -8526,6 +8526,17 @@ function gck_add_cart_item_data( $cart_item_data, $product_id, $variation_id ) {
             3 => array( 'Mali šator (do 2 osobe) + cerada', 'Veliki šator (do 3 osobe) + cerada' ),
         );
         if ( isset( $gck_pu_lines[ $gck_pu_idx ] ) ) { $lines = $gck_pu_lines[ $gck_pu_idx ]; }
+    }
+    // NORIKS gel jastuk za motor: vsaka kartica ima svojo vsebino (Mitja/David 2.12.) - v kosarici in narocilu pise, kateri jastuki.
+    if ( has_term( 'orto-cushion', 'product_cat', $product_id ) ) {
+        $gck_cu_idx   = (int) substr( strrchr( (string) $offer_id, '_' ), 1 );
+        // id ponude je "<qty>__<zaporedna st. vrstice od 1>"
+        $gck_cu_lines = array(
+            1 => array( 'Jastuk za vozača 36,5 x 40 cm' ),
+            2 => array( 'Jastuk za vozača 36,5 x 40 cm', 'Jastuk za suvozača 21 x 31 cm' ),
+            3 => array( 'Jastuk za vozača 36,5 x 40 cm', 'Jastuk za vozača 36,5 x 40 cm' ),
+        );
+        if ( isset( $gck_cu_lines[ $gck_cu_idx ] ) ) { $lines = $gck_cu_lines[ $gck_cu_idx ]; }
     }
     // NORIKS Sweeper: vsaka kartica je svoja velikost (David 16.11.) - v kosarici in narocilu pise sirina cistaca.
     if ( has_term( 'orto-sweeper', 'product_cat', $product_id ) ) {
