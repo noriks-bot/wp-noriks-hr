@@ -4,7 +4,7 @@
  *
  * STRUKTURA ORIGINALA:
    0. galerija (9 slik) + paketi 1/2 + torbica, pod kupi gumbom "Real families, real routines" - pri nas galerija + kartice ponud
-   1. "Real families, real routines" - 3 UGC videi v vrsti (pod gumbom) - pri nas videi levo (2 v vrsti), besedilo desno
+   1. "Real families, real routines" - 3 UGC videi v vrsti (pod gumbom) - pri nas 2 fotografiji kupkinj levo (2 v vrsti), besedilo desno. David 2.12.2026: videi originala kazejo drug (bel) inhalator -> namesto videov kadra istih kupkinj s NASIM crnim inhalatorjem (Higgsfield, slika); povsod isti izdelek kot v galeriji
    2. harmonika Overview / Specs / Care + citat kupke (Kara J.) - pri nas slika desno, besedilo + 3 vrstice specifikacij z ikonami + citat
    3. trak logotipov medijev (USA Today, Readers Digest ...) - IZPUSCENO (tuje znamke)
    4. slika cez sirino (infografika 6 znacajk + mere) - pri nas slika levo + 6 kartic z ikonami desno
@@ -14,8 +14,8 @@
    8. "The Old Machine vs Nuve Nebulizer" - dve plosci VS (stari aparat / nas) - pri nas dve plosci z VS
    9. FAQ (7 vprasanj) - pri nas FAQ v reviews.php; 30-dnevni povrat -> NORIKS pogoji
    Izpusceno: odstevalnik Cyber Monday, trak logotipov medijev, 3. UGC video (stalen tuj napis, logotip na kapi in skatla tuje znamke), zacetna napisa v videih 1 in 2 (izrezana), tuja znamka.
- * SLIKE: /img/nebulizer/noriks-nebulizer-02-uporaba.webp, /img/nebulizer/noriks-nebulizer-04-znacajke.webp, /img/nebulizer/noriks-nebulizer-znakovi.webp, /img/nebulizer/noriks-nebulizer-kupac-1.webp, /img/nebulizer/noriks-nebulizer-kupac-2.webp, /img/nebulizer/noriks-nebulizer-kupac-3.webp, /img/nebulizer/noriks-nebulizer-kupac-4.webp, /img/nebulizer/noriks-nebulizer-kupac-5.webp, /img/nebulizer/noriks-nebulizer-kupac-6.webp
- * VIDEO: /img/nebulizer/noriks-nebulizer-video-1.mp4, /img/nebulizer/noriks-nebulizer-video-2.mp4
+ * SLIKE: /img/nebulizer/noriks-nebulizer-kupkinja-1.webp, /img/nebulizer/noriks-nebulizer-kupkinja-2.webp, /img/nebulizer/noriks-nebulizer-02-uporaba-b.webp, /img/nebulizer/noriks-nebulizer-04-znacajke.webp, /img/nebulizer/noriks-nebulizer-znakovi-b.webp, /img/nebulizer/noriks-nebulizer-kupac-1.webp, /img/nebulizer/noriks-nebulizer-kupac-2.webp, /img/nebulizer/noriks-nebulizer-kupac-3.webp, /img/nebulizer/noriks-nebulizer-kupac-4.webp, /img/nebulizer/noriks-nebulizer-kupac-5.webp, /img/nebulizer/noriks-nebulizer-kupac-6.webp
+ * VIDEO: brez (videi originala kazejo drug izdelek)
  * BARVA ORIGINALA: #4e6a9a (modro-siva - krogi statistik, plosca primerjave in poudarki na originalu); svetel ton za --bg #ecf2fb, akcent #3d5684
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
@@ -42,18 +42,18 @@ $nb_svg = function ( $d, $s = 24 ) {
 ?>
 <div class="wsnb">
 
-<!-- 1. Stvarne obitelji, stvarne rutine - UGC videi -->
+<!-- 1. Stvarne obitelji, stvarne rutine - kupkinji z NORIKS inhalatorjem -->
 <section class="wsnb__s wsnb__s--bg">
 	<div class="wsnb__v wsnb__dva">
 		<div class="wsnb__vid2">
-			<div class="wsnb__vm"><video autoplay muted loop playsinline webkit-playsinline preload="metadata" poster="<?php echo esc_url( $nb_u . 'noriks-nebulizer-video-1.jpg' ); ?>" aria-label="Kupkinja uspoređuje veliki aparat i prijenosni inhalator"><source src="<?php echo esc_url( $nb_u . 'noriks-nebulizer-video-1.mp4' ); ?>" type="video/mp4"></video></div>
-			<div class="wsnb__vm"><video autoplay muted loop playsinline webkit-playsinline preload="metadata" poster="<?php echo esc_url( $nb_u . 'noriks-nebulizer-video-2.jpg' ); ?>" aria-label="Kupkinja pokazuje prijenosni inhalator i maske"><source src="<?php echo esc_url( $nb_u . 'noriks-nebulizer-video-2.mp4' ); ?>" type="video/mp4"></video></div>
+			<div class="wsnb__vm"><img src="<?php echo esc_url( $nb_u . 'noriks-nebulizer-kupkinja-1.webp' ); ?>" alt="Kupkinja pokazuje NORIKS prijenosni inhalator s nastavkom za usta" loading="eager" decoding="async"></div>
+			<div class="wsnb__vm"><img src="<?php echo esc_url( $nb_u . 'noriks-nebulizer-kupkinja-2.webp' ); ?>" alt="Kupkinja drži NORIKS prijenosni inhalator iz kojeg izlazi fina maglica" loading="eager" decoding="async"></div>
 		</div>
 		<div>
 			<div class="wsnb__kicker">STVARNI KUPCI</div>
 			<h2 class="wsnb__h2">Stvarne obitelji, <em>stvarne rutine</em></h2>
 			<p class="wsnb__p">Roditelji, bake i djedovi i svi koji inhalator koriste svaki dan pokazuju kako im izgleda večer s prijenosnim inhalatorom. Bez velikog aparata na stolu, bez kabela i bez buke koja probudi cijelu kuću.</p>
-			<p class="wsnb__p">U prvom videu kupkinja uspoređuje stari, glasni aparat koji radi samo uz utičnicu s malim prijenosnim inhalatorom. U drugom pokazuje sve što dobijete u paketu – <strong>masku za odrasle, masku za djecu i nastavak za usta</strong> – i kako ga pripremiti za manje od minute.</p>
+			<p class="wsnb__p">Umjesto starog, glasnog aparata koji radi samo uz utičnicu, sada koriste mali prijenosni inhalator. U paketu dobijete sve što trebate – <strong>masku za odrasle, masku za djecu i nastavak za usta</strong> – i kako ga pripremiti za manje od minute.</p>
 			<p class="wsnb__p">Inhalator stane u dlan, puni se preko USB-C kabela i radi gotovo bešumno, pa ga možete koristiti u krevetu, na kauču ili na putu.</p>
 			<p class="wsnb__z">Isti posao kao veliki aparat – samo tiše, manje i bez kabela.</p>
 		</div>
@@ -63,7 +63,7 @@ $nb_svg = function ( $d, $s = 24 ) {
 <!-- 2. Pregled / specifikacije / njega + citat -->
 <section class="wsnb__s">
 	<div class="wsnb__v wsnb__dva wsnb__dva--rev">
-		<div class="wsnb__media"><img src="<?php echo esc_url( $nb_u . 'noriks-nebulizer-02-uporaba.webp' ); ?>" alt="Muškarac koristi NORIKS prijenosni inhalator dok čita na kauču" loading="eager" decoding="async"></div>
+		<div class="wsnb__media"><img src="<?php echo esc_url( $nb_u . 'noriks-nebulizer-02-uporaba-b.webp' ); ?>" alt="Muškarac koristi NORIKS prijenosni inhalator dok čita na kauču" loading="eager" decoding="async"></div>
 		<div>
 			<div class="wsnb__kicker">PREGLED</div>
 			<h2 class="wsnb__h2">Umirujuća, fina maglica – <em>tiho, bilo kada</em></h2>
@@ -157,7 +157,7 @@ $nb_svg = function ( $d, $s = 24 ) {
 <!-- 7. Znakovi da vam treba inhalator -->
 <section class="wsnb__s">
 	<div class="wsnb__v wsnb__dva wsnb__dva--rev">
-		<div class="wsnb__media wsnb__media--kv"><img src="<?php echo esc_url( $nb_u . 'noriks-nebulizer-znakovi.webp' ); ?>" alt="Šest znakova da vam treba inhalator i NORIKS inhalator" loading="eager" decoding="async"></div>
+		<div class="wsnb__media wsnb__media--kv"><img src="<?php echo esc_url( $nb_u . 'noriks-nebulizer-znakovi-b.webp' ); ?>" alt="Šest znakova da vam treba inhalator i NORIKS inhalator" loading="eager" decoding="async"></div>
 		<div>
 			<div class="wsnb__kicker">ZNAKOVI UPOZORENJA</div>
 			<h2 class="wsnb__h2">Znakovi da vam <em>treba inhalator</em></h2>
@@ -217,7 +217,7 @@ $nb_svg = function ( $d, $s = 24 ) {
 .wsnb__media img,.wsnb__media video{width:100%;height:100%;object-fit:cover;display:block}
 .wsnb__vid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .wsnb__vm{border-radius:18px;overflow:hidden;box-shadow:0 14px 36px rgba(40,60,100,.14);aspect-ratio:9/16;background:#dde8f9}
-.wsnb__vm video{width:100%;height:100%;object-fit:cover;display:block}
+.wsnb__vm video,.wsnb__vm img{width:100%;height:100%;object-fit:cover;display:block}
 .wsnb__spec{display:flex;flex-direction:column;gap:12px;margin:6px 0 18px}
 .wsnb__spec>div{display:flex;gap:14px;align-items:flex-start}
 .wsnb__spec p{margin:0;font-size:15px;line-height:1.55;color:#3a4860}.wsnb__spec strong{color:#111a2e}
