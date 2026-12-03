@@ -7755,7 +7755,7 @@ function gck_render_bundle_selector() {
                     
   
 
-<?php if ( ! empty( $gck_offer_imgs ) && isset( $gck_offer_imgs[ $loop_index ] ) ) : ?><img class="gck-offer-img" src="<?php echo esc_url( 0 === strpos( $gck_offer_imgs[ $loop_index ], 'http' ) ? $gck_offer_imgs[ $loop_index ] : get_template_directory_uri() . ( false !== strpos( $gck_offer_imgs[ $loop_index ], '/' ) ? '/img/' : '/img/seal/' ) . $gck_offer_imgs[ $loop_index ] ); ?>" alt=""><?php endif; ?><span class="gck-offer-head"><span class="bundle-option-title"><?php echo esc_html( $data['title'] ); ?></span><?php
+<?php if ( ! empty( $gck_offer_imgs ) && isset( $gck_offer_imgs[ $loop_index ] ) ) : ?><img class="gck-offer-img" data-no-lazy="1" src="<?php echo esc_url( 0 === strpos( $gck_offer_imgs[ $loop_index ], 'http' ) ? $gck_offer_imgs[ $loop_index ] : get_template_directory_uri() . ( false !== strpos( $gck_offer_imgs[ $loop_index ], '/' ) ? '/img/' : '/img/seal/' ) . $gck_offer_imgs[ $loop_index ] ); ?>" alt=""><?php endif; ?><span class="gck-offer-head"><span class="bundle-option-title"><?php echo esc_html( $data['title'] ); ?></span><?php
                   if ( ! empty( $gck_offer_tags ) && isset( $gck_offer_tags[ $loop_index ] ) ) : ?><span class="gck-offer-tag"><?php echo esc_html( $gck_offer_tags[ $loop_index ] ); ?></span><?php endif; ?>
                 
                   <?php
