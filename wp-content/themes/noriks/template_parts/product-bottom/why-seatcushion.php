@@ -6,7 +6,7 @@
  * Pozor: NORIKS GelSeat (why-gelseat.php, orto-gelseat) je drug izdelek — ta datoteka ga ne spreminja.
  *   1) nakupna škatla: zavihki "Product Specifications / What Makes It So Special? / Return & Refund Policy"
  *      -> Što ga čini posebnim (slika z dimenzijami ob besedilu; vračilo po NORIKS pogojih)
- *   2) tekoči trak "STABILITYCORE FOAM · OEKO-TEX · HYPOALLERGENIC · …"        -> statičen trak (brez animacije, brez imen znamke)
+ *   2) tekoči trak "STABILITYCORE FOAM · HYPOALLERGENIC · …"        -> statičen trak (brez animacije, brez imen znamke)
  *   3) "The World's #1 Orthopedic Seat Cushion …" + 5 videov kupcev            -> besedilo + 5 utišanih videov s hrvaškimi napisi
  *      (logotip Celinva na videih odstranjen, angleški vžgani napisi prekriti, video 3 obrezan pred omembo akcije 50 %)
  *   4) "End Tailbone, Sciatica & Back Pain From Sitting"                       -> slika ob besedilu

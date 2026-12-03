@@ -8,6 +8,6 @@ return array(
   array( 'Koju veličinu odabrati?', 'Odaberite veličinu na kojoj ljubimac udobno leži bez visenja preko rubova: S 61 × 46 cm (do 11 kg), M 76 × 51 cm (11 do 18 kg), L 89 × 58 cm (18 do 29 kg), XL 104 × 74 cm (29 do 41 kg). Između dvije veličine ili se ljubimac voli ispružiti? Uzmite veću.' ),
   array( 'Mogu li je koristiti na kauču, krevetu, u kavezu ili na podu?', 'Da. Lagana je i ravna, pa je lako premještate između parketa, pločica, kauča, kreveta, kaveza, transportera ili bilo kojeg omiljenog mjesta vašeg ljubimca.' ),
   array( 'Može li se prati u perilici?', 'Da. Perite na hladno ispod 30 °C. Ne izbjeljivati i ne glačati. Redovito pranje olakšava uklanjanje dlaka, prljavštine i mirisa.' ),
-  array( 'Od kojeg je materijala?', 'Gornji sloj je od klasičnog rebrastog flisa, a ispod su pamučni sloj koji zadržava toplinu, grafenski reflektirajući sloj, izolacijski sloj i protuklizna baza. Tkanina ima certifikat OEKO-TEX STANDARD 100.' ),
+  array( 'Od kojeg je materijala?', 'Gornji sloj je od klasičnog rebrastog flisa, a ispod su pamučni sloj koji zadržava toplinu, grafenski reflektirajući sloj, izolacijski sloj i protuklizna baza.' ),
   array( 'Kako mogu platiti i vratiti proizvod?', 'Plaćate pouzećem kad paket stigne, a dostava je besplatna iznad 70 €. Ako vam podloga ne odgovara, imate 30 dana za povrat novca.' ),
 );

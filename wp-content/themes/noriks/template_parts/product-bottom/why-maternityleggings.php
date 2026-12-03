@@ -14,7 +14,7 @@
  *   5) "Kundenbewertungen" (Loox, mnenja s fotografijami) -> Recenzije kupaca (8 mnenj o tajicah; 1081)
  * Izpusceno: glava, pasica »Herbst-Sale 2+1 GRATIS« (cene ponud 1x/2x/3x so prenesene v kartice), ikone zaupanja
  * (»Kostenloser Versand ab 45 €«, »Deutsches Unternehmen« …), SEO besedilo na dnu (preneseno v »Detalji o proizvodu«),
- * certifikat OEKO-TEX konkurenta (velja za njihov izdelek), noga. Opis, material in nega so v standardnih harmonikah
+ * certifikat tkanine konkurenta (velja za njihov izdelek), noga. Opis, material in nega so v standardnih harmonikah
  * (meta.php), FAQ v reviews.php ($maternityleggings_faq), mnenja v auto_reviews/HR_maternityleggings.php.
  * Slike: img/maternityleggings/ (nml-…); galerija (USP trakovi originala prevedeni in vrisani) je v HR medijih.
  */
