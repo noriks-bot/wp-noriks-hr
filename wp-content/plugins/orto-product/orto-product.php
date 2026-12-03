@@ -1246,7 +1246,7 @@ function gck_render_bundle_selector() {
     }
     // Premium kartice ponud (David 29.10.: „1x kom" izgleda poceni) - slicica izdelka v kartici, opisni naslov,
     // vrstica „Ustedite X €" in znacka kot na originalih (Kaching). Slicica: komplet z originala ali glavna slika izdelka.
-    $gck_premium_cards = has_term( array( 'orto-bodysculpt', 'orto-filterless', 'orto-purifier', 'orto-uvlight', 'orto-periodbelt', 'orto-puncher', 'orto-trainer', 'orto-calmpulse', 'orto-metulje', 'orto-valuables', 'orto-universal', 'orto-nebulizer', 'orto-ioniser', 'orto-cushion', 'orto-warming', 'orto-cozymat', 'orto-bidet', 'orto-saunadecke', 'orto-hothug', 'orto-roadpillow', 'orto-nvision', 'orto-survival', 'orto-aparat', 'orto-duoseat', 'orto-neurosoothe', 'orto-slouchsocks', 'orto-travelvac', 'orto-kleanpro', 'orto-leggings', 'orto-mshirt', 'orto-postpartum', 'orto-corgifit', 'orto-sconces', 'orto-woodsalve', 'orto-cardwallet', 'orto-clickwallet', 'orto-novaflow', 'orto-biochips', 'orto-sweeper', 'orto-puretitan', 'orto-wakealarm', 'orto-earcalm', 'orto-seamthong', 'orto-slipshort', 'orto-kneesleeve', 'orto-popuptent', 'orto-twisthook', 'orto-lumiwand', 'orto-topper', 'orto-brewer', 'orto-elowen', 'orto-runshort', 'orto-comptank', 'orto-capri', 'orto-supreme', 'orto-skinlift', 'orto-gripsocks', 'orto-nyslipper', 'orto-boots', 'orto-tank', 'orto-boxbag', 'orto-pawfence', 'orto-pillow', 'orto-wallet', 'orto-defender', 'orto-lockd', 'orto-straw', 'orto-backrelax', 'orto-pawfile', 'orto-rollpro', 'orto-sleekbrush', 'orto-chewtoy', 'orto-grandpa', 'orto-perfclogs', 'orto-straw2', 'orto-adapter', 'orto-sheer', 'orto-kneewrap', 'orto-spotminder', 'orto-spotpro', 'orto-busyboard', 'orto-emsbunion', 'orto-tactical', 'orto-ratchet', 'orto-steampro', 'orto-neckgrip', 'orto-diskret', 'orto-titancrep', 'orto-leash', 'orto-shiftclog', 'orto-shapeshorts', 'orto-beltfit', 'orto-mamabelt', 'orto-tusfilter', 'orto-leakbrief', 'orto-dryseam' ), 'product_cat', $product_id );
+    $gck_premium_cards = has_term( array( 'orto-utilitypants', 'orto-gordura', 'orto-bodysculpt', 'orto-filterless', 'orto-purifier', 'orto-uvlight', 'orto-periodbelt', 'orto-puncher', 'orto-trainer', 'orto-calmpulse', 'orto-metulje', 'orto-valuables', 'orto-universal', 'orto-nebulizer', 'orto-ioniser', 'orto-cushion', 'orto-warming', 'orto-cozymat', 'orto-bidet', 'orto-saunadecke', 'orto-hothug', 'orto-roadpillow', 'orto-nvision', 'orto-survival', 'orto-aparat', 'orto-duoseat', 'orto-neurosoothe', 'orto-slouchsocks', 'orto-travelvac', 'orto-kleanpro', 'orto-leggings', 'orto-mshirt', 'orto-postpartum', 'orto-corgifit', 'orto-sconces', 'orto-woodsalve', 'orto-cardwallet', 'orto-clickwallet', 'orto-novaflow', 'orto-biochips', 'orto-sweeper', 'orto-puretitan', 'orto-wakealarm', 'orto-earcalm', 'orto-seamthong', 'orto-slipshort', 'orto-kneesleeve', 'orto-popuptent', 'orto-twisthook', 'orto-lumiwand', 'orto-topper', 'orto-brewer', 'orto-elowen', 'orto-runshort', 'orto-comptank', 'orto-capri', 'orto-supreme', 'orto-skinlift', 'orto-gripsocks', 'orto-nyslipper', 'orto-boots', 'orto-tank', 'orto-boxbag', 'orto-pawfence', 'orto-pillow', 'orto-wallet', 'orto-defender', 'orto-lockd', 'orto-straw', 'orto-backrelax', 'orto-pawfile', 'orto-rollpro', 'orto-sleekbrush', 'orto-chewtoy', 'orto-grandpa', 'orto-perfclogs', 'orto-straw2', 'orto-adapter', 'orto-sheer', 'orto-kneewrap', 'orto-spotminder', 'orto-spotpro', 'orto-busyboard', 'orto-emsbunion', 'orto-tactical', 'orto-ratchet', 'orto-steampro', 'orto-neckgrip', 'orto-diskret', 'orto-titancrep', 'orto-leash', 'orto-shiftclog', 'orto-shapeshorts', 'orto-beltfit', 'orto-mamabelt', 'orto-tusfilter', 'orto-leakbrief', 'orto-dryseam' ), 'product_cat', $product_id );
     if ( $gck_premium_cards && empty( $gck_offer_imgs ) ) {
         if ( has_term( 'orto-sweeper', 'product_cat', $product_id ) ) {
             // David 16.11.: vsaka kartica slika svoje velikosti (53 / 66 / 76 cm, napis sirine na sliki)
@@ -1260,8 +1260,11 @@ function gck_render_bundle_selector() {
         } elseif ( has_term( 'orto-shiftclog', 'product_cat', $product_id ) ) {
             // Dejan 3.12.: klompa na beli podlagi, menja se z barvo (gck_shiftclog_offer_img_js).
             $gck_offer_imgs = array( 'shiftclog/noriks-shiftclog-kartica-v2-c.webp', 'shiftclog/noriks-shiftclog-kartica-v2-cc.webp', 'shiftclog/noriks-shiftclog-kartica-v2-ccc.webp' );
-        } elseif ( has_term( 'orto-puretitan', 'product_cat', $product_id ) ) {
-            $gck_offer_imgs = array( 'puretitan/noriks-puretitan-komplet-1.webp', 'puretitan/noriks-puretitan-komplet-2.webp', 'puretitan/noriks-puretitan-komplet-3.webp' );
+        } elseif ( $gck_p6 = gck_port6_tip( $product_id ) ) {
+            // Dejan 3.12.: samo izdelek na beli podlagi, toliko kosov, kot jih je v ponudbi; barvo menja gck_port6_js.
+            $gck_p6_k = $gck_p6 . '/noriks-' . ( 'gordura' === $gck_p6 ? 'shapebody' : $gck_p6 ) . '-kartica-v2-';
+            $gck_p6_c = in_array( $gck_p6, array( 'puretitan', 'leash' ), true ) ? 'x' : 'c';
+            $gck_offer_imgs = array( $gck_p6_k . $gck_p6_c . '.webp', $gck_p6_k . $gck_p6_c . $gck_p6_c . '.webp', $gck_p6_k . $gck_p6_c . $gck_p6_c . $gck_p6_c . '.webp' );
         } elseif ( has_term( 'orto-biochips', 'product_cat', $product_id ) ) {
             // David 18.11.: na slicici v kartici toliko nalepk, kot jih je v ponudbi (1 / 2 / 3).
             // 18.11.: slika 2 kosov znova 1024 px, belo ozadje, enako merilo kot 1/3 - ?v=2 zaradi predpomnilnika.
@@ -9100,6 +9103,56 @@ function gck_shiftclog_offer_img_js() {
     var box = document.getElementById('bundle-selector');
     if(!box) return;
     upd();
+    new MutationObserver(upd).observe(box, { subtree: true, attributes: true, attributeFilter: ['class'] });
+  }
+  if(document.readyState === 'loading'){ document.addEventListener('DOMContentLoaded', start); } else { start(); }
+})();
+</script>
+    <?php
+}
+
+/* 6 izdelkov v dobavi (Dejan 3. 12. 2026): slicica v kartici = toliko kosov, kot jih je v ponudbi, v izbranih barvah
+   (datoteke kartica-v2-<barve>.webp); KneeSleeve: bijela samo S-XL (2XL in 3XL bele ni v dobavi). */
+function gck_port6_tip( $product_id ) {
+    foreach ( array( 'tank', 'utilitypants', 'puretitan', 'gordura', 'leash', 'kneesleeve' ) as $t ) {
+        if ( has_term( 'orto-' . $t, 'product_cat', $product_id ) ) { return $t; }
+    }
+    return '';
+}
+add_action( 'wp_footer', 'gck_port6_js', 30 );
+function gck_port6_js() {
+    if ( ! function_exists( 'is_product' ) || ! is_product() ) { return; }
+    $t = gck_port6_tip( get_the_ID() );
+    if ( ! $t || in_array( $t, array( 'puretitan', 'leash' ), true ) ) { return; }
+    ?>
+<script>
+(function(){
+  var U = <?php echo wp_json_encode( get_template_directory_uri() . '/img/' . $t . '/noriks-' . ( 'gordura' === $t ? 'shapebody' : $t ) . '-kartica-v2-' ); ?>,
+      B = { 'Crna': 'c', 'Bež': 'b', 'Bijela': 'w', 'Siva': 's' }, OMEJI = <?php echo 'kneesleeve' === $t ? 'true' : 'false'; ?>, RED = 'cbws';
+  function upd(){
+    document.querySelectorAll('#bundle-selector .bundle-option').forEach(function(card){
+      var img = card.querySelector('.gck-offer-img'), sw = card.querySelectorAll('.color-swatches .swatch.active'), o = [];
+      sw.forEach(function(x){ var c = B[x.getAttribute('data-value')]; if(c) o.push(c); });
+      if(img && o.length && o.length < 4){
+        o.sort(function(a,b){ return RED.indexOf(a) - RED.indexOf(b); });
+        var src = U + o.join('') + '.webp';
+        if(img.getAttribute('src') !== src){ img.setAttribute('src', src); }
+      }
+      if(!OMEJI) return;
+      card.querySelectorAll('.bundle-pair').forEach(function(p){
+        var a = p.querySelector('.color-swatches .swatch.active'), s = p.querySelector('select.gck-size-select');
+        if(!a || !s) return;
+        var w = a.getAttribute('data-value') === 'Bijela';
+        Array.from(s.options).forEach(function(x){ if(x.value === '2XL' || x.value === '3XL'){ x.disabled = w; x.hidden = w; } });
+        if(w && (s.value === '2XL' || s.value === '3XL')){ s.value = 'XL'; }
+      });
+    });
+  }
+  function start(){
+    var box = document.getElementById('bundle-selector');
+    if(!box) return;
+    upd();
+    box.addEventListener('change', function(){ setTimeout(upd, 60); });
     new MutationObserver(upd).observe(box, { subtree: true, attributes: true, attributeFilter: ['class'] });
   }
   if(document.readyState === 'loading'){ document.addEventListener('DOMContentLoaded', start); } else { start(); }

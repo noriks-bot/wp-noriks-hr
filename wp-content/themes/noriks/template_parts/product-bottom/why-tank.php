@@ -40,12 +40,8 @@ $tk_li = function ( $ik, $naslov, $tekst ) use ( $tk_svg, $tk_ik ) {
 $tk_videi = array(
 	array( 'noriks-tank-video-1.mp4', 'noriks-tank-video-1.jpg', '„Nikad više neću nositi običan grudnjak.“', 'Danica, 64 godine' ),
 	array( 'noriks-tank-video-2.mp4', 'noriks-tank-video-2.jpg', '„Obožavam svoju. Tako je udobna!“', 'Marta, 66 godina' ),
-	array( 'noriks-tank-video-7.mp4', 'noriks-tank-video-7.jpg', '„Zbogom, grudnjaci!“', 'Sanja, 70 godina' ),
-	array( 'noriks-tank-video-3.mp4', 'noriks-tank-video-3.jpg', '„Napokon nema više boli u ramenima!“', 'Renata, 43 godine' ),
 	array( 'noriks-tank-video-4.mp4', 'noriks-tank-video-4.jpg', '„Udobnost koja stvarno traje.“', 'Snježana, 69 godina' ),
-	array( 'noriks-tank-video-5.mp4', 'noriks-tank-video-5.jpg', '„Iskreno, kupila sam je za svaki dan!“', 'Ljiljana, 74 godine' ),
 	array( 'noriks-tank-video-8.mp4', 'noriks-tank-video-8.jpg', '„Obožavam majicu s ugrađenim grudnjakom!“', 'Lea, 62 godine' ),
-	array( 'noriks-tank-video-6.mp4', 'noriks-tank-video-6.jpg', '„Odlična majica za svaki dan!“', 'Monika, 41 godina' ),
 );
 ?>
 <div class="wstank">

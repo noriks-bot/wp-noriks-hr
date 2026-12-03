@@ -32,7 +32,7 @@ $wdir = get_template_directory_uri() . '/img/gordura/';
 
   <section class="wgordura__s">
     <div class="wgordura__v">
-      <div class="wgordura__media"><img src="<?php echo esc_url( $wdir . 'gordura-01.webp' ); ?>" alt="Body koji nosite uz svoj grudnjak" loading="eager" decoding="async"></div>
+      <div class="wgordura__media"><img src="<?php echo esc_url( $wdir . 'shapebody-08.webp' ); ?>" alt="Body koji nosite uz svoj grudnjak" loading="eager" decoding="async"></div>
       <div class="wgordura__tekst">
         <div class="wgordura__kicker">OTVORENI GORNJI DIO</div>
         <h2 class="wgordura__h2">Body koji nosite <em>uz svoj grudnjak</em></h2>
@@ -46,7 +46,7 @@ $wdir = get_template_directory_uri() . '/img/gordura/';
 
   <section class="wgordura__s wgordura__s--bg">
     <div class="wgordura__v wgordura__v--rev">
-      <div class="wgordura__media"><img src="<?php echo esc_url( $wdir . 'gordura-02.webp' ); ?>" alt="Kroj koji prati tijelo s obje strane" loading="eager" decoding="async"></div>
+      <div class="wgordura__media"><img src="<?php echo esc_url( $wdir . 'shapebody-bez-02.webp' ); ?>" alt="Kroj koji prati tijelo s obje strane" loading="eager" decoding="async"></div>
       <div class="wgordura__tekst">
         <div class="wgordura__kicker">SPRIJEDA I STRAGA</div>
         <h2 class="wgordura__h2">Kroj koji prati tijelo <em>s obje strane</em></h2>
@@ -60,7 +60,7 @@ $wdir = get_template_directory_uri() . '/img/gordura/';
 
   <section class="wgordura__s">
     <div class="wgordura__v">
-      <div class="wgordura__media"><img src="<?php echo esc_url( $wdir . 'gordura-03.webp' ); ?>" alt="Kukice po cijeloj dužini prednje trake" loading="eager" decoding="async"></div>
+      <div class="wgordura__media"><img src="<?php echo esc_url( $wdir . 'shapebody-bez-03.webp' ); ?>" alt="Kukice po cijeloj dužini prednje trake" loading="eager" decoding="async"></div>
       <div class="wgordura__tekst">
         <div class="wgordura__kicker">KOPČANJE SPRIJEDA</div>
         <h2 class="wgordura__h2">Kukice <em>po cijeloj dužini</em> prednje trake</h2>
@@ -74,7 +74,7 @@ $wdir = get_template_directory_uri() . '/img/gordura/';
 
   <section class="wgordura__s wgordura__s--bg">
     <div class="wgordura__v wgordura__v--rev">
-      <div class="wgordura__media"><img src="<?php echo esc_url( $wdir . 'gordura-04.webp' ); ?>" alt="Četiri koraka do ravno namještenog bodyja" loading="eager" decoding="async"></div>
+      <div class="wgordura__media"><img src="<?php echo esc_url( $wdir . 'shapebody-bez-04.webp' ); ?>" alt="Četiri koraka do ravno namještenog bodyja" loading="eager" decoding="async"></div>
       <div class="wgordura__tekst">
         <div class="wgordura__kicker">KAKO SE OBLAČI</div>
         <h2 class="wgordura__h2">Četiri koraka do <em>ravno namještenog</em> bodyja</h2>
@@ -88,7 +88,7 @@ $wdir = get_template_directory_uri() . '/img/gordura/';
 
   <section class="wgordura__s">
     <div class="wgordura__v">
-      <div class="wgordura__media"><img src="<?php echo esc_url( $wdir . 'gordura-05.webp' ); ?>" alt="Okomiti šavovi koji drže oblik u struku" loading="eager" decoding="async"></div>
+      <div class="wgordura__media"><img src="<?php echo esc_url( $wdir . 'shapebody-bez-05.webp' ); ?>" alt="Okomiti šavovi koji drže oblik u struku" loading="eager" decoding="async"></div>
       <div class="wgordura__tekst">
         <div class="wgordura__kicker">STRUK</div>
         <h2 class="wgordura__h2">Okomiti šavovi koji <em>drže oblik</em> u struku</h2>
@@ -121,7 +121,7 @@ $wdir = get_template_directory_uri() . '/img/gordura/';
         <div class="wgordura__kicker">NOGAVICE S ČIPKOM</div>
         <h2 class="wgordura__h2">Kratke nogavice s <em>čipkastim rubom</em></h2>
         <p class="wgordura__p">Donji dio NORIKS ShapeBodyja završava kratkim nogavicama koje sežu do sredine bedra. Rub nogavica obrubljen je čipkom u istoj boji kao i body.</p>
-        <p class="wgordura__p">Čipka je završni detalj nogavica: umjesto ravnog porubljenog ruba, nogavica prelazi u uzorak čipke. Na svim trima bojama čipka je u tonu bodyja.</p>
+        <p class="wgordura__p">Čipka je završni detalj nogavica: umjesto ravnog porubljenog ruba, nogavica prelazi u uzorak čipke. Na obje boje čipka je u tonu bodyja.</p>
         <p class="wgordura__p">Nogavice prekrivaju gornji dio bedara, pa body nosite kao donji sloj ispod haljina, suknji i hlača.</p>
         <p class="wgordura__zak">Nogavice do sredine bedra, s rubom koji se ne ističe.</p>
       </div>
@@ -130,14 +130,14 @@ $wdir = get_template_directory_uri() . '/img/gordura/';
 
   <section class="wgordura__s wgordura__s--bg">
     <div class="wgordura__v wgordura__v--rev">
-      <div class="wgordura__media"><img src="<?php echo esc_url( $wdir . 'shapebody-09.webp' ); ?>" alt="Bež, smeđa ili crna — prema odjeći" loading="eager" decoding="async"></div>
+      <div class="wgordura__media"><img src="<?php echo esc_url( $wdir . 'shapebody-09.webp' ); ?>" alt="Bež ili crna — prema odjeći" loading="eager" decoding="async"></div>
       <div class="wgordura__tekst">
-        <div class="wgordura__kicker">TRI BOJE</div>
-        <h2 class="wgordura__h2">Bež, smeđa ili <em>crna</em> — prema odjeći</h2>
-        <p class="wgordura__p">NORIKS ShapeBody dolazi u tri boje: bež, smeđoj i crnoj. Sve tri imaju isti kroj, iste kukice sprijeda i isti čipkasti rub na nogavicama.</p>
-        <p class="wgordura__p">Bež i smeđa boja bliske su tonu kože, pa su dobar izbor ispod svijetle i tanke odjeće. Crna je praktična ispod tamnih haljina, hlača i suknji.</p>
-        <p class="wgordura__p">Ako uz svijetlu nosite i tamnu odjeću, možete uzeti dvije boje i birati prema onome što taj dan odjenete.</p>
-        <p class="wgordura__zak">Tri boje, jedan kroj — za svijetlu i za tamnu odjeću.</p>
+        <div class="wgordura__kicker">DVIJE BOJE</div>
+        <h2 class="wgordura__h2">Bež ili <em>crna</em> — prema odjeći</h2>
+        <p class="wgordura__p">NORIKS ShapeBody dolazi u dvije boje: bež i crnoj. Obje imaju isti kroj, iste kukice sprijeda i isti čipkasti rub na nogavicama.</p>
+        <p class="wgordura__p">Bež boja bliska je tonu kože, pa je dobar izbor ispod svijetle i tanke odjeće. Crna je praktična ispod tamnih haljina, hlača i suknji.</p>
+        <p class="wgordura__p">Ako uz svijetlu nosite i tamnu odjeću, možete uzeti obje boje i birati prema onome što taj dan odjenete.</p>
+        <p class="wgordura__zak">Dvije boje, jedan kroj — za svijetlu i za tamnu odjeću.</p>
       </div>
     </div>
   </section>
@@ -150,7 +150,7 @@ $wdir = get_template_directory_uri() . '/img/gordura/';
         <h2 class="wgordura__h2">Prvi sloj ispod <em>haljine, suknje ili hlača</em></h2>
         <p class="wgordura__p">NORIKS ShapeBody nosi se kao prvi sloj, izravno na koži, a preko njega odjeća koju inače nosite. Glatka tkanina, ravan gornji rub i nogavice s čipkom napravljeni su upravo za nošenje ispod odjeće.</p>
         <p class="wgordura__p">Na fotografijama ga modeli nose s jednostavnim grudnjakom bez naramenica. Takvu kombinaciju lako prilagodite odjeći, jer grudnjak uz body birate sami.</p>
-        <p class="wgordura__p">Crnu varijantu birajte ispod tamne odjeće, a bež ili smeđu ispod svijetle. Tako ni rub ni boja bodyja ne odaju što nosite ispod.</p>
+        <p class="wgordura__p">Crnu varijantu birajte ispod tamne odjeće, a bež ispod svijetle. Tako ni rub ni boja bodyja ne odaju što nosite ispod.</p>
         <p class="wgordura__zak">Prvi sloj koji ostaje ispod, a ne na pogled.</p>
       </div>
     </div>
@@ -162,7 +162,7 @@ $wdir = get_template_directory_uri() . '/img/gordura/';
       <div class="wgordura__tekst">
         <div class="wgordura__kicker">VELIČINE</div>
         <h2 class="wgordura__h2">Šest veličina, <em>od S do 3XL</em></h2>
-        <p class="wgordura__p">NORIKS ShapeBody dostupan je u šest veličina, od S do 3XL. Na fotografijama ga nose žene različitih građa, sprijeda i straga, u svim trima bojama.</p>
+        <p class="wgordura__p">NORIKS ShapeBody dostupan je u šest veličina, od S do 3XL. Na fotografijama ga nose žene različitih građa, sprijeda i straga, u obje boje.</p>
         <p class="wgordura__p">Body je krojen da prilijega uz tijelo, a kukice sprijeda zatvarate jednu po jednu. Ako ste između dvije veličine, javite nam se prije narudžbe i pomoći ćemo vam odabrati.</p>
         <p class="wgordura__p">Ako vam veličina ne odgovara, NORIKS ShapeBody možete vratiti. Kod nas imate 30 dana za povrat, a plaćate tek kad vam paket stigne.</p>
         <p class="wgordura__zak">Šest veličina, isti kroj u svakoj.</p>

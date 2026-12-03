@@ -7,6 +7,6 @@ return array(
   array( 'Mogu li ih nositi ispod hlača ili traperica?', 'Da, ispod širih, udobnih hlača ili traperica. Svaka navlaka debela je samo 2 mm.' ),
   array( 'Što dobijem u paketu?', 'Jedan par navlaka – za lijevu i desnu nogu. Za ravnomjeran oslonac preporučujemo nošenje u paru.' ),
   array( 'Kako ih održavati?', 'Preporučujemo ručno pranje u hladnoj vodi, a možete ih prati i u perilici. Sušite ih položene, na zraku, kako bi zadržali elastičnost. Ne glačati, ne izbjeljivati, ne kemijski čistiti.' ),
-  array( 'Koje boje postoje?', 'Crna i bijela, u veličinama od S do 3XL.' ),
+  array( 'Koje boje postoje?', 'Crna u veličinama od S do 3XL i bijela od S do XL.' ),
   array( 'Mogu li ih vratiti?', 'Da. Imate 30 dana za povrat novca. Dostava je besplatna za narudžbe iznad 70 €, a plaćate pouzećem kad paket stigne.' ),
 );

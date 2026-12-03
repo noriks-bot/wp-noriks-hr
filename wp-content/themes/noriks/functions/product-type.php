@@ -847,7 +847,6 @@ if ( ! function_exists( 'noriks_tank_sizes' ) ) {
             array( 'XL', '104 do 112 cm' ),
             array( '2XL', '112 do 119 cm' ),
             array( '3XL', '119 do 127 cm' ),
-            array( '4XL', '127 do 135 cm' ),
         );
     }
 }
@@ -2143,7 +2142,7 @@ if ( ! function_exists( 'noriks_velikost_oznake' ) ) {
             'kneewrap'     => array( 'XS' => 'opseg bedra 34,5 do 39 cm', 'S' => 'opseg bedra 39 do 44,5 cm', 'M' => 'opseg bedra 44,5 do 49 cm', 'L' => 'opseg bedra 49 do 53,5 cm', 'XL' => 'opseg bedra 53,5 do 59 cm', 'XXL' => 'opseg bedra 59 do 65,5 cm', 'XXXL' => 'opseg bedra 65,5 do 73,5 cm' ), // David 4.11.: jasno, da so cm opseg bedra
             'leggings'     => array( 'XS/S' => '40 do 63 kg', 'M/L' => '59 do 84 kg', 'L/XL' => '79 do 100 kg', '2XL/3XL' => '98 do 136 kg' ),
             'sheer'        => array( 'XS-S' => '30 do 34', 'S-M' => '36 do 38', 'L-XL' => '40 do 42', 'XXL' => '44 do 46' ),
-            'tank'         => array( 'S' => 'opseg prsa 84 do 89 cm', 'M' => 'opseg prsa 89 do 97 cm', 'L' => 'opseg prsa 97 do 104 cm', 'XL' => 'opseg prsa 104 do 112 cm', '2XL' => 'opseg prsa 112 do 119 cm', '3XL' => 'opseg prsa 119 do 127 cm', '4XL' => 'opseg prsa 127 do 135 cm' ),
+            'tank'         => array( 'S' => 'opseg prsa 84 do 89 cm', 'M' => 'opseg prsa 89 do 97 cm', 'L' => 'opseg prsa 97 do 104 cm', 'XL' => 'opseg prsa 104 do 112 cm', '2XL' => 'opseg prsa 112 do 119 cm', '3XL' => 'opseg prsa 119 do 127 cm' ),
             'perfclogs'    => array( 'XS' => '39 do 39,5', 'S' => '40 do 40,5', 'M' => '41 do 42', 'L' => '42,5 do 43', 'XL' => '44 do 44,5', 'XXL' => '45 do 46' ),
             'boots'        => array( '37' => 'stopalo do 22,8 cm', '38' => 'stopalo do 23,4 cm', '39' => 'stopalo do 24,0 cm', '40' => 'stopalo do 24,6 cm', '41' => 'stopalo do 25,2 cm', '42' => 'stopalo do 25,8 cm', '43' => 'stopalo do 26,4 cm', '44' => 'stopalo do 27,0 cm', '45' => 'stopalo do 27,6 cm', '46' => 'stopalo do 28,2 cm', '47' => 'stopalo do 28,8 cm', '48' => 'stopalo do 29,4 cm' ),
             'nyslipper'    => array( 'S' => '36 do 37', 'M' => '38 do 39', 'L' => '40 do 41', 'XL' => '42 do 43' ),

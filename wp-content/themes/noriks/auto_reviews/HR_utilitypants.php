@@ -15,6 +15,6 @@ $auto_reviews_en = array(
     array("name" => "Krunoslav F.", "text" => "Dostava je bila brza, a hlače su kvalitetnije nego što sam očekivao za tu cijenu."),
     array("name" => "Matej H.", "text" => "Kopča za alat na remenu je sitnica, ali svaki dan mi dobro dođe."),
     array("name" => "Antonio J.", "text" => "Dug sam u nogama i bojao sam se da će biti kratke, ali duljina je taman."),
-    array("name" => "Boris Č.", "text" => "Kaki boja je odlična, ne vidi se svaka prašina. Žena kaže da konačno izgledam uredno na poslu."),
+    array("name" => "Boris Č.", "text" => "Siva boja je odlična, ne vidi se svaka prašina. Žena kaže da konačno izgledam uredno na poslu."),
     array("name" => "Vedran Ž.", "text" => "Uzeo sam dva para u akciji i ne žalim. Jedne nosim, druge su u pranju."),
 );
