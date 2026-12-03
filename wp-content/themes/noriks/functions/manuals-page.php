@@ -173,7 +173,7 @@ function noriks_manuals_list() {
         ),
         array(
             'file'  => 'noriks-shapeshorts.pdf',
-            'sku'   => 'NORIKS-SHORTS-2',
+            'sku'   => array( 'NORIKS-SHAPE', 'NORIKS-SHORTS-2' ),
             'title' => 'NORIKS ShapeShorts — muške kompresijske hlačice visokog struka',
             'sub'   => 'Ciljana kompresija na struku i trbuhu, visoki struk s ojačanjima i bešavna tkanina.',
         ),

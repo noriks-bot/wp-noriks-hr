@@ -24,12 +24,12 @@ $nss = get_template_directory_uri() . '/img/shapeshorts/';
 
 <section class="fis-experts"><div class="fis-wrap fis-exp-grid"><div class="fis-exp-quote"><h2 class="fis-h2">Kompresija tamo gdje treba</h2>
 <p>Visoki elastični struk s ojačanjima drži trbuh i struk, a kroj <strong>podiže stražnjicu i daje potporu bedrima</strong>. Odjeća pada ravnije, a vi izgledate dotjeranije – bez stezanja koje smeta.</p>
-<p>✔ Ravniji trbuh i uredniji struk<br>✔ Otvor sprijeda<br>✔ Crna i bijela, 5 veličina</p>
-<p class="fis-exp-author"><strong>Pogledajte izbliza</strong><br>Kroj, struk i boje.</p></div>
+<p>✔ Ravniji trbuh i uredniji struk<br>✔ Otvor sprijeda<br>✔ Crna boja, 7 veličina: S do 4XL</p>
+<p class="fis-exp-author"><strong>Pogledajte izbliza</strong><br>Kroj, struk i tkanina.</p></div>
 <div class="fis-exp-cards">
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-product.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Visoki struk</div><div class="fis-exp-role">Ojačanja, ne zavrće se</div></div></div>
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-fabric.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Elastična tkanina</div><div class="fis-exp-role">Prati svaki pokret</div></div></div>
-<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-colors.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Crna i bijela</div><div class="fis-exp-role">Za tamnu i svijetlu odjeću</div></div></div>
+<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-hero.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Crna boja</div><div class="fis-exp-role">Ne vidi se ispod odjeće</div></div></div>
 </div></div></section>
 
 <section class="fis-thermo"><div class="fis-wrap"><p class="fis-eyebrow">Uz svaku odjeću</p><h2 class="fis-h2 fis-center">Ispod polo majice, u uredu i u odijelu</h2><div class="fis-thermo-grid">
@@ -45,9 +45,9 @@ $nss = get_template_directory_uri() . '/img/shapeshorts/';
 <div class="fis-upg-card"><img class="fis-upg-ico" alt="" src="<?php echo esc_url( $nss . 'ikona-4.svg' ); ?>"><div class="fis-upg-title">Otvor sprijeda</div><p class="fis-upg-text">Praktično tijekom cijelog dana.</p></div>
 </div></div></section>
 
-<section class="fis-eng"><div class="fis-wrap fis-row2"><div class="fis-row2-copy"><h2 class="fis-h2">Jednostavno održavanje</h2><p>Perite ih u perilici na hladnom, bez izbjeljivača i omekšivača. Sušite ih na zraku – tako tkanina dulje zadržava kompresiju.</p></div><div class="fis-row2-media nk-media nk-wide"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-dry.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video></div></div></section>
+<section class="fis-eng"><div class="fis-wrap fis-row2"><div class="fis-row2-copy"><h2 class="fis-h2">Jednostavno održavanje</h2><p>Perite ih u perilici na hladnom, bez izbjeljivača i omekšivača. Sušite ih na zraku – tako tkanina dulje zadržava kompresiju.</p></div><div class="fis-row2-media nk-media nk-wide"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-fabric.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video></div></div></section>
 
-<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><img src="<?php echo esc_url( $nss . 'noriks-shapeshorts-3-kosi.jpg' ); ?>" alt="NORIKS ShapeShorts" loading="lazy"></div><div class="fis-row2-copy"><p class="fis-eyebrow">ISPLATIVA KUPNJA</p><h2 class="fis-h2">Dvije crne i jedne bijele</h2><p>Jedne hlačice stoje <span data-price="1">29,99 €</span>. U paketu od 3 komada plaćate <span data-price="3">62,97 €</span>, odnosno samo <span data-price="3-unit">20,99 €</span> po komadu. Uz 30 dana za povrat novca ili zamjenu veličine.</p></div></div></section>
+<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-product.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video></div><div class="fis-row2-copy"><p class="fis-eyebrow">ISPLATIVA KUPNJA</p><h2 class="fis-h2">Tri komada po nižoj cijeni</h2><p>Jedne hlačice stoje <span data-price="1">29,99 €</span>. U paketu od 3 komada plaćate <span data-price="3">62,97 €</span>, odnosno samo <span data-price="3-unit">20,99 €</span> po komadu. Uz 30 dana za povrat novca ili zamjenu veličine.</p></div></div></section>
 
 <style>
 /* 2) Video hero */

@@ -8053,7 +8053,7 @@ function gck_render_bundle_selector() {
                     <?php endfor; ?>
                     <?php // NORIKS ShapeShorts (Dejan 30.11.2026): pod izbirnikom velikosti napis, kaj pomenijo cm (obseg boka).
                     if ( $gck_pass['group'] === null && has_term( 'orto-shapeshorts', 'product_cat', $product_id ) ) : ?>
-                        <div class="gck-obseg-hint" style="font-size: 13px; line-height: 1.3; color: #555; margin: 6px 0 2px;"><strong>Brojke uz veličinu = opseg bokova u cm.</strong> Izmjerite bokove na najširem dijelu i odaberite veličinu u čiji raspon upadate. Npr. 80 cm → M-L.</div>
+                        <div class="gck-obseg-hint" style="font-size: 13px; line-height: 1.3; color: #555; margin: 6px 0 2px;"><strong>Brojke uz veličinu = opseg struka u cm.</strong> Izmjerite struk u visini pupka i odaberite veličinu u čiji raspon upadate. Npr. 80 cm → M.</div>
                     <?php endif; ?>
                     <?php endforeach; ?>
                     <?php endif; /* $gck_shgifts vs SHBOX/normal render */ ?>
