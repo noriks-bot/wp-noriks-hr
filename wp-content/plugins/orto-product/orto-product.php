@@ -1254,6 +1254,9 @@ function gck_render_bundle_selector() {
         } elseif ( has_term( 'orto-pawfence', 'product_cat', $product_id ) ) {
             // David 16.11.: v kartici se jasno vidi, kaj dobite (1 / 2 / 3 ogrlice + 1 daljinski, kompleti z originala)
             $gck_offer_imgs = array( 'pawfence/noriks-pawfence-12-komplet-1.webp', 'pawfence/noriks-pawfence-13-komplet-2.webp', 'pawfence/noriks-pawfence-14-komplet-3.webp' );
+        } elseif ( has_term( 'orto-shapeshorts', 'product_cat', $product_id ) ) {
+            // Dejan 3.12.: samo hlacke na beli podlagi, brez modela in napisov.
+            $gck_offer_imgs = array_fill( 0, 3, 'shapeshorts/noriks-shapeshorts-kartica.webp' );
         } elseif ( has_term( 'orto-shiftclog', 'product_cat', $product_id ) ) {
             // Dejan 3.12.: klompa na beli podlagi, menja se z barvo (gck_shiftclog_offer_img_js).
             $gck_offer_imgs = array_fill( 0, 3, 'shiftclog/noriks-shiftclog-kartica-crna.webp' );
