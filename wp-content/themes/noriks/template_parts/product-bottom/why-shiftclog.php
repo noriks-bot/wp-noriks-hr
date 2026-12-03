@@ -23,18 +23,18 @@ $nsc = get_template_directory_uri() . '/img/shiftclog/';
 
 <section class="fis-experts"><div class="fis-wrap fis-exp-grid"><div class="fis-exp-quote"><h2 class="fis-h2">Napravljene za cijeli dan na nogama</h2>
 <p>Za razliku od krutih cipela s tvrdim đonom, NORIKS ShiftClog <strong>prate prirodan pokret stopala</strong>. Debeli mekani đon ublažava korak, širok prednji dio daje prstima mjesta, a gazište drži vas sigurnima.</p>
-<p>✔ Mekan đon i jastučenje pete<br>✔ Samo uvucite stopalo – bez vezica<br>✔ Crna, bež i krem, veličine 36–47</p>
+<p>✔ Mekan đon i jastučenje pete<br>✔ Samo uvucite stopalo – bez vezica<br>✔ Crna i bež, veličine 36–47</p>
 <p class="fis-exp-author"><strong>Pogledajte izbliza</strong><br>Đon, fleksibilnost i boje.</p></div>
 <div class="fis-exp-cards">
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-product.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Mekan đon</div><div class="fis-exp-role">Jastučenje pete</div></div></div>
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-flex.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Fleksibilne</div><div class="fis-exp-role">Prate svaki korak</div></div></div>
-<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-colors.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Tri boje</div><div class="fis-exp-role">Crna, bež i krem</div></div></div>
+<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-colors-crna-bez.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Dvije boje</div><div class="fis-exp-role">Crna i bež</div></div></div>
 </div></div></section>
 
 <section class="fis-thermo"><div class="fis-wrap"><p class="fis-eyebrow">Gdje ih nositi</p><h2 class="fis-h2 fis-center">U kuhinji, na mokrom podu i u vrtu</h2><div class="fis-thermo-grid">
 <div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-chef.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">Cijela smjena u kuhinji</div></div>
 <div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-wet.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">Sigurno na mokrom podu</div></div>
-<div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-garden.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">Kod kuće i u vrtu</div></div>
+<div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-garden-bez.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">Kod kuće i u vrtu</div></div>
 </div></div></section>
 
 <section class="fis-upg"><div class="fis-wrap"><h2 class="fis-h2 fis-center">Detalji koji čine razliku</h2><div class="fis-upg-grid">
@@ -46,7 +46,7 @@ $nsc = get_template_directory_uri() . '/img/shiftclog/';
 
 <section class="fis-eng"><div class="fis-wrap fis-row2"><div class="fis-row2-copy"><h2 class="fis-h2">Čiste se za minutu</h2><p>Isperite ih pod mlazom vode ili obrišite vlažnom krpom – i spremne su za sljedeću smjenu.</p></div><div class="fis-row2-media nk-media nk-wide"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-rinse.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video></div></div></section>
 
-<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><img src="<?php echo esc_url( $nsc . 'noriks-shiftclog-3-para.jpg' ); ?>" alt="NORIKS ShiftClog" loading="lazy"></div><div class="fis-row2-copy"><p class="fis-eyebrow">ISPLATIVA KUPNJA</p><h2 class="fis-h2">Jedan par za posao, jedan za kuću, jedan za vrt</h2><p>Jedan par stoji <span data-price="1">47,99 €</span>. U paketu od 3 para plaćate <span data-price="3">101,97 €</span>, odnosno samo <span data-price="3-unit">33,99 €</span> po paru. Uz 30 dana za povrat novca ili zamjenu veličine.</p></div></div></section>
+<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><img src="<?php echo esc_url( $nsc . 'noriks-shiftclog-3-para-crna-bez.jpg' ); ?>" alt="NORIKS ShiftClog" loading="lazy"></div><div class="fis-row2-copy"><p class="fis-eyebrow">ISPLATIVA KUPNJA</p><h2 class="fis-h2">Jedan par za posao, jedan za kuću, jedan za vrt</h2><p>Jedan par stoji <span data-price="1">47,99 €</span>. U paketu od 3 para plaćate <span data-price="3">101,97 €</span>, odnosno samo <span data-price="3-unit">33,99 €</span> po paru. Uz 30 dana za povrat novca ili zamjenu veličine.</p></div></div></section>
 
 <style>
 /* 2) Video hero */

@@ -7,6 +7,6 @@ return array(
   array( 'Imaju li prsti dovoljno mjesta?', 'Da. Prednji dio je širok pa se prsti mogu prirodno raširiti – klompa ne steže i ne pritišće stopalo.' ),
   array( 'Kližu li se?', 'Ne. Đon ima gazište protiv klizanja – za pločice u bolnici i kuhinji, ali i za mokre staze vani.' ),
   array( 'Kako se čiste?', 'Jednostavno ih obrišite vlažnom krpom ili isperite vodom. Brzo se suše i lako se održavaju čistima.' ),
-  array( 'Koje boje postoje?', 'Crna, bež i krem. Možete naručiti i više pari u različitim bojama.' ),
+  array( 'Koje boje postoje?', 'Crna i bež. Možete naručiti i više pari u različitim bojama.' ),
   array( 'Mogu li ih vratiti ili zamijeniti?', 'Da. Imate 30 dana za povrat novca. Dostava je besplatna za narudžbe iznad 70 €, a plaćate pouzećem kad paket stigne.' ),
 );
