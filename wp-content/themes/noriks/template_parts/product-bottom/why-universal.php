@@ -13,7 +13,7 @@
    7. "Sleep on it. 60 nights." jamstvo - pri nas NORIKS pogoji (30 dana)
    Izpusceno: 60-nocno jamstvo, "Made in the UK", stevilo mnenj originala (26.000+), tuja znamka.
  * SLIKE: /img/universal/noriks-universal-01-izris.webp, /img/universal/noriks-universal-02-sprijeda.webp, /img/universal/noriks-universal-03-bok.webp, /img/universal/noriks-universal-04-zglob.webp
- * VIDEO: /img/universal/noriks-universal-video-4b.mp4, /img/universal/noriks-universal-video-1e.mp4, /img/universal/noriks-universal-video-2d.mp4, /img/universal/noriks-universal-video-3b.mp4
+ * VIDEO: /img/universal/noriks-universal-video-4c.mp4, /img/universal/noriks-universal-video-1e.mp4, /img/universal/noriks-universal-video-2e.mp4, /img/universal/noriks-universal-video-3b.mp4
  * BARVA ORIGINALA: #0b3aa5 (modra - poudarki, gumbi in embalaza na originalu); svetel ton za --bg #eef2fb, akcent #0b3aa5
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
@@ -122,9 +122,9 @@ $un_svg = function ( $d, $s = 24 ) {
 		<div class="wsun__g3 wsun__kar">
 			<?php
 			foreach ( array(
-				array( 'video-4b', 'Kupac pokazuje NORIKS štitnik protiv hrkanja i kutiju' ),
+				array( 'video-4c', 'Kupac pokazuje NORIKS štitnik protiv hrkanja i kutiju' ),
 				array( 'video-1e', 'Kupkinja pokazuje kako je štitnik oblikovala prema zubima' ),
-				array( 'video-2d','Kupkinja pokazuje štitnik protiv hrkanja' ),
+				array( 'video-2e','Kupkinja pokazuje štitnik protiv hrkanja' ),
 				array( 'video-3b', 'Kupac stavlja štitnik u usta i pokazuje kako pristaje' ),
 			) as $v ) :
 				?>
