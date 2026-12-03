@@ -23,7 +23,7 @@ $nsc = get_template_directory_uri() . '/img/shiftclog/';
 
 <section class="fis-experts"><div class="fis-wrap fis-exp-grid"><div class="fis-exp-quote"><h2 class="fis-h2">Napravljene za cijeli dan na nogama</h2>
 <p>Za razliku od krutih cipela s tvrdim đonom, NORIKS ShiftClog <strong>prate prirodan pokret stopala</strong>. Debeli mekani đon ublažava korak, širok prednji dio daje prstima mjesta, a gazište drži vas sigurnima.</p>
-<p>✔ Mekan đon i jastučenje pete<br>✔ Samo uvucite stopalo – bez vezica<br>✔ Crna i bež, veličine 36–47</p>
+<p>✔ Mekan đon i jastučenje pete<br>✔ Samo uvucite stopalo – bez vezica<br>✔ Crna i bež, veličine 36–46</p>
 <p class="fis-exp-author"><strong>Pogledajte izbliza</strong><br>Đon, fleksibilnost i boje.</p></div>
 <div class="fis-exp-cards">
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-product.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Mekan đon</div><div class="fis-exp-role">Jastučenje pete</div></div></div>

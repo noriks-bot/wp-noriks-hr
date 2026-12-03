@@ -1054,14 +1054,7 @@ if ( ! function_exists( 'noriks_kneesleeve_sizes' ) ) {
 if ( ! function_exists( 'noriks_shiftclog_sizes' ) ) {
     /** NORIKS ShiftClog: velicina po broju cipele (original thesnuggisandals.com, US Women 6-14.5 / Men 4.5-13 -> EU). */
     function noriks_shiftclog_sizes() {
-        return array(
-            array( 'XS',  '36 do 37' ),
-            array( 'S',   '38 do 39' ),
-            array( 'M',   '40 do 41' ),
-            array( 'L',   '42 do 43' ),
-            array( 'XL',  '44 do 45' ),
-            array( '2XL', '46 do 47' ),
-        );
+        return array_map( function ( $n ) { return array( (string) $n ); }, range( 36, 46 ) ); // Dejan 3.12.: posamezne stevilke kot v skladiscu
     }
 }
 
@@ -2167,7 +2160,6 @@ if ( ! function_exists( 'noriks_velikost_oznake' ) ) {
             'seamthong'    => array( 'XS' => '30 do 32', 'S' => '32 do 34', 'M' => '34 do 38', 'L' => '38 do 40', 'XL' => '40 do 42' ),
             // KneeSleeve (David 4.11.): v gumbih jasno, da je mera opseg bedra.
             'kneesleeve'   => array( 'S' => 'opseg bedra 35 do 45 cm', 'M' => 'opseg bedra 46 do 50 cm', 'L' => 'opseg bedra 51 do 57 cm', 'XL' => 'opseg bedra 58 do 63 cm', '2XL' => 'opseg bedra 64 do 69 cm', '3XL' => 'opseg bedra 70 do 75 cm' ),
-            'shiftclog'    => array( 'XS' => '36 do 37', 'S' => '38 do 39', 'M' => '40 do 41', 'L' => '42 do 43', 'XL' => '44 do 45', '2XL' => '46 do 47' ),
             'diskret'      => array( 'S' => 'košarice AA do B', 'M' => 'košarice B do F', 'L' => 'košarice F do G' ),
             'alpakacrew'   => array( 'S' => '35 do 37,5', 'M' => '39 do 42,5', 'L' => '43 do 46', 'XL' => '46,5 do 49,5' ),
             'shapeshorts'  => array( 'S' => '64 do 76 cm', 'M' => '77 do 83 cm', 'L' => '84 do 90 cm', 'XL' => '91 do 101 cm', '2XL' => '102 do 112 cm', '3XL' => '113 do 127 cm', '4XL' => '128 do 140 cm' ),
@@ -2193,8 +2185,6 @@ if ( ! function_exists( 'noriks_velikost_oznake' ) ) {
     function noriks_velikost_oznaka( $val, $product_id = null ) {
         $m = noriks_velikost_oznake( $product_id );
         $k = trim( (string) $val );
-        // ShiftClog (Dejan 30.11.): v izbirniku samo stevilke (36 do 37), brez XS/S/... oznake.
-        if ( isset( $m[ $k ] ) && function_exists( 'noriks_is_type' ) && noriks_is_type( 'shiftclog', $product_id ) ) { return $m[ $k ]; }
         return isset( $m[ $k ] ) ? $k . ' - ' . $m[ $k ] : $val;
     }
 }
@@ -2419,7 +2409,7 @@ if ( ! function_exists( 'noriks_size_tabela' ) ) {
         }
         if ( noriks_is_type( 'shiftclog', $product_id ) ) {
             return array( 'uvod' => 'Veličinu odaberite prema svom <strong>broju cipele (EU)</strong>. Klompe su unisex.',
-                'glava' => array( 'Veličina', 'Broj cipele (EU)' ), 'vrstice' => noriks_shiftclog_sizes(),
+                'glava' => array( 'Broj cipele (EU)' ), 'vrstice' => noriks_shiftclog_sizes(),
                 'opomba' => 'Između dvije veličine? Uzmite veću.' );
         }
         if ( noriks_is_type( 'tradesman', $product_id ) ) {
