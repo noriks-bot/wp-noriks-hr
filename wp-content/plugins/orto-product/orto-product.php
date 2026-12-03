@@ -1161,7 +1161,12 @@ function gck_render_bundle_selector() {
     } elseif ( has_term( array( 'orto-calmpulse' ), 'product_cat', $product_id ) ) {
         $gck_offer_subs = array( '1 uređaj · za vas', '2 uređaja – za vas i sestru ili prijateljicu', '3 uređaja – za cijelu obitelj' );
     } elseif ( has_term( array( 'orto-saunadecke' ), 'product_cat', $product_id ) ) {
-        $gck_offer_subs = array( '1 deka · za vas', '2 deke – za vas i partnera', '3 deke – za cijelu obitelj' );
+        // David 3.12.: v ponudbi odpisano, kaj kupec dobi (original "Was ist im Lieferumfang enthalten?": Saunadecke, Controller, Tragetasche).
+        $gck_offer_subs = array(
+            '1 deka za vas · u paketu: infracrvena sauna deka (1,85 m), upravljač sa 6 razina topline i tajmerom do 60 min i torba za nošenje',
+            '2 deke – za vas i partnera · svaka sa svojim upravljačem (6 razina, tajmer do 60 min) i torbom za nošenje',
+            '3 deke – za cijelu obitelj · svaka sa svojim upravljačem (6 razina, tajmer do 60 min) i torbom za nošenje',
+        );
     } elseif ( has_term( array( 'orto-hothug' ), 'product_cat', $product_id ) ) {
         $gck_offer_subs = array( '1 termofor · za vas', '2 termofora – za vas i nekoga dragog', '3 termofora – za cijelu obitelj' );
     } elseif ( has_term( array( 'orto-uvlight' ), 'product_cat', $product_id ) ) {
