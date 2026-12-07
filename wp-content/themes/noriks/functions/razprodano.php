@@ -235,6 +235,7 @@ add_action( 'wp_footer', function () {
 	$cfg = array(
 		'vel'       => array_map( 'strtoupper', noriks_rv_velikosti() ),
 		'skupine'   => $pr,
+		'kljuci'    => noriks_rv_kljuci( wc_get_product( $id ) ),
 		'oznaka'    => $b['oznaka'],
 		'sporocilo' => $b['sporocilo'],
 	);
@@ -247,7 +248,24 @@ add_action( 'wp_footer', function () {
 			if (!box || box.getAttribute('data-rv')) { return; }
 			box.setAttribute('data-rv', '1');
 			function jeRazp(v) { return C.vel.indexOf(String(v == null ? '' : v).trim().toUpperCase()) > -1; }
-			function jeMajica(s) { return C.skupine === 'vse' || (s.getAttribute('data-garment-group') || '0') === '0'; }
+			// majica = izbirnik, katerega ime se konca z enim od polj majic: pairs[ponudba][n][<polje>]
+			function jeMajica(s) {
+				var ime = s.getAttribute('name') || '';
+				for (var i = 0; i < (C.kljuci || []).length; i++) { if (ime.slice(-(C.kljuci[i].length + 2)) === '[' + C.kljuci[i] + ']') { return true; } }
+				return false;
+			}
+			// seznam po meri (vticnik .gck-dd): razprodana moznost je siva, kot na bozicnih straneh
+			function posivi() {
+				box.querySelectorAll('.gck-dd [role="option"]').forEach(function (o) {
+					if (o.getAttribute('data-rv')) { return; }
+					var t = (o.textContent || '').trim();
+					if (t.slice(-C.oznaka.length) === C.oznaka && t.indexOf('\u2013') > -1) {
+						o.setAttribute('data-rv', '1');
+						o.style.setProperty('color', '#9aa0a6', 'important');
+						o.style.setProperty('font-weight', '500', 'important');
+					}
+				});
+			}
 			function oznaci() {
 				box.querySelectorAll('select.gck-size-select').forEach(function (s) {
 					if (!jeMajica(s)) { return; }
@@ -259,6 +277,7 @@ add_action( 'wp_footer', function () {
 						}
 					});
 				});
+				posivi();
 			}
 			function gumbi() { return document.querySelectorAll('form.cart .single_add_to_cart_button, .single_add_to_cart_button'); }
 			function stanje() {
@@ -286,7 +305,7 @@ add_action( 'wp_footer', function () {
 			}
 			oznaci();
 			box.addEventListener('change', function () { setTimeout(stanje, 0); }, true);
-			box.addEventListener('click', function () { setTimeout(function () { oznaci(); stanje(); }, 40); }, true);
+			box.addEventListener('click', function () { setTimeout(function () { oznaci(); stanje(); }, 40); setTimeout(posivi, 250); }, true);
 			document.addEventListener('click', function (e) {
 				var g = e.target && e.target.closest ? e.target.closest('.single_add_to_cart_button') : null;
 				if (!g) { return; }
