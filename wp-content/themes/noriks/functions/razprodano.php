@@ -78,7 +78,7 @@ function noriks_rv_pravilo( $product ) {
 		$pr = false;
 	} elseif ( $sku === 'NORIKS-STARTER-ORTO-1' || strpos( $sku, 'NORIKS-SHIRTS-' ) === 0 ) {   // same majice
 		$pr = 'vse';
-	} elseif ( $sku === 'NORIKS-ORTO-SHBOX' || $sku === 'NORIKS-ORTO-SHGIFTS' || strpos( $sku, 'NORIKS-STARTER-ORTO' ) === 0 ) {
+	} elseif ( strpos( $sku, 'NORIKS-ORTO-SHBOX' ) === 0 || strpos( $sku, 'NORIKS-ORTO-SHGIFTS' ) === 0 || strpos( $sku, 'NORIKS-STARTER-ORTO' ) === 0 ) {   // tudi -SHBOX-1 (HU)
 		$pr = 'prva';
 	}
 	return apply_filters( 'noriks_rv_pravilo', $pr, $p );
