@@ -66,22 +66,18 @@ function noriks_ty2_row_price( $row ) {
 function noriks_ty2_default_offers() {
     $rows = array(
         // slike so obstojece slike paketov iz knjiznice medijev; barve mesanih paketov so enake kot na sliki
-        // 17. 11. 2026 (Dejan): namesto bokseric KidsNest in KneeFix po boljsi ceni
+        // 17. 11. 2026 (Dejan): bokserica v ponudbi po nakupu ni vec — namesto njih KidsNest in KneeFix po boljsi ceni
         array( 'uid' => 'kidsnest1', 'sku' => 'NORIKS-KIDSNEST', 'qty' => 1, 'color' => '', 'cat' => 'JASTUK', 'label' => '1x KidsNest dječji jastuk', 'img' => '' ),
         array( 'uid' => 'kneefix1',  'sku' => 'NORIKS-KNEEFIX',  'qty' => 1, 'color' => '', 'cat' => 'STEZNICA', 'label' => '1x KneeFix steznica za koljeno', 'img' => '' ),
-        // 9. 12. 2026 (Dejan): bokserice nazaj v ponudbo po nakupu (ob KidsNest in KneeFix), 4,99 na kos
-        array( 'uid' => 'box5crne', 'sku' => 'NORIKS-BOXERS-ORTO', 'qty' => 5, 'color' => 'Crna', 'cat' => 'BOKSERICE', 'label' => '5x Crne bokserice', 'img' => 'sku:NORIKS-BOX-BLACK-5-PACK' ),
-        array( 'uid' => 'box5mix',  'sku' => 'NORIKS-BOXERS-ORTO', 'qty' => 5, 'color' => 'Crna, Crna, Siva, Siva, Zelena', 'cat' => 'BOKSERICE', 'label' => '5x Bokserice miješanih boja', 'img' => 'sku:NORIKS-BOX-BUNDLE-5-SECOND' ),
-        // majice in KOMPSFIT imajo stare kljuce d2–d7 (za podvojitve in porocila)
-        array( 'uid' => 'd2', 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 3, 'color' => 'Crna', 'cat' => 'MAJICE', 'label' => '3x Crne majice', 'img' => 'sku:NORIKS-ALL-BLACK-3-PACK' ),
-        array( 'uid' => 'd3', 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 6, 'color' => 'Crna', 'cat' => 'MAJICE', 'label' => '6x Crnih majica', 'img' => 'sku:NORIKS-ALL-BLACK-6-PACK' ),
-        array( 'uid' => 'd4', 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 3, 'color' => 'Crna, Siva, Bijela', 'cat' => 'MAJICE', 'label' => '3x Majice miješanih boja', 'img' => 'sku:NORIKS-MONOCHROME-3-PACK' ),
-        array( 'uid' => 'd5', 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 6, 'color' => 'Crna, Siva, Tamnoplava, Zelena, Bez, Bijela', 'cat' => 'MAJICE', 'label' => '6x Majica miješanih boja', 'img' => 'everyday-6X.jpg' ),
-        array( 'uid' => 'd6', 'sku' => 'NORIKS-KOMPSFIT',    'qty' => 1, 'color' => 'Crna', 'cat' => 'MAJICA', 'label' => '1x Crna KOMPSFIT majica', 'img' => 'ks-hr-03.webp' ),
-        array( 'uid' => 'd7', 'sku' => 'NORIKS-KOMPSFIT',    'qty' => 3, 'color' => 'Crna', 'cat' => 'MAJICA', 'label' => '3x Crne KOMPSFIT majice', 'img' => 'ks-hr-03.webp' )
+        array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 3, 'color' => 'Crna', 'cat' => 'MAJICE', 'label' => '3x Crne majice', 'img' => 'sku:NORIKS-ALL-BLACK-3-PACK' ),
+        array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 6, 'color' => 'Crna', 'cat' => 'MAJICE', 'label' => '6x Crnih majica', 'img' => 'sku:NORIKS-ALL-BLACK-6-PACK' ),
+        array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 3, 'color' => 'Crna, Siva, Bijela', 'cat' => 'MAJICE', 'label' => '3x Majice miješanih boja', 'img' => 'sku:NORIKS-MONOCHROME-3-PACK' ),
+        array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 6, 'color' => 'Crna, Siva, Tamnoplava, Zelena, Bez, Bijela', 'cat' => 'MAJICE', 'label' => '6x Majica miješanih boja', 'img' => 'everyday-6X.jpg' ),
+        array( 'sku' => 'NORIKS-KOMPSFIT',    'qty' => 1, 'color' => 'Crna', 'cat' => 'MAJICA', 'label' => '1x Crna KOMPSFIT majica', 'img' => 'ks-hr-03.webp' ),
+        array( 'sku' => 'NORIKS-KOMPSFIT',    'qty' => 3, 'color' => 'Crna', 'cat' => 'MAJICA', 'label' => '3x Crne KOMPSFIT majice', 'img' => 'ks-hr-03.webp' )
     );
     foreach ( $rows as $i => &$r ) {
-        if ( empty( $r['uid'] ) ) { $r['uid'] = 'd' . $i; }
+        if ( empty( $r['uid'] ) ) { $r['uid'] = 'd' . $i; }   // majice in KOMPSFIT obdrzijo stare kljuce d2–d7
         $r['active'] = 1;
         $r['unit']   = '';
         $r['price']  = '';
@@ -132,58 +128,6 @@ add_action( 'init', function () {
     }
     update_option( 'noriks_ty2_selitev_majice_lestvica', 1 );
 }, 21 );
-
-/**
- * Enkratna selitev (9. 12. 2026): bokserici (5x crne, 5x mesane) nazaj v ZE SHRANJENE ponudbe koraka 2 —
- * takoj za KidsNest in KneeFix (sicer na zacetek). Ce admin bokserice v seznamu ze ima, se ne doda nic.
- */
-add_action( 'init', function () {
-    if ( get_option( 'noriks_ty2_selitev_bokserice_nazaj' ) ) { return; }
-    $saved = get_option( NORIKS_TY2_OPTION, null );
-    if ( is_array( $saved ) ) {
-        $ima = false; $za = -1;
-        foreach ( array_values( $saved ) as $i => $r ) {
-            $sku = strtoupper( (string) ( $r['sku'] ?? '' ) );
-            if ( strpos( $sku, 'BOXERS' ) !== false || strpos( $sku, 'BOX-' ) !== false ) { $ima = true; }
-            if ( in_array( $sku, array( 'NORIKS-KIDSNEST', 'NORIKS-KNEEFIX' ), true ) ) { $za = $i; }
-        }
-        if ( ! $ima ) {
-            $nove = array();
-            foreach ( noriks_ty2_default_offers() as $r ) { if ( 'NORIKS-BOXERS-ORTO' === $r['sku'] ) { $nove[] = $r; } }
-            $saved = array_values( $saved );
-            array_splice( $saved, $za + 1, 0, $nove );
-            update_option( NORIKS_TY2_OPTION, $saved );
-        }
-    }
-    update_option( 'noriks_ty2_selitev_bokserice_nazaj', 1 );
-}, 22 );
-
-/**
- * Korak 1 (9. 12. 2026, Dejan): kupec NAVADNIH majic dobi sive bokserice 1x / 3x / 5x po 4,99 na kos, kot pred 17. 11.
- * Navadne majice = posamezne (NORIKS-ONE-*), ponudbe majic (NORIKS-SHIRTS-*), paketi majic (…-PACK / …-DOZEN, ki niso
- * paketi bokseric) in kompleti z majicami (NORIKS-BUNDLE-SH*, NORIKS-ORTO-SH*, NORIKS-STARTER-ORTO razen -3 = 2 bokserici).
- * Postavke, ki so same upsell (stranska kosarica, produktna stran), se ne stejejo.
- */
-function noriks_ty2_je_navadna_majica( $product_id ) {
-    $p = $product_id ? wc_get_product( $product_id ) : null;
-    if ( ! $p ) { return false; }
-    $sku = strtoupper( (string) $p->get_sku() );
-    if ( $sku === '' || strpos( $sku, 'UPSELL' ) !== false || strpos( $sku, 'NORIKS-MYSTERY' ) === 0 ) { return false; }
-    if ( $sku === 'NORIKS-STARTER-ORTO-3' ) { return false; }
-    if ( preg_match( '/^NORIKS-(ONE-|SHIRTS-|BUNDLE-SH|ORTO-SH|STARTER-ORTO)/', $sku ) ) { return true; }
-    return ( preg_match( '/-(PACK|DOZEN)$/', $sku ) && strpos( $sku, 'NORIKS-BOX-' ) !== 0 );
-}
-
-/** Ali narocilo vsebuje navadne majice (→ korak 1 ponudi sive bokserice namesto crne majice). */
-function noriks_ty2_s1_bokserice( $order ) {
-    if ( ! $order || ! is_a( $order, 'WC_Order' ) ) { return false; }
-    $da = false;
-    foreach ( $order->get_items() as $item ) {
-        if ( ! is_a( $item, 'WC_Order_Item_Product' ) || $item->get_meta( '_noriks_upsell' ) ) { continue; }
-        if ( noriks_ty2_je_navadna_majica( $item->get_product_id() ) ) { $da = true; break; }
-    }
-    return (bool) apply_filters( 'noriks_ty2_s1_bokserice', $da, $order );
-}
 
 /** Vse vrstice (tudi neaktivne) — za admin. */
 function noriks_ty2_all_offers() {
