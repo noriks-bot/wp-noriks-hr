@@ -2,8 +2,8 @@
 /**
  * NORIKS — upsell na stranici proizvoda ("Kupi zajedno i uštedi").
  *
- * Okvir se prikazuje ODMAH ISPOD gumba "Dodaj u košaricu" i nudi 4x Zelene Bokserice
- * po istoj cijeni kao post-purchase upsell na thank you stranici (14,97 € za 3 kom).
+ * Okvir se prikazuje ODMAH ISPOD gumba "Dodaj u košaricu" i nudi 4x Crne Bokserice za 19,99 €
+ * (20.11.–9.12.2026 su tu bile 2x SlabProof čarape).
  *
  * - Uključuje se ACF prekidačem `noriks_pp_upsell` (polje registrirano u KODU, dolje).
  *   Prekidač je per-proizvod, pa se upsell može uključiti samo tamo gdje ga želimo.
@@ -35,10 +35,10 @@ function noriks_pp_upsell_register_fields() {
 		'fields' => array(
 			array(
 				'key'          => 'field_noriks_pp_upsell',
-				'label'        => 'Prikaži upsell ispod gumba (2x crne zimske čarape SlabProof)',
+				'label'        => 'Prikaži upsell ispod gumba (4x Crne Bokserice)',
 				'name'         => 'noriks_pp_upsell',
 				'type'         => 'true_false',
-				'instructions' => 'Dodaje okvir "Kupi zajedno i uštedi" odmah ispod gumba Dodaj u košaricu. Kupac bira veličinu, a 2 para se dodaju po upsell cijeni. Vrijedi samo za ovaj proizvod.',
+				'instructions' => 'Dodaje okvir "Kupi zajedno i uštedi" odmah ispod gumba Dodaj u košaricu. Kupac bira veličinu, a 4 komada se dodaju po upsell cijeni. Vrijedi samo za ovaj proizvod.',
 				'ui'           => 1,
 			),
 			array(
@@ -82,20 +82,21 @@ function noriks_pp_upsell_id_by_sku( $sku, $fallback = 0 ) {
 
 function noriks_pp_upsell_config() {
 	return apply_filters( 'noriks_pp_upsell_config', array(
-		// 20.11.2026: bokserice umaknjene -> 2 para SlabProof carapa (jednostavan proizvod,
-		// velicina iz atributa proizvoda). Bokserice su bile: 2781, 4x, 19.99, NORIKS-BOX-BLACK-4-PACK-UPSELL.
-		// Po SKU, ne po ID: devhr in produkcija imata razlicne ID-je (produkcija 22918, devhr 9175).
-		'product_id' => noriks_pp_upsell_id_by_sku( 'NORIKS-SLABPROOF', 22918 ), // SlabProof carape (jednostavan proizvod)
-		'qty'        => 2,                       // uvijek 2 para, iste velicine
-		'total'      => 9.99,                    // cijena za oba para
-		'title'      => '2x Crne zimske čarape',
-		'desc'       => 'Tople i udobne — dodajte ih uz narudžbu uz %s%% popusta.', // %s = izracunati popust
+		// 9.12.2026 (Dejan): spet 4x crne bokserice, kot pred 20.11. (vmes: 2x SlabProof carape za 9,99,
+		// NORIKS-SLABPROOF, SKU paketa NORIKS-SLABPROOF-2-PACK-UPSELL, slika upsell-2x-slabproof-carape.webp, badge).
+		// Po SKU, ne po ID (devhr in produkcija imata lahko razlicne ID-je); 2781 = Crne Bokserice.
+		'product_id' => noriks_pp_upsell_id_by_sku( 'NORIKS-BOXERS-BLACK', 2781 ), // Crne Bokserice (varijabilni proizvod)
+		'qty'        => 4,                       // uvijek 4 komada, iste velicine
+		'total'      => 19.99,                   // cijena za sva 4 komada
+		'title'      => '4x Crne Bokserice',
+		'desc'       => 'Prozračne i mekane — dodajte ih uz narudžbu uz %s%% popusta.', // %s = izracunati popust
 		'size_attr'  => 'Veličina',
-		'aria'       => 'Veličina čarapa',
+		'aria'       => 'Veličina bokserica',
 		// Interna oznaka paketa (SKU konvencija kao kod bundle proizvoda + UPSELL na kraju).
-		'sku'        => 'NORIKS-SLABPROOF-2-PACK-UPSELL',
-		'image'      => get_template_directory_uri() . '/img/upsell/upsell-2x-slabproof-carape.webp', // 2 para (slika iz galerije izdelka)
-		'badge'      => true, // okrugla znacka s popustom na slici
+		'sku'        => 'NORIKS-BOX-BLACK-4-PACK-UPSELL',
+		// Kompozitna slika 4 komada na svijetlo sivoj podlozi (kvadratna).
+		'image'      => get_template_directory_uri() . '/img/upsell/upsell-4x-crne.png',
+		'badge'      => false,
 	) );
 }
 

@@ -2,7 +2,7 @@
 /**
  * Thankyou page — Post-purchase upsell with two-step flow
  *
- * Step 1: Single product offer (crna majica, ali +1 kupljenega izdelka, npr. KOMPSFIT)
+ * Step 1: Single product offer (sive bokserice kupcem navadnih majic, +1 kupljenega izdelka npr. KOMPSFIT, sicer crna majica)
  * Step 2: 6-product grid (after "Ne želim" or after adding 1 item)
  *
  * Style: Red background, no border-radius, red buttons
@@ -14,10 +14,13 @@
 defined( 'ABSPATH' ) || exit;
 
 // ─── Korak 1: kaj ponudimo ───
-// Vedno CRNA MAJICA. Izjema: ce je kupec kupil izdelek s seznama noriks_ty2_step1_products()
-// (npr. KOMPSFIT), mu ponudimo se en kos ISTEGA izdelka. Bokseric v koraku 1 ni vec (17. 11. 2026).
+// 1) Kupec izdelka s seznama noriks_ty2_step1_products() (npr. KOMPSFIT, Slim): se en kos ISTEGA izdelka.
+// 2) Kupec navadnih majic: SIVE BOKSERICE 1x / 3x / 5x (9. 12. 2026, Dejan — kot pred 17. 11.).
+// 3) Vsi ostali: CRNA MAJICA.
 $s1_cards = function_exists( 'noriks_ty2_step1_cards' ) ? noriks_ty2_step1_cards( $order ) : array();
-$upsell_is_majice = empty( $s1_cards );
+$s1_bokserice = empty( $s1_cards ) && function_exists( 'noriks_ty2_s1_bokserice' ) && noriks_ty2_s1_bokserice( $order );
+$upsell_is_majice = empty( $s1_cards ) && ! $s1_bokserice;
+$upsell_boja = $s1_bokserice ? 'Siva' : 'Crna';
 $s1_keys = array(); $s1_regular = array(); $s1_color = ''; $s1_sizes = array(); $s1_colors = array();
 
 if ( $s1_cards ) {
@@ -39,6 +42,17 @@ if ( $s1_cards ) {
     // izdelki z izbiro barve (npr. Slim): kupec izbere barvo in velikost
     $s1_colors = ! empty( $s1_first['pick_color'] ) ? (array) $s1_first['colors'] : array();
     $upsell_title_text = ! empty( $s1_first['bf_test'] ) ? 'Dodajte FIT kompresijsku majicu – posebna cijena' : 'Dodaj još jedan komad – posebna cijena';
+} elseif ( $s1_bokserice ) {
+    $upsell_product_id = 2829; // Sive Bokserice (variable) — isti ID dovoli streznik (noriks_handle_add_upsell)
+    $upsell_name       = 'Sive Bokserice';
+    $upsell_qty_prices = array( 1 => 4.99, 3 => 14.97, 5 => 24.95 );
+    $upsell_qty_names  = array( 1 => '1x Sive Bokserice', 3 => '3x Sive Bokserice', 5 => '5x Sivih Bokserica' );
+    $upsell_qty_images = array(
+        1 => get_template_directory_uri() . '/img/upsell/siva-1x-v2.webp',
+        3 => get_template_directory_uri() . '/img/upsell/siva-3x-v2.png',
+        5 => get_template_directory_uri() . '/img/upsell/siva-5x-v2.png',
+    );
+    $upsell_title_text = 'Dodaj bokserice sada – 50% popusta';
 } else {
     $upsell_product_id = 250; // Crna majica (variable)
     $upsell_name       = 'Crne Majice';
@@ -771,7 +785,7 @@ body.woocommerce-order-received .woocommerce {
                                         <?php $rv_moja = false; foreach ( $upsell_variations as $v ) { if ( ! empty( $v['oos'] ) && (string) $customer_size !== '' && strtolower( (string) $v['size'] ) === strtolower( (string) $customer_size ) ) { $rv_moja = true; } } ?>
                                         <?php if ( $rv_moja ) : ?><option value="" selected data-rv-izberi="1">Odaberite veličinu</option><?php endif; ?>
                                         <?php foreach ( $upsell_variations as $v ) : ?>
-                                        <?php $rv_o = ! empty( $v['oos'] ); $rv_n = 'Crna, ' . $v['size']; ?>
+                                        <?php $rv_o = ! empty( $v['oos'] ); $rv_n = $upsell_boja . ', ' . $v['size']; ?>
                                         <option value="<?php echo $v['id']; ?>" <?php if ( ! $rv_o ) { selected( strtolower($v['size']), strtolower($customer_size) ); } ?><?php echo $rv_o ? ' disabled data-rv="1"' : ''; ?>><?php echo esc_html( $rv_o && function_exists( 'noriks_rv_napis' ) ? noriks_rv_napis( $rv_n ) : $rv_n ); ?></option>
                                         <?php endforeach; ?>
                                     <?php else : ?>
@@ -1167,7 +1181,7 @@ body.woocommerce-order-received .woocommerce {
             fd.append('variation_id', select ? select.value : '');
             fd.append('sale_price', '<?php echo $upsell_sale_price; ?>');
             fd.append('quantity', qty);
-            fd.append('upsell_type', 'post_purchase_step1_majica');
+            fd.append('upsell_type', '<?php echo $s1_bokserice ? 'post_purchase_step1_bokserica' : 'post_purchase_step1_majica'; ?>');
             fd.append('nonce', nonce);
             <?php endif; ?>
 
