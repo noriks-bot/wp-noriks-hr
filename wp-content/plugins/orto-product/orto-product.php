@@ -1230,6 +1230,9 @@ function gck_render_bundle_selector() {
     } elseif ( has_term( array( 'orto-ratchet' ), 'product_cat', $product_id ) ) {
         // AutoLock: jedna velicina (David 29.10.: mora biti jasno, da je remen za vse velicine).
         $gck_offer_subs = array( 'Jedna veličina za sve – do 130 cm', 'Jedna veličina do 130 cm · svaki u boji po izboru', 'Jedna veličina do 130 cm · svaki u boji po izboru' );
+    } elseif ( has_term( array( 'orto-winecooler' ), 'product_cat', $product_id ) ) {
+        // WineCooler 13.12.: 1+1 / 2+2 / 3+3 GRATIS - jasno, koliko kosov dobis.
+        $gck_offer_subs = array( 'Dobivate 2 komada · plaćate samo 1', 'Dobivate 4 komada · plaćate samo 2', 'Dobivate 6 komada · plaćate samo 3' );
     } else {
         $gck_offer_subs = array();
     }
