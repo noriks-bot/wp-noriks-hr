@@ -21,7 +21,7 @@ define( 'NORIKS_TY2_OPTION', 'noriks_ty2_offers_v2' );
 function noriks_ty2_default_unit_prices() {
     return array(
         'NORIKS-BOXERS-ORTO' => 4.99,
-        'NORIKS-SHIRTS-ORTO' => 7.99,
+        'NORIKS-SHIRTS-ORTO' => 4.99,
         'NORIKS-KOMPSFIT'    => 9.99,
         'NORIKS-SLIM'        => 14.99,   // +1 Slim v koraku 1: 50 % akcijske cene
         // 17. 11. 2026: v koraku 2 namesto bokseric — 50 % akcijske cene (39,99 €)
@@ -39,7 +39,7 @@ function noriks_ty2_default_unit_prices() {
  */
 function noriks_ty2_default_pack_prices() {
     return array(
-        'NORIKS-SHIRTS-ORTO' => array( 1 => 7.99, 3 => 19.99, 6 => 34.99 ),
+        'NORIKS-SHIRTS-ORTO' => array( 1 => 4.99, 3 => 12.99, 6 => 22.99 ),
     );
 }
 
@@ -71,8 +71,8 @@ function noriks_ty2_default_offers() {
         array( 'uid' => 'kneefix1',  'sku' => 'NORIKS-KNEEFIX',  'qty' => 1, 'color' => '', 'cat' => 'STEZNICA', 'label' => '1x KneeFix steznica za koljeno', 'img' => '' ),
         array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 3, 'color' => 'Crna', 'cat' => 'MAJICE', 'label' => '3x Crne majice', 'img' => 'sku:NORIKS-ALL-BLACK-3-PACK' ),
         array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 6, 'color' => 'Crna', 'cat' => 'MAJICE', 'label' => '6x Crnih majica', 'img' => 'sku:NORIKS-ALL-BLACK-6-PACK' ),
-        array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 3, 'color' => 'Crna, Siva, Bijela', 'cat' => 'MAJICE', 'label' => '3x Majice miješanih boja', 'img' => 'sku:NORIKS-MONOCHROME-3-PACK' ),
-        array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 6, 'color' => 'Crna, Siva, Tamnoplava, Zelena, Bez, Bijela', 'cat' => 'MAJICE', 'label' => '6x Majica miješanih boja', 'img' => 'everyday-6X.jpg' ),
+        array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 3, 'color' => 'Crna, Tamnoplava, Zelena', 'cat' => 'MAJICE', 'label' => '3x Majice miješanih boja', 'img' => 'https://noriks.com/hr/wp-content/uploads/2026/12/ty-majice-mix-3x.jpg' ),
+        array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 6, 'color' => 'Zelena, Tamnoplava, Crna', 'cat' => 'MAJICE', 'label' => '6x Majica miješanih boja', 'img' => 'https://noriks.com/hr/wp-content/uploads/2026/12/ty-majice-mix-6x.jpg' ),
         array( 'sku' => 'NORIKS-KOMPSFIT',    'qty' => 1, 'color' => 'Crna', 'cat' => 'MAJICA', 'label' => '1x Crna KOMPSFIT majica', 'img' => 'ks-hr-03.webp' ),
         array( 'sku' => 'NORIKS-KOMPSFIT',    'qty' => 3, 'color' => 'Crna', 'cat' => 'MAJICA', 'label' => '3x Crne KOMPSFIT majice', 'img' => 'ks-hr-03.webp' )
     );
@@ -588,7 +588,7 @@ function noriks_ty2_bf_kompsfit_cards( $order ) {
 /** Vrstice koraka 2 za preizkus: 1x crna majica + crne majice naprej, brez KOMPSFIT. */
 function noriks_ty2_bf_kompsfit_vrstice( $rows, $order ) {
     if ( ! noriks_ty2_bf_kompsfit_aktiven( $order ) ) { return $rows; }
-    $crne = array( array( 'uid' => 'bfmajica1', 'active' => 1, 'sku' => 'NORIKS-ONE-BLACK', 'qty' => 1, 'color' => '', 'cat' => '', 'label' => '1x Crna majica', 'img' => 'https://noriks.com/hr/wp-content/uploads/2025/09/black-1.jpg', 'unit' => '', 'price' => 7.99 ) );   // ista enojna crna majica in cena kot v koraku 1
+    $crne = array( array( 'uid' => 'bfmajica1', 'active' => 1, 'sku' => 'NORIKS-ONE-BLACK', 'qty' => 1, 'color' => '', 'cat' => '', 'label' => '1x Crna majica', 'img' => 'https://noriks.com/hr/wp-content/uploads/2025/09/black-1.jpg', 'unit' => '', 'price' => 4.99 ) );   // ista enojna crna majica in cena kot v koraku 1
     $ostale = array();
     foreach ( $rows as $r ) {
         $sku = strtoupper( (string) ( $r['sku'] ?? '' ) );
