@@ -1129,3 +1129,4 @@ add_filter('tiny_mce_plugins', function ($plugins) {
 
 // Custom side cart upsell modal (replaces YITH Quick View)
 include(get_template_directory() . '/functions/sidecart-upsell-modal.php');
+include(get_template_directory() . '/functions/lscache-narocila.php'); // LiteSpeed: narocila ne praznijo cache domace strani in landingov
