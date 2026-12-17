@@ -59,7 +59,7 @@ $wbsvg = '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="cu
 </div></section>
 
 <section class="wsblato__s wsblato__s--bg"><div class="wsblato__v wsblato__dva">
-  <div class="wsblato__media"><video src="<?php echo esc_url( $wb . 'noriks-blato-sape-prije-poslije.mp4' ); ?>" poster="<?php echo esc_url( $wb . 'noriks-blato-sape-prije-poslije.jpg' ); ?>" autoplay muted loop playsinline preload="metadata"></video><span class="wsblato__znacka">PRIJE / POSLIJE</span></div>
+  <div class="wsblato__media"><video src="<?php echo esc_url( get_template_directory_uri() . '/img/blato/noriks-blato-sape-prije-poslije.mp4' ); ?>" poster="<?php echo esc_url( get_template_directory_uri() . '/img/blato/noriks-blato-sape-prije-poslije.jpg' ); ?>" autoplay muted loop playsinline preload="metadata"></video><span class="wsblato__znacka">PRIJE / POSLIJE</span></div>
   <div><div class="wsblato__kicker">Predstavljamo</div><h2 class="wsblato__h2">Brz i jednostavan način <em>za čiste šape i cipele</em></h2>
     <p class="wsblato__p">Lijevo je običan otirač: pas preko njega prođe, a tragovi blatnih šapa nastave dalje po hodniku. Desno je NORIKS DryStep – isti pas, isti korak, ali šape s otirača silaze čiste.</p>
     <p class="wsblato__p">Razlika je u vlaknima. Umjesto tankog, tvrdog tepiha DryStep ima tisuće mekanih, gustih mikrovlakana koja u trenutku pokupe vodu, blato i sitnu prljavštinu – bez brisanja i bez ručnika na vratima.</p>
@@ -72,16 +72,17 @@ $wbsvg = '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="cu
   <div><div class="wsblato__kicker">Zaštitite podove</div><h2 class="wsblato__h2">Upija <em>5 puta više</em> prljavštine i vode sa šapa</h2>
     <p class="wsblato__p">Zaštitite podove i namještaj i od najživahnijih pasa. U usporedbi s običnim otiračima NORIKS DryStep upije pet puta više prljavštine i vode sa šapa.</p>
     <p class="wsblato__p">Tajna je u gustoći vlakana. Običan otirač ima oko 1000 g vlakana po kvadratnom metru, a DryStep čak 3000 g – zato voda ne ostaje na površini, nego nestaje u vlaknima.</p>
-    <div class="wsblato__gsm">
-      <div><strong>Običan tepih</strong><span>voda ostaje na površini</span></div>
-      <div><strong>Običan otirač</strong><span>1000 GSM</span></div>
-      <div class="wsblato__gsm--mi"><strong>NORIKS DryStep</strong><span>3000 GSM</span></div>
-    </div>
+    <div class="wsblato__tw"><table class="wsblato__tab">
+      <tr><th>Usporedba</th><th>Gustoća vlakana</th><th>Što se dogodi s vodom</th></tr>
+      <tr><td>Običan tepih</td><td>–</td><td class="wsblato__ne">ostaje na površini</td></tr>
+      <tr><td>Običan otirač</td><td>1000 GSM</td><td class="wsblato__ne">djelomično upije</td></tr>
+      <tr class="wsblato__tab--mi"><td>NORIKS DryStep</td><td>3000 GSM</td><td class="wsblato__da">upije u vlakna</td></tr>
+    </table></div>
     <p class="wsblato__zak">Tri puta gušća vlakna – suhe šape i suh pod.</p></div>
 </div></section>
 
 <section class="wsblato__s wsblato__s--bg"><div class="wsblato__v wsblato__dva">
-  <div class="wsblato__media"><video src="<?php echo esc_url( $wb . 'noriks-blato-usporedba-video.mp4' ); ?>" poster="<?php echo esc_url( $wb . 'noriks-blato-usporedba-video.jpg' ); ?>" autoplay muted loop playsinline preload="metadata"></video></div>
+  <div class="wsblato__media"><video src="<?php echo esc_url( get_template_directory_uri() . '/img/blato/noriks-blato-usporedba-video.mp4' ); ?>" poster="<?php echo esc_url( get_template_directory_uri() . '/img/blato/noriks-blato-usporedba-video.jpg' ); ?>" autoplay muted loop playsinline preload="metadata"></video></div>
   <div><div class="wsblato__kicker">Pogledajte razliku</div><h2 class="wsblato__h2">Vaš stari otirač <em>ostaje u prašini</em></h2>
     <p class="wsblato__p">Isti pas, dva otirača jedan do drugog i bijeli papir iza njih. Nakon običnog otirača papir je pun blatnih tragova šapa. Nakon NORIKS DryStepa – čist.</p>
     <p class="wsblato__p">Običan otirač prljavštinu samo razmaže. DryStep je povuče u vlakna i zadrži dok ga ne operete, pa tragovi ne putuju dalje po kući, na tepih ili na kauč.</p>
@@ -90,7 +91,7 @@ $wbsvg = '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="cu
 </div></section>
 
 <section class="wsblato__s"><div class="wsblato__v wsblato__dva wsblato__dva--rev">
-  <div class="wsblato__media"><video src="<?php echo esc_url( $wb . 'noriks-blato-vrste-necistoce.mp4' ); ?>" poster="<?php echo esc_url( $wb . 'noriks-blato-vrste-necistoce.jpg' ); ?>" autoplay muted loop playsinline preload="metadata"></video></div>
+  <div class="wsblato__media"><video src="<?php echo esc_url( get_template_directory_uri() . '/img/blato/noriks-blato-vrste-necistoce.mp4' ); ?>" poster="<?php echo esc_url( get_template_directory_uri() . '/img/blato/noriks-blato-vrste-necistoce.jpg' ); ?>" autoplay muted loop playsinline preload="metadata"></video></div>
   <div><div class="wsblato__kicker">Svaka vrsta nečistoće</div><h2 class="wsblato__h2">Zadržava sve što donesu <em>šape i cipele</em></h2>
     <p class="wsblato__p">Blato, zemlja, trava, pijesak, voda i snijeg – pogledajte što sve upijajuća mikrovlakna NORIKS DryStepa zadrže prije nego što stigne na vaš pod.</p>
     <ul class="wsblato__kv"><li><strong>Zemlja i blato</strong> nakon kišne šetnje</li><li><strong>Trava i lišće</strong> iz dvorišta</li><li><strong>Pijesak</strong> s plaže ili igrališta</li><li><strong>Voda i snijeg</strong> zimi, s čizama i šapa</li></ul>
@@ -201,10 +202,10 @@ $wbsvg = '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="cu
 .wsblato__par img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
 .wsblato__par figcaption{padding:12px 14px;font-weight:800;font-size:15px;text-align:center}
 .wsblato__ne{color:#c0392b}.wsblato__da{color:#1f8a4c}
-.wsblato__gsm{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:6px 0 4px}
-.wsblato__gsm div{background:#f6f6f4;border-radius:14px;padding:14px 10px;text-align:center}
-.wsblato__gsm strong{display:block;font-size:14.5px}.wsblato__gsm span{display:block;font-size:13px;color:#555;margin-top:3px}
-.wsblato__gsm .wsblato__gsm--mi{background:#1d2b5b}.wsblato__gsm--mi strong,.wsblato__gsm--mi span{color:#fff!important}
+.wsblato__tw{overflow-x:auto;margin:6px 0 4px}.wsblato__tab{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;font-size:15px;box-shadow:0 6px 18px rgba(29,43,91,.08)}
+.wsblato__tab th,.wsblato__tab td{padding:12px 14px;border-bottom:1px solid #eee;text-align:center}.wsblato__tab th{background:#1d2b5b!important;color:#fff!important;font-weight:700}
+.wsblato__tab td:first-child,.wsblato__tab th:first-child{text-align:left;font-weight:700}.wsblato__tab--mi td{background:#fdf6d8}
+@media (max-width:560px){.wsblato__tab{font-size:13px}.wsblato__tab th,.wsblato__tab td{padding:10px 6px}}
 .wsblato__kv{list-style:none;margin:0 0 6px;padding:0}.wsblato__kv li{position:relative;padding-left:32px;margin:0 0 12px;font-size:15.5px;line-height:1.55;list-style:none}
 .wsblato__kv li::before{content:"\2713";position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:50%;background:#f5c518;color:#1d2b5b;font-weight:800;font-size:12px;display:flex;align-items:center;justify-content:center}
 .wsblato__polna{border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.10)}.wsblato__polna img{width:100%;height:auto;display:block}
@@ -231,7 +232,7 @@ $wbsvg = '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="cu
 .wsblato__sred{grid-template-columns:1fr;gap:22px}.wsblato__sm{order:-1}.wsblato__g3,.wsblato__g2{grid-template-columns:1fr}
 .wsblato__kar{grid-auto-columns:72%}.wsblato__pus--l{left:4px}.wsblato__pus--d{right:4px}}
 @media (max-width:767px){.wsblato__v{padding:0 16px}.wsblato__tk{flex-direction:column;text-align:center;padding:18px 12px;gap:10px}.wsblato__tt strong{font-size:15px}}
-@media (max-width:420px){.wsblato__gsm{grid-template-columns:1fr}.wsblato__g4{grid-template-columns:1fr 1fr;gap:12px}.wsblato__ik{padding:18px 12px}}
+@media (max-width:420px){.wsblato__g4{grid-template-columns:1fr 1fr;gap:12px}.wsblato__ik{padding:18px 12px}}
 </style>
 <script>
 (function(){document.querySelectorAll('.wsblato__kar').forEach(function(k){
