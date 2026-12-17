@@ -1206,4 +1206,8 @@ if ( noriks_is_type( 'filterless' ) ) {
     include $noriks_pb_dir . 'why-filterless.php';
 }
 
+if ( noriks_is_type( 'vocalmist' ) ) {
+    include $noriks_pb_dir . 'why-vocalmist.php';
+}
+
 include $noriks_pb_dir . 'reviews.php';
