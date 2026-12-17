@@ -44,6 +44,7 @@ function noriks_product_type_map() : array {
         'cupper' => array( 'orto-cupper' ),
         'gripblock' => array( 'orto-gripblock' ),
         'glezenj' => array( 'orto-glezenj' ),
+        'blato' => array( 'orto-blato' ),
     'filterless' => array( 'orto-filterless' ),
     'purifier' => array( 'orto-purifier' ),
     'uvlight' => array( 'orto-uvlight' ),
@@ -1080,6 +1081,19 @@ if ( ! function_exists( 'noriks_diskret_sizes' ) ) {
             array( 'S', '8 cm', 'AA do B' ),
             array( 'M', '10 cm', 'B do F' ),
             array( 'L', '12 cm', 'F do G' ),
+        );
+    }
+}
+
+if ( ! function_exists( 'noriks_blato_sizes' ) ) {
+    /** NORIKS DryStep: velicina, mjere otiraca - 1:1 z originala (buy.muddymats.com: 18x28, 19x30 in, 2x3, 2x5, 3x5 ft; inci -> cm). */
+    function noriks_blato_sizes() {
+        return array(
+            array( 'S',     '46 × 71 cm',  'manja ulazna vrata, kupaonica' ),
+            array( 'M',     '48 × 76 cm',  'ulazna i stražnja vrata' ),
+            array( 'L',     '61 × 91 cm',  'veći ulaz, ispod zdjelica' ),
+            array( 'Staza', '61 × 152 cm', 'hodnik, predsoblje' ),
+            array( 'XL',    '91 × 152 cm', 'garderoba, prtljažnik, kamp kućica' ),
         );
     }
 }
@@ -2169,6 +2183,7 @@ if ( ! function_exists( 'noriks_velikost_oznake' ) ) {
             'postpartum'   => array( 'S' => '30 do 34', 'M' => '36 do 38', 'L' => '40 do 42', 'XL' => '44 do 46', '2XL' => '48 do 52' ),
             // MuscleFit (David 20.11.): razumljivo za EU trg - EU stevilka + opseg prsa v cm.
             // WarmNest: velicino doloca tezina ljubimca (original Size Guide, lbs -> kg).
+            'blato'        => array( 'S' => '46 × 71 cm', 'M' => '48 × 76 cm', 'L' => '61 × 91 cm', 'Staza' => '61 × 152 cm', 'XL' => '91 × 152 cm' ),
             'cozymat'      => array( 'S' => '0 do 11 kg', 'M' => '11 do 18 kg', 'L' => '18 do 29 kg', 'XL' => '29 do 41 kg' ),
             'warming'      => array( 'S' => '0 do 11 kg', 'M' => '11 do 18 kg', 'L' => '18 do 29 kg', 'XL' => '29 do 41 kg' ),
             'mshirt'       => array( 'S' => 'EU 44 do 46', 'M' => 'EU 48 do 50', 'L' => 'EU 52 do 54', 'XL' => 'EU 56 do 58', '2XL' => 'EU 60 do 62', '3XL' => 'EU 64 do 66', '4XL' => 'EU 68 do 70' ), // Mitja 20.11.: opseg prsa samo v tablici, v izbirniku bi bil odrezan na mobilu
@@ -2439,6 +2454,11 @@ if ( ! function_exists( 'noriks_size_tabela' ) ) {
             return array( 'uvod' => 'Veličinu odaberite prema <strong>košarici grudnjaka</strong> koju inače nosite.',
                 'glava' => array( 'Veličina', 'Promjer', 'Košarica grudnjaka' ), 'vrstice' => noriks_diskret_sizes(),
                 'opomba' => 'Između dvije veličine? Uzmite veću – veći prekrivač rjeđe ocrtava rub ispod odjeće.' );
+        }
+        if ( noriks_is_type( 'blato', $product_id ) ) {
+            return array( 'uvod' => 'Veličinu odaberite prema <strong>prostoru</strong>, u koji ćete staviti otirač. Mjere su dužina × širina.',
+                'glava' => array( 'Veličina', 'Mjere otirača', 'Za koji prostor' ), 'vrstice' => noriks_blato_sizes(),
+                'opomba' => 'Otirač je nizak i stane ispod većine vrata. Za dugi hodnik odaberite stazu.' );
         }
         if ( noriks_is_type( 'glezenj', $product_id ) ) {
             return array( 'uvod' => 'Veličinu odaberite prema svom <strong>broju cipele (EU)</strong>. Rukav je jednak za lijevo i desno stopalo.',
