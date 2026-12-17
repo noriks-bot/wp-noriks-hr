@@ -2,7 +2,7 @@
 /**
  * NORIKS SmartCup — why sekcije po natancni strukturi originala (https://revomadic.com/products/smart-cupping-massager). Generirano s struk.py.
  *
- * BARVA ORIGINALA: #e03c00 (oranzno-rdeca akcentna barva originala - gumbi, poudarki, rdeca luc naprave; ozadje strani krem #fdf9ee) -> svetel krem ton #fbf3e6 za --bg
+ * BARVA ORIGINALA: #d9480f (oranzno-rdeca akcentna barva originala - gumbi, poudarki, rdeca luc naprave; ozadje strani krem #fdf9ee) -> svetel krem ton #fbf3e6 za --bg
  *
  * STRUKTURA ORIGINALA:
    1. trak logotipov medijev (Forbes, GQ, Shape, Runner's World ...) - IZPUSCEN (tuje znamke medijev)
