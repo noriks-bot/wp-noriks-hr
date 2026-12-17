@@ -21,7 +21,7 @@
    Izpusceno: ocena in stevilo mnenj originala (4.9 / 8,217), 6,500+ kupcev, 8,700+ prodanih, e-knjiga, tuje jamstvo 30 noci, tuja znamka.
  * SLIKE: /img/tummyhush/noriks-tummyhush-noc.webp, /img/tummyhush/noriks-tummyhush-podesivo.webp, /img/tummyhush/noriks-tummyhush-toplina.webp, /img/tummyhush/noriks-tummyhush-sigurno.webp, /img/tummyhush/noriks-tummyhush-mama.webp, /img/tummyhush/noriks-tummyhush-tata.webp, /img/tummyhush/noriks-tummyhush-galerija-01-spava-krem.webp
  * VIDEO: /img/tummyhush/noriks-tummyhush-video-baka.mp4, /img/tummyhush/noriks-tummyhush-video-mama.mp4, /img/tummyhush/noriks-tummyhush-video-postavljanje.mp4
- * BARVA ORIGINALA: #F5F0E8 (krem ozadje sekcij originala, krem pojas); svetel ton za --bg #f7f1e8, akcent #a06a4f (topla karamela)
+ * BARVA ORIGINALA: #F5F0E8 (krem ozadje sekcij originala, krem pojas); za --bg uporabljena neposredno #f5f0e8, akcent #a06a4f (topla karamela)
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 $th_u   = get_template_directory_uri() . '/img/tummyhush/';
@@ -221,7 +221,7 @@ $th_ik = array(
 </div>
 <style>
 .wsth{color:#2b2622;font-family:inherit}
-.wsth__s{padding:72px 0;background:#fff}.wsth__s.wsth__s--bg{background:#f7f1e8}
+.wsth__s{padding:72px 0;background:#fff}.wsth__s.wsth__s--bg{background:#f5f0e8}
 .wsth__v{width:100%;max-width:1240px;margin:0 auto;padding:0 24px;box-sizing:border-box}
 .wsth__v+.wsth__v{margin-top:36px}
 .wsth__c{text-align:center}
@@ -258,7 +258,7 @@ $th_ik = array(
 .wsth__kt{padding:20px 24px 24px;text-align:center}.wsth__kt strong{display:block;font-size:18px;color:#2b2622;margin-bottom:6px}.wsth__kt p{margin:0;font-size:15px;line-height:1.55;color:#5f544c}
 .wsth__zv{display:block;color:#e0a33c;letter-spacing:2px;font-size:16px;margin:0 0 8px}
 .wsth__ime{display:block;font-weight:700;font-size:14px;color:#7a6d63;margin-top:10px}
-.wsth__q{background:#f7f1e8;border-radius:18px;padding:26px 26px 24px;transition:transform .2s,box-shadow .2s}
+.wsth__q{background:#f5f0e8;border-radius:18px;padding:26px 26px 24px;transition:transform .2s,box-shadow .2s}
 .wsth__q strong{display:block;font-size:18px;line-height:1.35;color:#2b2622;margin-bottom:8px;font-style:italic}
 .wsth__q p{margin:0;font-size:15.5px;line-height:1.55;color:#4d433c}
 .wsth__q--img{padding:0;overflow:hidden;min-height:240px}.wsth__q--img img{width:100%;height:100%;object-fit:cover;display:block}
@@ -275,7 +275,7 @@ $th_ik = array(
 .wsth__cmp td:first-child{text-align:left;font-weight:700;color:#2b2622;padding-left:20px}
 .wsth__cmp tr:last-child td{border-bottom:0}
 .wsth__cmp th{font-size:14.5px;font-weight:800;color:#2b2622;background:#fff!important}
-.wsth__cmp .wsth__cmp-n{background:#f7f1e8!important;color:#a06a4f}
+.wsth__cmp .wsth__cmp-n{background:#f5f0e8!important;color:#a06a4f}
 .wsth__cmp small{font-size:13px;color:#7a6d63}
 .wsth__da,.wsth__ne{display:inline-flex;width:26px;height:26px;border-radius:50%;align-items:center;justify-content:center}
 .wsth__da{background:#a06a4f;color:#fff}.wsth__ne{background:#f6e3e1;color:#b6453a}
