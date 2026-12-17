@@ -1134,6 +1134,10 @@ if ( noriks_is_type( 'saunadecke' ) ) {
     include $noriks_pb_dir . 'why-saunadecke.php';
 }
 
+if ( noriks_is_type( 'tummyhush' ) ) {
+    include $noriks_pb_dir . 'why-tummyhush.php';
+}
+
 if ( noriks_is_type( 'hothug' ) ) {
     include $noriks_pb_dir . 'why-hothug.php';
 }

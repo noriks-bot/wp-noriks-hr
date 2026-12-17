@@ -45,6 +45,7 @@ function noriks_product_type_map() : array {
     'uvlight' => array( 'orto-uvlight' ),
     'periodbelt' => array( 'orto-periodbelt' ),
     'saunadecke' => array( 'orto-saunadecke' ),
+    'tummyhush' => array( 'orto-tummyhush' ),
     'hothug' => array( 'orto-hothug' ),
     'puncher' => array( 'orto-puncher' ),
     'trainer' => array( 'orto-trainer' ),
