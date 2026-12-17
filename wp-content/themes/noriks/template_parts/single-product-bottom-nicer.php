@@ -1211,3 +1211,7 @@ if ( noriks_is_type( 'vocalmist' ) ) {
 }
 
 include $noriks_pb_dir . 'reviews.php';
+
+if ( noriks_is_type( 'gripblock' ) ) {
+    include $noriks_pb_dir . 'why-gripblock.php';
+}

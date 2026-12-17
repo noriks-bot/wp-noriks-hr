@@ -41,6 +41,7 @@ function noriks_product_type_map() : array {
         'kompresijske-nogavice'   => array( 'kompresijske-carape', 'orto-kompresijske-carape' ),
         // Orthopedic back belt (ortopedski pojas za leđa).
         'vocalmist' => array( 'orto-vocalmist' ),
+        'gripblock' => array( 'orto-gripblock' ),
     'filterless' => array( 'orto-filterless' ),
     'purifier' => array( 'orto-purifier' ),
     'uvlight' => array( 'orto-uvlight' ),
