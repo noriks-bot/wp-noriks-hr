@@ -1215,3 +1215,6 @@ include $noriks_pb_dir . 'reviews.php';
 if ( noriks_is_type( 'gripblock' ) ) {
     include $noriks_pb_dir . 'why-gripblock.php';
 }
+if ( noriks_is_type( 'glezenj' ) ) {
+    include $noriks_pb_dir . 'why-glezenj.php';
+}

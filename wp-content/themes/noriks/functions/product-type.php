@@ -42,6 +42,7 @@ function noriks_product_type_map() : array {
         // Orthopedic back belt (ortopedski pojas za leđa).
         'vocalmist' => array( 'orto-vocalmist' ),
         'gripblock' => array( 'orto-gripblock' ),
+        'glezenj' => array( 'orto-glezenj' ),
     'filterless' => array( 'orto-filterless' ),
     'purifier' => array( 'orto-purifier' ),
     'uvlight' => array( 'orto-uvlight' ),
@@ -1078,6 +1079,20 @@ if ( ! function_exists( 'noriks_diskret_sizes' ) ) {
             array( 'S', '8 cm', 'AA do B' ),
             array( 'M', '10 cm', 'B do F' ),
             array( 'L', '12 cm', 'F do G' ),
+        );
+    }
+}
+
+if ( ! function_exists( 'noriks_glezenj_sizes' ) ) {
+    /** NORIKS rukav za stopalo i glezanj: velicina po broju cipele (EU stupac tablice originala offers.koprez.com). */
+    function noriks_glezenj_sizes() {
+        return array(
+            array( 'S',   '28 do 30' ),
+            array( 'M',   '30 do 34' ),
+            array( 'L',   '34 do 39' ),
+            array( 'XL',  '39 do 44' ),
+            array( '2XL', '44 do 48' ),
+            array( '3XL', '48 do 50' ),
         );
     }
 }
@@ -2423,6 +2438,11 @@ if ( ! function_exists( 'noriks_size_tabela' ) ) {
             return array( 'uvod' => 'Veličinu odaberite prema <strong>košarici grudnjaka</strong> koju inače nosite.',
                 'glava' => array( 'Veličina', 'Promjer', 'Košarica grudnjaka' ), 'vrstice' => noriks_diskret_sizes(),
                 'opomba' => 'Između dvije veličine? Uzmite veću – veći prekrivač rjeđe ocrtava rub ispod odjeće.' );
+        }
+        if ( noriks_is_type( 'glezenj', $product_id ) ) {
+            return array( 'uvod' => 'Veličinu odaberite prema svom <strong>broju cipele (EU)</strong>. Rukav je jednak za lijevo i desno stopalo.',
+                'glava' => array( 'Veličina', 'Broj cipele (EU)' ), 'vrstice' => noriks_glezenj_sizes(),
+                'opomba' => 'Između dvije veličine? Za čvršću potporu uzmite manju, za više udobnosti veću.' );
         }
         if ( noriks_is_type( 'alpakacrew', $product_id ) ) {
             return array( 'uvod' => 'Veličinu odaberite prema svom <strong>broju cipele (EU)</strong>.',
