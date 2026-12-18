@@ -19,7 +19,7 @@
   }
   var kosara = function () { var b = $('.xoo-wsc-basket'); if (b && !$('.xoo-wsc-cart-active')) b.click(); };
   $$('[href="#kosarica"]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); kosara(); }); });
-  if (location.hash === '#kosarica') { history.replaceState(null, '', location.pathname); window.addEventListener('load', function () { setTimeout(kosara, 900); }); }
+  if (location.hash === '#kosarica') { history.replaceState(null, '', location.pathname); var cakaj = 40, cas = setInterval(function () { if ($('.xoo-wsc-basket')) { clearInterval(cas); setTimeout(kosara, 300); } else if (!--cakaj) clearInterval(cas); }, 250); }
   var info = $('.t7-info'), kol = function () { return 1; };
   if (info) {
     var q = $('[name=quantity]', info);
