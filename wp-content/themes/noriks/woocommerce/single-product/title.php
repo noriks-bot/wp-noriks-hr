@@ -47,6 +47,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 
 
+<?php if ( ! ( function_exists( 'noriks_is_type' ) && noriks_is_type( 'ginger' ) ) ) : // sok od dumbira jos nema recenzija ?>
 <div class="rating">
     <div class="stars">
       ★★★★★
@@ -55,6 +56,7 @@ if ( ! defined( 'ABSPATH' ) ) {
       <a style="color:black;" href="#reviews-section">Izvrsno 4.8 | <?php echo get_field('singlepp_reviews_text_1', 'option'); ?> <?php echo get_field('singlepp_reviews_text_2', 'option'); ?></a>
     </div>
   </div>
+<?php endif; ?>
  
 
 
