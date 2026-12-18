@@ -44,9 +44,6 @@ add_filter( 'body_class', function ( $c ) {
 add_action( 'wp_enqueue_scripts', function () {
     $t = noriks_izdelek_tema();
     if ( ! $t ) { return; }
-    if ( 'go7' === $t ) {
-        wp_enqueue_style( 'noriks-bebas', 'https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap', array(), null );
-    }
     $f = '/css/tema-' . $t . '.css';
     if ( file_exists( get_template_directory() . $f ) ) {
         wp_enqueue_style( 'noriks-tema-' . $t, get_template_directory_uri() . $f, array( 'header-style', 'footer-style' ), filemtime( get_template_directory() . $f ) );
@@ -61,3 +58,11 @@ function noriks_go7_logo() {
         . '<g font-family="Inter,Arial,sans-serif" text-anchor="middle" fill="#fbf6e6"><text x="102" y="56" font-size="15" font-weight="600" letter-spacing="5">NORIKS</text><text x="100" y="103" font-size="52" font-weight="800" letter-spacing="1">GO7</text></g>'
         . '<text x="102" y="124" font-family="Inter,Arial,sans-serif" text-anchor="middle" fill="#d8b25c" font-size="13" font-weight="600" letter-spacing="4">GINGER</text></svg>';
 }
+
+/** Kratek naslov /homepge-go7 vodi na domaco stran GO7. */
+add_action( 'template_redirect', function () {
+    if ( is_404() && 'homepge-go7' === trim( (string) wp_parse_url( $_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH ), '/' ) ) {
+        wp_safe_redirect( noriks_go7_domaca_url(), 302 );
+        exit;
+    }
+}, 1 );
