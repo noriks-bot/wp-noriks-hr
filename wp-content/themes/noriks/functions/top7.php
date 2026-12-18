@@ -70,5 +70,13 @@ add_action( 'woocommerce_add_to_cart', function ( $k, $id ) {
     }
 }, 20, 2 );
 add_filter( 'woocommerce_add_to_cart_redirect', function ( $url, $izdelek = null ) {
-    return ( $izdelek && is_object( $izdelek ) && $izdelek->get_id() === noriks_top7_id() ) ? wc_get_cart_url() : $url;
+    return ( $izdelek && is_object( $izdelek ) && $izdelek->get_id() === noriks_top7_id() ) ? noriks_top7_izdelek_url() . '#kosarica' : $url;
 }, 99, 2 );
+/** Brezplacna dostava nad 70 EUR velja tudi s kuponom, samo kadar je v kosarici TOP7. */
+add_filter( 'woocommerce_shipping_free_shipping_is_available', function ( $ok, $paket = array() ) {
+    if ( $ok || ! noriks_top7_id() || ! WC()->cart ) { return $ok; }
+    foreach ( WC()->cart->get_cart() as $i ) {
+        if ( (int) $i['product_id'] === noriks_top7_id() ) { return (float) WC()->cart->get_displayed_subtotal() >= 70; }
+    }
+    return $ok;
+}, 20, 2 );

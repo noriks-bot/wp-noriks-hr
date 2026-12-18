@@ -25,6 +25,6 @@
   <a class="t7-head-logo" href="<?php echo esc_url( noriks_top7_domaca_url() ); ?>"><?php echo noriks_top7_logo(); ?></a>
   <div class="t7-head-d">
     <span class="t7-jezik"><?php echo t7_ico( 'globus' ); ?>SI · EUR · SL</span>
-    <a href="<?php echo esc_url( wc_get_cart_url() ); ?>" aria-label="Košarica" class="t7-kos"><?php echo t7_ico( 'torba' ); ?><?php $n = WC()->cart ? WC()->cart->get_cart_contents_count() : 0; if ( $n ) { echo '<b>' . (int) $n . '</b>'; } ?></a>
+    <a href="#kosarica" aria-label="Košarica" class="t7-kos"><?php echo t7_ico( 'torba' ); ?><?php $n = WC()->cart ? WC()->cart->get_cart_contents_count() : 0; if ( $n ) { echo '<b>' . (int) $n . '</b>'; } ?></a>
   </div>
 </header>

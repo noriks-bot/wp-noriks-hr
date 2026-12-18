@@ -8,15 +8,18 @@
   var stekl = function (n) { return n === 1 ? 'steklenico' : n === 2 ? 'steklenici' : n < 5 ? 'steklenice' : 'steklenic'; };
 
   function osvezi(f, k) {
-    var c = cena(k), s = c * k, kupon = $('[name=t7_kupon]', f);
+    var c = cena(k), s = c * k;
     [f, $('.t7-lepi')].forEach(function (r) { if (!r) return; daj(r, 'cena', eur(c)); daj(r, 'skupaj', eur(s)); });
     daj(f, 'cena15', eur(c * 0.85)); daj(f, 'proc', Math.round((1 - c / REDNA) * 100)); daj(f, 'redna', eur(REDNA * k));
     daj(f, 'prihranek', eur((REDNA - c) * k)); daj(f, 'pijac', 17 * k);
-    daj(f, 'dostava', s * (kupon && kupon.value ? 0.85 : 1) >= PRAG ? 'Brezplačna dostava je vključena' : 'Brezplačna dostava pri naročilu nad 70 €');
+    daj(f, 'dostava', s >= PRAG ? 'Brezplačna dostava je vključena' : 'Brezplačna dostava pri naročilu nad 70 €');
     var n = CENE.slice().reverse().filter(function (x) { return x[0] > k; })[0], p = $('[data-nasvet]', f), b = $('[data-crta]', f);
     if (p) p.innerHTML = n ? 'Dodajte še ' + (n[0] - k) + ' ' + stekl(n[0] - k) + ' → <b>' + eur(n[1]) + '/steklenico</b> <i class="t7-zn">−' + Math.round((1 - n[1] / REDNA) * 100) + ' %</i>' : '<b>Izbrali ste najugodnejšo ceno na steklenico.</b>';
     if (b) b.style.width = Math.min(100, k * 10) + '%';
   }
+  var kosara = function () { var b = $('.xoo-wsc-basket'); if (b) b.click(); };
+  $$('[href="#kosarica"]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); kosara(); }); });
+  if (location.hash === '#kosarica') { history.replaceState(null, '', location.pathname); window.addEventListener('load', function () { setTimeout(kosara, 300); }); }
   var info = $('.t7-info'), kol = function () { return 1; };
   if (info) {
     var q = $('[name=quantity]', info);

@@ -8,7 +8,7 @@
       <small>*Vsebuje sladkorje, ki so naravno prisotni v sadju.</small>
       <p><a class="t7-btn" href="<?php echo esc_url( noriks_top7_izdelek_url() ); ?>">Kupite TOP7 <?php echo t7_ico( 'puscica' ); ?></a></p>
     </div>
-    <div><h4>Nakup</h4><a href="<?php echo esc_url( noriks_top7_izdelek_url() ); ?>">Noriks TOP7</a><a href="<?php echo esc_url( noriks_top7_domaca_url() ); ?>">Domov</a><a href="<?php echo esc_url( wc_get_cart_url() ); ?>">Košarica</a></div>
+    <div><h4>Nakup</h4><a href="<?php echo esc_url( noriks_top7_izdelek_url() ); ?>">Noriks TOP7</a><a href="<?php echo esc_url( noriks_top7_domaca_url() ); ?>">Domov</a><a href="#kosarica">Košarica</a></div>
     <div><h4>Vsebina</h4><a href="<?php echo esc_url( noriks_top7_izdelek_url() ); ?>#t7-sestavine">Sestavine</a><a href="<?php echo esc_url( noriks_top7_izdelek_url() ); ?>#t7-nacini">Priprava</a><a href="<?php echo esc_url( noriks_top7_izdelek_url() ); ?>#t7-vprasanja">Vprašanja</a></div>
     <div><h4>Pomoč</h4><a href="mailto:info@noriks.com">info@noriks.com</a><span class="t7-jezik"><?php echo t7_ico( 'globus' ); ?>SI · EUR · SL</span></div>
   </div>
