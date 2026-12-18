@@ -1226,4 +1226,9 @@ if ( noriks_is_type( 'glezenj' ) ) {
     include $noriks_pb_dir . 'why-glezenj.php';
 }
 
+if ( noriks_is_type( 'ginger' ) ) {
+    include $noriks_pb_dir . 'why-ginger.php'; // FAQ je v why; mnenj se ni (izdelek se ni v prodaji)
+    return;
+}
+
 include $noriks_pb_dir . 'reviews.php';
