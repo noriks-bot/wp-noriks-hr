@@ -17,7 +17,22 @@ function noriks_izdelek_tema() {
             if ( noriks_is_type( $tip, get_queried_object_id() ) ) { $tema = $kljuc; break; }
         }
     }
+    // strani, ki uporabljajo isto podobo (slug strani => kljuc teme)
+    $strani = array( 'homepage-go7' => 'go7' );
+    foreach ( $strani as $slug => $kljuc ) {
+        if ( '' === $tema && is_page( $slug ) ) { $tema = $kljuc; }
+    }
     return $tema;
+}
+
+/** Povezavi med izdelkom in domaco stranjo GO7. */
+function noriks_go7_izdelek_url() {
+    $id = function_exists( 'wc_get_product_id_by_sku' ) ? wc_get_product_id_by_sku( 'NORIKS-GINGER' ) : 0;
+    return $id ? get_permalink( $id ) : home_url( '/' );
+}
+function noriks_go7_domaca_url() {
+    $p = get_page_by_path( 'homepage-go7' );
+    return ( $p && 'publish' === $p->post_status ) ? get_permalink( $p ) : home_url( '/' );
 }
 
 add_filter( 'body_class', function ( $c ) {
@@ -29,6 +44,9 @@ add_filter( 'body_class', function ( $c ) {
 add_action( 'wp_enqueue_scripts', function () {
     $t = noriks_izdelek_tema();
     if ( ! $t ) { return; }
+    if ( 'go7' === $t ) {
+        wp_enqueue_style( 'noriks-bebas', 'https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap', array(), null );
+    }
     $f = '/css/tema-' . $t . '.css';
     if ( file_exists( get_template_directory() . $f ) ) {
         wp_enqueue_style( 'noriks-tema-' . $t, get_template_directory_uri() . $f, array( 'header-style', 'footer-style' ), filemtime( get_template_directory() . $f ) );

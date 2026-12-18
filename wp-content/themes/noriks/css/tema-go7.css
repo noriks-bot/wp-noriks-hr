@@ -15,8 +15,8 @@ body.tema-go7 .header .navbar-left{position:absolute;left:50%;top:12px;transform
 body.tema-go7 .header .navbar-center{gap:4px}
 body.tema-go7 .header .navbar-center a{color:#1a1a1a;font-size:15px;margin:0 11px}
 body.tema-go7 .header .navbar-center a:hover{color:#016450}
-body.tema-go7 .header .navbar-center .nav-item:first-child a{background:#df6a2b;color:#fff;padding:13px 23px;border-radius:999px;font-weight:700;margin-left:0}
-body.tema-go7 .header .navbar-center .nav-item:first-child a:hover{background:#c85a1f;text-decoration:none}
+body.tema-go7 .header .navbar-center .nmm-top + .nav-item a{background:#df6a2b;color:#fff;padding:13px 23px;border-radius:999px;font-weight:700;margin-left:0}
+body.tema-go7 .header .navbar-center .nmm-top + .nav-item a:hover{background:#c85a1f;text-decoration:none}
 body.tema-go7 .header .navbar-center a.nav-link--pill{background:none;color:#1a1a1a!important;padding:0;font-weight:500;letter-spacing:.3px!important}
 body.tema-go7 .header .navbar-center a.nav-link--pill:hover{background:none;text-decoration:underline}
 body.tema-go7 .header .language-selector{background:#fff;border-color:#c3d6cc}
@@ -36,7 +36,7 @@ body.tema-go7 #content{padding-top:20px}
 body.tema-go7 .navbar-center,body.tema-go7 .nmm-top{background:#eaf1ec}
 body.tema-go7 .mobile-menu-close{background:#016450;color:#fff}
 body.tema-go7 .navbar-center > a,body.tema-go7 .navbar-center .nav-item > .nav-link{color:#016450!important}
-body.tema-go7 .navbar-center .nav-item:first-of-type > .nav-link{background:#df6a2b;color:#fff!important}
+body.tema-go7 .navbar-center .nmm-top + .nav-item > .nav-link{background:#df6a2b;color:#fff!important}
 body.tema-go7 .header .navbar-center > a.nav-link--pill{background:#fff;color:#016450!important}
 body.tema-go7 .header .navbar-center > a.nav-link--pill:after{width:8px;height:8px;border-radius:0;background:none;border-right:2.2px solid #111;border-bottom:2.2px solid #111;transform:rotate(-45deg);opacity:.55}
 body.tema-go7 .nmm-foot-title{color:#5d7a6e}
@@ -61,5 +61,19 @@ body.tema-go7 .nf-link-h{color:#016450;font-size:13px;font-weight:700;letter-spa
 body.tema-go7 .nf-link-col a,body.tema-go7 .nf-rich,body.tema-go7 .nf-rich *{color:#4a4a4a}
 body.tema-go7 .nf-link-col a:hover{color:#016450}
 body.tema-go7 .nf-social a{border-color:#cfdfd6}body.tema-go7 .nf-social a:hover{border-color:#016450}
-body.tema-go7 .nf-social img{filter:brightness(0) saturate(100%) invert(26%) sepia(35%) saturate(1700%) hue-rotate(128deg) brightness(90%)}
-body.tema-go7 .nf-signup-msg.is-ok{color:#016450}body.tema-go7 .nf-signup-msg.is-error{color:#b3261e}
+body.tema-go7 .nf-social a{background:#fff}
+
+body.tema-go7 .nf-rich a{color:#4a4a4a!important}body.tema-go7 .nf-rich svg{fill:#016450!important}
+/* prijava na novice: zelen pas kot "Word fan" na originalu */
+body.tema-go7 .nf-signup{background:#016450;padding:52px 0}
+body.tema-go7 .nf .nf-signup-title{color:#fff!important}body.tema-go7 .nf .nf-signup-sub,body.tema-go7 .nf-field-label{color:#dcebe4!important}
+body.tema-go7 .nf .nf-signup-note,body.tema-go7 .nf .nf-signup-note a{color:#b9d4c8!important}
+body.tema-go7 .nf-signup .nf-btn-light{background:#fbf4ca;color:#016450}body.tema-go7 .nf-signup .nf-btn-light:hover{background:#fff}
+body.tema-go7 .nf-main{border-top:0}
+/* naslovi kot na originalu */
+body.tema-go7 .nf-signup-title,body.tema-go7 h1.product_title,body.tema-go7 .wsginger__h2,body.tema-go7 .wsginger__h2 em,body.tema-go7 .npg-s h2,body.tema-go7 .npg-s h2 em{font-family:'Bebas Neue','Inter',sans-serif!important;font-weight:400!important;font-style:normal!important;letter-spacing:.01em!important;text-transform:uppercase;line-height:1.02!important}
+body.tema-go7 h1.product_title{color:#016450!important;font-size:54px!important}
+body.tema-go7 .wsginger__h2{font-size:50px!important;color:#016450}body.tema-go7 .npg-s h2{font-size:50px!important}
+body.tema-go7 .nf-signup-title{font-size:54px}
+body.tema-go7 .single_add_to_cart_button{background:#df6a2b!important;border-color:#df6a2b!important}body.tema-go7 .single_add_to_cart_button:hover{background:#c85a1f!important}
+@media (max-width:768px){body.tema-go7 h1.product_title{font-size:42px!important}body.tema-go7 .wsginger__h2,body.tema-go7 .npg-s h2{font-size:38px!important}body.tema-go7 .nf-signup{padding:34px 0}body.tema-go7 .nf-signup-title{font-size:42px}}

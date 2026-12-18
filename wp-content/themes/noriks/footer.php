@@ -108,7 +108,7 @@
 
 				<div class="nf-brand-col">
 					<p class="nf-brand-desc"><?php echo esc_html( $nf_brand ); ?></p>
-					<a class="nf-btn nf-btn-outline" href="/hr/shop">Kupuj sada</a>
+					<a class="nf-btn nf-btn-outline" href="<?php echo ( function_exists( 'noriks_izdelek_tema' ) && 'go7' === noriks_izdelek_tema() ) ? esc_url( noriks_go7_izdelek_url() ) : '/hr/shop'; ?>">Kupuj sada</a>
 				</div>
 
 				<nav class="nf-links">
@@ -172,7 +172,7 @@
 		<!-- ============ Wordmark + socials ============ -->
 		<div class="nf-wrap nf-brandbar">
 			<?php if ( function_exists( 'noriks_izdelek_tema' ) && 'go7' === noriks_izdelek_tema() ) : ?>
-			<a class="nf-wordmark nf-wordmark--go7" href="<?php echo home_url(); ?>"><?php echo noriks_go7_logo(); ?></a>
+			<a class="nf-wordmark nf-wordmark--go7" href="<?php echo esc_url( noriks_go7_domaca_url() ); ?>"><?php echo noriks_go7_logo(); ?></a>
 			<?php else : ?>
 			<a class="nf-wordmark" href="<?php echo home_url(); ?>">NORIKS</a>
 			<?php endif; ?>

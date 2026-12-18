@@ -107,7 +107,7 @@
      
      
     <div class="navbar-left">
-      <a href="<?php echo get_home_url(); ?>">
+      <a href="<?php echo ( function_exists( 'noriks_izdelek_tema' ) && 'go7' === noriks_izdelek_tema() ) ? esc_url( noriks_go7_domaca_url() ) : get_home_url(); ?>">
         <?php if ( function_exists( 'noriks_izdelek_tema' ) && 'go7' === noriks_izdelek_tema() ) : ?>
         <?php echo noriks_go7_logo(); ?>
         <?php else : ?>
@@ -124,12 +124,13 @@
    <!-- Mobile + Desktop Navigation -->
 <?php $header_nav = get_field("mainheader_menu", "option"); ?>
 <?php if ( function_exists( 'noriks_izdelek_tema' ) && 'go7' === noriks_izdelek_tema() ) {
+	$go7_p = is_page() ? noriks_go7_izdelek_url() : '';
 	$header_nav = array(
-		array( 'link' => '#title-buy-now', 'text' => 'Kupi sada' ),
-		array( 'link' => '#go7-zasto', 'text' => 'Zašto đumbir' ),
-		array( 'link' => '#go7-sastojci', 'text' => 'Sastojci' ),
-		array( 'link' => '#go7-recepti', 'text' => 'Recepti' ),
-		array( 'link' => '#go7-pitanja', 'text' => 'Česta pitanja' ),
+		array( 'link' => $go7_p . '#title-buy-now', 'text' => 'Kupi sada' ),
+		array( 'link' => $go7_p . '#go7-zasto', 'text' => 'Zašto đumbir' ),
+		array( 'link' => $go7_p . '#go7-sastojci', 'text' => 'Sastojci' ),
+		array( 'link' => $go7_p . '#go7-recepti', 'text' => 'Recepti' ),
+		array( 'link' => $go7_p . '#go7-pitanja', 'text' => 'Česta pitanja' ),
 	);
 } ?>
 <nav class="navbar-center mobile-hidden" id="mobileMenu" aria-label="Glavni izbornik">
