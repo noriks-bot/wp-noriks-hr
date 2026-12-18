@@ -3,7 +3,7 @@
   var $ = function (s, r) { return (r || document).querySelector(s); }, $$ = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
   var REDNA = 22.5, CENE = [[10, 10.4], [7, 11.1], [5, 11.5], [3, 12.5], [1, 13.9]], PRAG = 70;
   var cena = function (k) { for (var i = 0; i < CENE.length; i++) if (k >= CENE[i][0]) return CENE[i][1]; return 13.9; };
-  var eur = function (v) { return '€' + v.toFixed(2).replace('.', ','); };
+  var eur = function (v) { return '€' + (Math.round(v * 100 + 1e-6) / 100).toFixed(2).replace('.', ','); };
   var daj = function (r, s, t) { $$('[data-' + s + ']', r).forEach(function (e) { e.textContent = t; }); };
   var stekl = function (n) { return n === 1 ? 'steklenico' : n === 2 ? 'steklenici' : n < 5 ? 'steklenice' : 'steklenic'; };
 

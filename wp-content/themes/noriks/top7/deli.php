@@ -56,7 +56,7 @@ function t7_seznam() {
 function t7_bozic() {
     $piramida = '';
     foreach ( array( 1, 2, 3, 4 ) as $v ) { $piramida .= '<div>' . str_repeat( '<img loading="lazy" src="' . t7_img( 'steklenica-m' ) . '" alt="">', $v ) . '</div>'; }
-    $dni = max( 0, (int) ceil( ( strtotime( '2026-12-25 00:00:00 +0100' ) - time() ) / DAY_IN_SECONDS ) );
+    $dni = max( 0, (int) floor( ( strtotime( '2026-12-25 00:00:00 +0100' ) - time() ) / DAY_IN_SECONDS ) );
     ?>
 <section class="t7-xmas"><span class="t7-lucke" aria-hidden="true"></span><div class="t7-w">
   <div><p class="t7-xn">Božič · koda XMAS15</p><h2>Dodatnih<br><em>15 % popusta</em> na vse.</h2><p>Tudi Božiček ima letos v vreči TOP7. <b>Zdaj ga lahko dobite po isti ceni kot on.</b></p>

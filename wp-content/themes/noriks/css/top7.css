@@ -129,3 +129,5 @@ html{scroll-behavior:smooth}
 .t7-lepi{padding:8px;gap:10px;bottom:8px}.t7-lepi>span{display:none}.t7 .t7-lepi img{height:44px;margin-left:8px}.t7 .t7-lepi .t7-btn{flex:1;padding:14px 10px;margin-right:64px}
 }
 @media (prefers-reduced-motion:reduce){.t7 *{animation:none!important}}
+.t7 .t7-oz{padding:5px 14px}.t7 [id^=t7-]{scroll-margin-top:72px}
+.t7 .t7-nac img{aspect-ratio:1/1.02;object-position:50% 70%}
