@@ -1210,8 +1210,6 @@ if ( noriks_is_type( 'vocalmist' ) ) {
     include $noriks_pb_dir . 'why-vocalmist.php';
 }
 
-include $noriks_pb_dir . 'reviews.php';
-
 if ( noriks_is_type( 'cupper' ) ) {
     include $noriks_pb_dir . 'why-cupper.php';
 }
@@ -1219,9 +1217,13 @@ if ( noriks_is_type( 'cupper' ) ) {
 if ( noriks_is_type( 'gripblock' ) ) {
     include $noriks_pb_dir . 'why-gripblock.php';
 }
+
 if ( noriks_is_type( 'blato' ) ) {
     include $noriks_pb_dir . 'why-blato.php';
 }
+
 if ( noriks_is_type( 'glezenj' ) ) {
     include $noriks_pb_dir . 'why-glezenj.php';
 }
+
+include $noriks_pb_dir . 'reviews.php';
