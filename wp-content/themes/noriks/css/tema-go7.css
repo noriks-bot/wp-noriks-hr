@@ -79,3 +79,8 @@ body.tema-go7 .wsginger__h2{font-size:50px!important;color:#016450}body.tema-go7
 body.tema-go7 .nf-signup-title{font-size:54px}
 body.tema-go7 .single_add_to_cart_button{background:#df6a2b!important;border-color:#df6a2b!important}body.tema-go7 .single_add_to_cart_button:hover{background:#c85a1f!important}
 @media (max-width:768px){body.tema-go7 h1.product_title{font-size:42px!important}body.tema-go7 .wsginger__h2,body.tema-go7 .npg-s h2{font-size:38px!important}body.tema-go7 .nf-signup{padding:34px 0}body.tema-go7 .nf-signup-title{font-size:42px}}
+/* typography.css vsili var(--font-grotesk) z !important -> za naslove GO7 zamenjamo samo spremenljivko */
+body.tema-go7 .nf-signup-title,body.tema-go7 h1.product_title,body.tema-go7 .wsginger__h2,body.tema-go7 .npg-s h2,body.tema-go7 .g7h h1,body.tema-go7 .g7h h2,body.tema-go7 .g7h h3,body.tema-go7 .g7h-st b{--font-grotesk:'Bebas Neue',Inter,sans-serif}
+body.tema-go7 .g7h h1{font-size:104px;line-height:.92}body.tema-go7 .g7h h2{font-size:62px}body.tema-go7 .g7h h3{font-size:34px}
+body.tema-go7 .nf-signup-title{font-size:62px}body.tema-go7 h1.product_title{font-size:60px!important}body.tema-go7 .wsginger__h2,body.tema-go7 .npg-s h2{font-size:56px!important}
+@media (max-width:768px){body.tema-go7 .g7h h1{font-size:74px}body.tema-go7 .g7h h2{font-size:46px}body.tema-go7 .g7h h3{font-size:30px}body.tema-go7 .nf-signup-title{font-size:46px}body.tema-go7 h1.product_title{font-size:46px!important}body.tema-go7 .wsginger__h2,body.tema-go7 .npg-s h2{font-size:44px!important}}
