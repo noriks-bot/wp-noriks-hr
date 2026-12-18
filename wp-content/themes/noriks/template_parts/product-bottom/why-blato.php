@@ -82,7 +82,7 @@ $wbsvg = '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="cu
 </div></section>
 
 <section class="wsblato__s wsblato__s--bg"><div class="wsblato__v wsblato__dva">
-  <div class="wsblato__media"><video src="<?php echo esc_url( get_template_directory_uri() . '/img/blato/noriks-blato-usporedba-video.mp4' ); ?>" poster="<?php echo esc_url( get_template_directory_uri() . '/img/blato/noriks-blato-usporedba-video.jpg' ); ?>" autoplay muted loop playsinline preload="metadata"></video></div>
+  <div class="wsblato__media wsblato__media--kv"><video src="<?php echo esc_url( get_template_directory_uri() . '/img/blato/noriks-blato-usporedba-video.mp4' ); ?>" poster="<?php echo esc_url( get_template_directory_uri() . '/img/blato/noriks-blato-usporedba-video.jpg' ); ?>" autoplay muted loop playsinline preload="metadata"></video></div>
   <div><div class="wsblato__kicker">Pogledajte razliku</div><h2 class="wsblato__h2">Vaš stari otirač <em>ostaje u prašini</em></h2>
     <p class="wsblato__p">Isti pas, dva otirača jedan do drugog i bijeli papir iza njih. Nakon običnog otirača papir je pun blatnih tragova šapa. Nakon NORIKS DryStepa – čist.</p>
     <p class="wsblato__p">Običan otirač prljavštinu samo razmaže. DryStep je povuče u vlakna i zadrži dok ga ne operete, pa tragovi ne putuju dalje po kući, na tepih ili na kauč.</p>
@@ -165,9 +165,7 @@ $wbsvg = '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="cu
   <p class="wsblato__zak wsblato__c">Prosječna ocjena 4,8 – više od 120.000 kupaca vjeruje NORIKS-u.</p>
 </div></section>
 
-<section class="wsblato__s wsblato__s--bg"><div class="wsblato__v">
-  <?php $npg = array( 'izdelek' => 'NORIKS DryStep', 'barva' => '#f5c518' ); include __DIR__ . '/noriks-pogoji.php'; ?>
-</div></section>
+<section class="wsblato__s wsblato__s--bg npg-s"><?php $npg = array( 'izdelek' => 'NORIKS DryStep', 'barva' => '#f5c518' ); include __DIR__ . '/noriks-pogoji.php'; ?></section>
 
 </div>
 <style>
@@ -196,7 +194,8 @@ $wbsvg = '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="cu
 .wsblato__media{position:relative;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.10);aspect-ratio:4/5;background:#fff}
 .wsblato__media img,.wsblato__media video{width:100%;height:100%;object-fit:cover;display:block}
 .wsblato__media--siroka{aspect-ratio:16/9}
-.wsblato__znacka{position:absolute;top:14px;left:14px;background:#1d2b5b;color:#fff;font-size:12px;font-weight:800;letter-spacing:1px;padding:6px 12px;border-radius:30px}
+.wsblato__media--kv{aspect-ratio:1/1;align-self:center}
+.wsblato__znacka{position:absolute;top:14px;left:14px;background:#1d2b5b;color:#fff;font-size:13px;font-weight:800;letter-spacing:1px;padding:6px 12px;border-radius:30px}
 .wsblato__par{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .wsblato__par figure{margin:0;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.10);background:#fff}
 .wsblato__par img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
