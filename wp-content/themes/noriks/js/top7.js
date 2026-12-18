@@ -17,9 +17,9 @@
     if (p) p.innerHTML = n ? 'Dodajte še ' + (n[0] - k) + ' ' + stekl(n[0] - k) + ' → <b>' + eur(n[1]) + '/steklenico</b> <i class="t7-zn">−' + Math.round((1 - n[1] / REDNA) * 100) + ' %</i>' : '<b>Izbrali ste najugodnejšo ceno na steklenico.</b>';
     if (b) b.style.width = Math.min(100, k * 10) + '%';
   }
-  var kosara = function () { var b = $('.xoo-wsc-basket'); if (b) b.click(); };
+  var kosara = function () { var b = $('.xoo-wsc-basket'); if (b && !$('.xoo-wsc-cart-active')) b.click(); };
   $$('[href="#kosarica"]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); kosara(); }); });
-  if (location.hash === '#kosarica') { history.replaceState(null, '', location.pathname); window.addEventListener('load', function () { setTimeout(kosara, 300); }); }
+  if (location.hash === '#kosarica') { history.replaceState(null, '', location.pathname); window.addEventListener('load', function () { setTimeout(kosara, 900); }); }
   var info = $('.t7-info'), kol = function () { return 1; };
   if (info) {
     var q = $('[name=quantity]', info);
