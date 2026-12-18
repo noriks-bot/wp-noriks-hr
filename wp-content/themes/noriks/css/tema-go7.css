@@ -1,0 +1,65 @@
+/* Glava, meni in noga samo na strani NORIKS GO7 Ginger (body.tema-go7). Barve po originalu: #016450, #eaf1ec, #df6a2b */
+html{scroll-behavior:smooth}
+body.tema-go7 .top-header{background:linear-gradient(90deg,#016450,#4f8d79)}
+body.tema-go7 .marquee,body.tema-go7 .marquee-content,body.tema-go7 .marquee-content span,body.tema-go7 .marquee-content a{color:#fff}
+body.tema-go7 .marquee-content a{text-transform:none}
+body.tema-go7 .navbar.header{background:linear-gradient(90deg,#f5f8f3,#e6efe9);border-bottom:1px solid #d5e2da;position:relative;z-index:50}
+body.tema-go7 .language-modal{z-index:9999999998}
+body.tema-go7 .go7-logo{display:block;width:132px;height:99px}
+body.tema-go7 .cart-count{background:#df6a2b!important}
+body.tema-go7 .cart-icon svg{filter:brightness(0) saturate(100%) invert(26%) sepia(35%) saturate(1700%) hue-rotate(128deg) brightness(90%)}
+@media (min-width:769px){
+body.tema-go7 .navbar.header{padding:0 20px}
+body.tema-go7 .header .container{position:relative;min-height:84px;max-width:1400px}
+body.tema-go7 .header .navbar-left{position:absolute;left:50%;top:12px;transform:translateX(-50%);z-index:2}
+body.tema-go7 .header .navbar-center{gap:4px}
+body.tema-go7 .header .navbar-center a{color:#1a1a1a;font-size:15px;margin:0 11px}
+body.tema-go7 .header .navbar-center a:hover{color:#016450}
+body.tema-go7 .header .navbar-center .nav-item:first-child a{background:#df6a2b;color:#fff;padding:13px 23px;border-radius:999px;font-weight:700;margin-left:0}
+body.tema-go7 .header .navbar-center .nav-item:first-child a:hover{background:#c85a1f;text-decoration:none}
+body.tema-go7 .header .navbar-center a.nav-link--pill{background:none;color:#1a1a1a!important;padding:0;font-weight:500;letter-spacing:.3px!important}
+body.tema-go7 .header .navbar-center a.nav-link--pill:hover{background:none;text-decoration:underline}
+body.tema-go7 .header .language-selector{background:#fff;border-color:#c3d6cc}
+body.tema-go7 .language-selector span{color:#1a1a1a}
+body.tema-go7 #content{padding-top:22px}
+}
+@media (min-width:769px) and (max-width:1180px){
+body.tema-go7 .header .navbar-center > a:nth-of-type(n+2){display:none}
+body.tema-go7 .header .navbar-center a{margin:0 7px;font-size:14px}
+}
+@media (max-width:768px){
+body.tema-go7 .header .container{min-height:60px}
+body.tema-go7 .header .navbar-left{height:60px;position:relative;z-index:2}
+body.tema-go7 .go7-logo{width:104px;height:78px}
+body.tema-go7 .mobile-menu-toggle{color:#016450}
+body.tema-go7 #content{padding-top:20px}
+body.tema-go7 .navbar-center,body.tema-go7 .nmm-top{background:#eaf1ec}
+body.tema-go7 .mobile-menu-close{background:#016450;color:#fff}
+body.tema-go7 .navbar-center > a,body.tema-go7 .navbar-center .nav-item > .nav-link{color:#016450!important}
+body.tema-go7 .navbar-center .nav-item:first-of-type > .nav-link{background:#df6a2b;color:#fff!important}
+body.tema-go7 .header .navbar-center > a.nav-link--pill{background:#fff;color:#016450!important}
+body.tema-go7 .header .navbar-center > a.nav-link--pill:after{width:8px;height:8px;border-radius:0;background:none;border-right:2.2px solid #111;border-bottom:2.2px solid #111;transform:rotate(-45deg);opacity:.55}
+body.tema-go7 .nmm-foot-title{color:#5d7a6e}
+body.tema-go7 .nmm-contact,body.tema-go7 .nmm-lang{background:#fff;border-color:#c3d6cc;color:#1a1a1a!important}
+body.tema-go7 .nmm-ico{background:#eaf1ec;color:#016450}body.tema-go7 .nmm-lang-arrow{color:#016450}
+}
+/* noga: bela z zelenimi naslovi kot original */
+body.tema-go7 .info-banner,body.tema-go7 .info-items-container{background:#eaf1ec}
+body.tema-go7 .info-item{border-color:#cfdfd6}body.tema-go7 .info-item h3{color:#016450}
+body.tema-go7 .nf{background:#fff;color:#1a1a1a}
+body.tema-go7 .nf-wrap,body.tema-go7 .nf-meta,body.tema-go7 .nf-brandbar,body.tema-go7 .nf-legal{max-width:1280px}
+body.tema-go7 .nf .nf-signup-title{color:#016450!important}
+body.tema-go7 .nf .nf-signup-sub,body.tema-go7 .nf .nf-brand-desc{color:#4a4a4a!important}
+body.tema-go7 .nf .nf-signup-note,body.tema-go7 .nf .nf-signup-note a,body.tema-go7 .nf .nf-legal-text,body.tema-go7 .nf-copy{color:#666!important}
+body.tema-go7 .nf-field-label,body.tema-go7 .nf-region{color:#4a4a4a}
+body.tema-go7 .nf-input{border:1px solid #cfdfd6;border-radius:999px;padding:0 20px}
+body.tema-go7 .nf-btn{border-radius:999px}
+body.tema-go7 .nf-btn-light{background:#016450;color:#fff}body.tema-go7 .nf-btn-light:hover{background:#004d3c}
+body.tema-go7 .nf-btn-outline{color:#016450;border-color:#016450}body.tema-go7 .nf-btn-outline:hover{background:#016450;color:#fff}
+body.tema-go7 .nf-main,body.tema-go7 .nf-meta,body.tema-go7 .nf-brandbar,body.tema-go7 .nf-legal{border-color:#dde7e1}
+body.tema-go7 .nf-link-h{color:#016450;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+body.tema-go7 .nf-link-col a,body.tema-go7 .nf-rich,body.tema-go7 .nf-rich *{color:#4a4a4a}
+body.tema-go7 .nf-link-col a:hover{color:#016450}
+body.tema-go7 .nf-social a{border-color:#cfdfd6}body.tema-go7 .nf-social a:hover{border-color:#016450}
+body.tema-go7 .nf-social img{filter:brightness(0) saturate(100%) invert(26%) sepia(35%) saturate(1700%) hue-rotate(128deg) brightness(90%)}
+body.tema-go7 .nf-signup-msg.is-ok{color:#016450}body.tema-go7 .nf-signup-msg.is-error{color:#b3261e}

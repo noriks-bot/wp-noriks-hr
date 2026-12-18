@@ -64,6 +64,10 @@
 		$nf_brand = 'NORIKS je europska marka proizvoda za svakodnevnu upotrebu. Usredotočeni smo na kvalitetu, udobnost i poštene cijene — vjeruje nam već više od 120.000 kupaca.';
 	}
 	$nf_bg      = get_field( 'footer_bg_image', 'option' ); // background photo behind the brand band
+	if ( function_exists( 'noriks_izdelek_tema' ) && 'go7' === noriks_izdelek_tema() ) {
+		$nf_brand = 'NORIKS GO7 Ginger – čisti sok od đumbira i kap limuna. Bez dodanog šećera, bez dodane vode.';
+		$nf_bg    = '';
+	}
 	$nf_legal   = get_field( 'footer_legal_text', 'option' );
 	if ( ! $nf_legal ) {
 		$nf_legal = 'NORIKS BRAND. Sva prava pridržana. Cijene uključuju PDV. Slike su ilustrativne prirode.';
@@ -167,7 +171,11 @@
 
 		<!-- ============ Wordmark + socials ============ -->
 		<div class="nf-wrap nf-brandbar">
+			<?php if ( function_exists( 'noriks_izdelek_tema' ) && 'go7' === noriks_izdelek_tema() ) : ?>
+			<a class="nf-wordmark nf-wordmark--go7" href="<?php echo home_url(); ?>"><?php echo noriks_go7_logo(); ?></a>
+			<?php else : ?>
 			<a class="nf-wordmark" href="<?php echo home_url(); ?>">NORIKS</a>
+			<?php endif; ?>
 			<?php if ( $nf_social ) : ?>
 				<ul class="nf-social" role="list">
 					<?php foreach ( $nf_social as $item ) : ?>

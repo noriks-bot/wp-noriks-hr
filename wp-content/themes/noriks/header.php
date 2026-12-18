@@ -108,7 +108,11 @@
      
     <div class="navbar-left">
       <a href="<?php echo get_home_url(); ?>">
+        <?php if ( function_exists( 'noriks_izdelek_tema' ) && 'go7' === noriks_izdelek_tema() ) : ?>
+        <?php echo noriks_go7_logo(); ?>
+        <?php else : ?>
         <span style="color: white; font-family: 'Roboto', sans-serif; font-size: 33px; font-weight: bold; letter-spacing: 1.75px;">NORIKS</span>
+        <?php endif; ?>
        
       </a>
     </div>
@@ -119,6 +123,15 @@
 
    <!-- Mobile + Desktop Navigation -->
 <?php $header_nav = get_field("mainheader_menu", "option"); ?>
+<?php if ( function_exists( 'noriks_izdelek_tema' ) && 'go7' === noriks_izdelek_tema() ) {
+	$header_nav = array(
+		array( 'link' => '#title-buy-now', 'text' => 'Kupi sada' ),
+		array( 'link' => '#go7-zasto', 'text' => 'Zašto đumbir' ),
+		array( 'link' => '#go7-sastojci', 'text' => 'Sastojci' ),
+		array( 'link' => '#go7-recepti', 'text' => 'Recepti' ),
+		array( 'link' => '#go7-pitanja', 'text' => 'Česta pitanja' ),
+	);
+} ?>
 <nav class="navbar-center mobile-hidden" id="mobileMenu" aria-label="Glavni izbornik">
     <div class="nmm-top mobile-only">
       <button class="mobile-menu-close" type="button" onclick="toggleMobileMenu()" aria-label="Zatvori izbornik">
