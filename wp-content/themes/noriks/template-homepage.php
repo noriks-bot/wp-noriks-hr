@@ -276,21 +276,6 @@ Probaj NORIKS po boljoj cijeni.
       </div>
     </a>
 
-    <!-- Card 5 -->
-    <a class="collection-card" href="/hr/product-category/carape/">
-      <div class="collection-card__media">
-        <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2025/11/stumfi_beli-crni_10paket-683x1024.jpg' ) ); ?>" alt="Čarape" />
-      </div>
-      <div class="collection-card__body">
-        <div class="collection-card__text">
-          <div class="collection-card__topline">
-            <h3 class="collection-card__name">Čarape</h3>
-          </div>
-          <p class="collection-card__desc">Za lakše i odmornije noge.</p>
-        </div>
-        <span class="collection-card__arrow" aria-hidden="true">›</span>
-      </div>
-    </a>
 
 
   </div>
@@ -344,7 +329,7 @@ Probaj NORIKS po boljoj cijeni.
 /* ---- Grid ---- */
 .collections__grid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr)); /* 22. 12. 2026: 5 kartic (letna razprodaja ven) */
+  grid-template-columns: repeat(4, minmax(0, 1fr)); /* 22. 12. 2026: 4 kartice kot SK/CZ (brez letne razprodaje in nogavic) */
   gap: 10px;
 }
 
