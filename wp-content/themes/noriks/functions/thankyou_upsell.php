@@ -388,10 +388,10 @@ function noriks_handle_add_upsell() {
 
     $quantity = max( 1, absint( $_POST['quantity'] ?? 3 ) );
 
-    // Korak 1 dovoli samo izdelka iz ponudbe koraka 1 (majica 250 / sive boksarice 2829)
+    // Korak 1 dovoli samo izdelke iz ponudbe koraka 1 (majica 250 / sive boksarice 2829 / crne bokserice po SKU, 22. 12. 2026)
     // in samo kolicine iz cenika — sicer bi se z rocno zahtevo dal dodati poljuben
     // izdelek ali poljubna kolicina po ceni enega kosa. Korak 2 ima svoj handler.
-    $allowed_step1 = array( 250, 2829 );
+    $allowed_step1 = array_filter( array( 250, 2829, (int) wc_get_product_id_by_sku( 'NORIKS-BOXERS-BLACK' ) ) );
     if ( ! in_array( $product_id, $allowed_step1, true ) ) {
         wp_send_json_error( 'Taj proizvod nije u ponudi' );
     }
