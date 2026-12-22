@@ -344,7 +344,7 @@ Probaj NORIKS po boljoj cijeni.
 /* ---- Grid ---- */
 .collections__grid {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr)); /* 22. 12. 2026: 5 kartic (letna razprodaja ven) */
   gap: 10px;
 }
 
