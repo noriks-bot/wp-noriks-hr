@@ -160,3 +160,19 @@ function noriks_flash_deals_banner() {
     <?php
 }
 add_action( 'woocommerce_before_main_content', 'noriks_flash_deals_banner', 5 );
+
+/**
+ * 22. 12. 2026 (Dejan): letna razprodaja ven iz glavnega menija (kot na SK in CZ).
+ * Meni je ACF polje mainheader_menu (nastavitve) — postavka s povezavo na kategorijo razprodaje se ne izpise.
+ */
+add_filter( 'acf/load_value/name=mainheader_menu', function ( $value ) {
+    if ( ! is_array( $value ) ) { return $value; }
+    $ven = array();
+    foreach ( $value as $k => $vrstica ) {
+        foreach ( (array) $vrstica as $polje ) {
+            if ( is_string( $polje ) && strpos( $polje, 'ljetna-rasprodaja' ) !== false ) { $ven[] = $k; break; }
+        }
+    }
+    foreach ( $ven as $k ) { unset( $value[ $k ] ); }
+    return array_values( $value );
+}, 20 );

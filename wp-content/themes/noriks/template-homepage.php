@@ -292,21 +292,6 @@ Probaj NORIKS po boljoj cijeni.
       </div>
     </a>
 
-    <!-- Card 6 -->
-    <a class="collection-card" href="/hr/product-category/ljetna-rasprodaja/">
-      <div class="collection-card__media">
-        <img src="https://noriks.com/hr/wp-content/uploads/2026/07/ChatGPT-Image-Jul-8-2026-03_04_27-PM-1.png" alt="Ljetna rasprodaja" />
-      </div>
-      <div class="collection-card__body">
-        <div class="collection-card__text">
-          <div class="collection-card__topline">
-            <h3 class="collection-card__name">Ljetna rasprodaja</h3>
-          </div>
-          <p class="collection-card__desc">Najbolje cijene ovog ljeta.</p>
-        </div>
-        <span class="collection-card__arrow" aria-hidden="true">›</span>
-      </div>
-    </a>
 
   </div>
 </section>
