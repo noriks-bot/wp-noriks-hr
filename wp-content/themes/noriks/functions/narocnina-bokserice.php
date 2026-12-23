@@ -277,6 +277,7 @@ add_action( 'woocommerce_before_calculate_totals', function ( $cart ) {
 			$cart->cart_contents[ $k ]['quantity'] = 1;
 		}
 		$item['data']->set_price( NORIKS_NAROCNINA_ZNESEK );
+		$item['data']->add_meta_data( '_nk_narocnina', 1, true ); // samo v pomnilniku: količina zaklenjena na 1
 	}
 }, 9999 );
 
@@ -286,7 +287,6 @@ add_filter( 'woocommerce_cart_item_name', function ( $ime, $item ) {
 
 add_filter( 'woocommerce_get_item_data', function ( $podatki, $item ) {
 	if ( ! empty( $item['nk_narocnina'] ) ) {
-		$podatki[] = array( 'key' => 'Veličina', 'value' => $item['nk_velikost'] ?? '' );
 		$podatki[] = array( 'key' => 'Naplata', 'value' => noriks_narocnina_cena_txt( NORIKS_NAROCNINA_ZNESEK ) . ' svaka ' . NORIKS_NAROCNINA_MESECEV . ' mjeseca, otkaži bilo kada' );
 	}
 	return $podatki;
@@ -295,6 +295,22 @@ add_filter( 'woocommerce_get_item_data', function ( $podatki, $item ) {
 add_filter( 'woocommerce_cart_item_quantity', function ( $html, $k, $item ) {
 	return ! empty( $item['nk_narocnina'] ) ? '1' : $html;
 }, 20, 3 );
+
+// količina naročnine je vedno 1 (tudi v stranski košarici)
+foreach ( array( 'woocommerce_quantity_input_max', 'woocommerce_quantity_input_min' ) as $nk_f ) {
+	add_filter( $nk_f, function ( $v, $product = null ) {
+		return ( $product instanceof WC_Product && $product->get_meta( '_nk_narocnina' ) ) ? 1 : $v;
+	}, 99, 2 );
+}
+add_filter( 'xoo_wsc_update_quantity', function ( $ok, $kljuc, $kol ) {
+	$item = WC()->cart ? WC()->cart->get_cart_item( $kljuc ) : null;
+	return ( $item && ! empty( $item['nk_narocnina'] ) && (float) $kol > 1 ) ? false : $ok;
+}, 10, 3 );
+
+// stranska košarica: pri naročnini je dostava brezplačna (vrstica "do besplatne dostave" polna)
+add_filter( 'xoo_wsc_shipping_bar_data', function ( $data ) {
+	return noriks_narocnina_v_kosarici() ? array( 'free' => true, 'amount_left' => 0, 'fill_percentage' => 100 ) : $data;
+}, 20 );
 
 // brezplačna dostava, ko je v košarici naročnina
 add_filter( 'woocommerce_package_rates', function ( $cene ) {
