@@ -1133,3 +1133,4 @@ add_filter('tiny_mce_plugins', function ($plugins) {
 include(get_template_directory() . '/functions/sidecart-upsell-modal.php');
 include(get_template_directory() . '/functions/lscache-narocila.php'); // LiteSpeed: narocila ne praznijo cache domace strani in landingov
 include(get_template_directory() . '/functions/praznicna-dostava.php'); // Praznicno obvestilo o dostavi (rdece, okvircek dostave)
+include(get_template_directory() . '/functions/narocnina-bokserice.php'); // Narocnina na bokserice: gumb Pretplati se (PRIPRAVA, samo devhr)
