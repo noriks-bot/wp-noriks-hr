@@ -149,7 +149,7 @@ function noriks_narocnina_render() {
 		.nk-sub-ok { border-radius: 16px; padding: 18px 20px; background: #f1faf4; border: 1px solid #cfe9d8; margin: 18px 0 8px; font-size: 14.5px; line-height: 1.5; }
 		.nk-sub-ok b { display: block; font-size: 17px; margin-bottom: 4px; color: #17723a; }
 		.nk-sub-ok a { display: inline-block; margin-top: 10px; font-weight: 700; color: #111; text-decoration: underline; }
-		@media (max-width: 420px) { .nk-sub-perks { grid-template-columns: 1fr; } .nk-sub-title { font-size: 19px; } .nk-sub-price b { font-size: 26px; } }
+		@media (max-width: 480px) { .nk-sub-top { display: block; } .nk-sub-price { text-align: left; margin-top: 12px; display: flex; align-items: baseline; gap: 10px; } .nk-sub-price span { margin: 0; } .nk-sub-perks { grid-template-columns: 1fr; } .nk-sub-title { font-size: 20px; } .nk-sub-price b { font-size: 28px; } }
 	</style>
 	<?php if ( $hvala ) : ?>
 		<div class="nk-sub-ok">
