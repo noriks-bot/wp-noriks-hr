@@ -27,7 +27,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 const NORIKS_NAROCNINA_CENE = array(
 	'test' => 'price_1UppA8PfDf2kRDbGwIDGKzkX', // 12,99 € / 2 meseca (Stripe test)
-	'live' => '',
+	'live' => 'price_1UppIIPfDf2kRDbGB2HcJ90H', // 12,99 € / 2 meseca (Stripe live)
 );
 const NORIKS_NAROCNINA_SKU_IZDELKA = 'NORIKS-BOXERS-ORTO';        // kje se kartica prikaže
 const NORIKS_NAROCNINA_SKU_PAKETA  = 'NORIKS-BOX-BUNDLE-3-THIRD';  // kaj pošljemo: Ponoćni mix 3-paket + "-<velikost>"
