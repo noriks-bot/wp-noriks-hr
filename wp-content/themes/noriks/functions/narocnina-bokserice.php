@@ -113,28 +113,43 @@ function noriks_narocnina_render() {
 	$api   = esc_url( rest_url( 'noriks-narocnina/v1/' ) );
 	?>
 	<style>
-		.nk-sub { margin: 14px 0 6px; }
-		.nk-sub-ili { display: flex; align-items: center; gap: 12px; margin: 0 0 12px; color: #6b6b6b; font-size: 14px; text-transform: uppercase; letter-spacing: 1px; }
-		.nk-sub-ili::before, .nk-sub-ili::after { content: ""; flex: 1; height: 1px; background: #d9d9d9; }
-		.nk-sub-card { border: 2px solid #cc0000; border-radius: 8px; padding: 14px; background: #fff; color: #1a1a1a; }
-		.nk-sub-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
-		.nk-sub-title { font-size: 17px; font-weight: 700; line-height: 1.3; margin: 0; }
-		.nk-sub-sub { font-size: 14px; color: #3d3d3d; margin: 2px 0 0; }
-		.nk-sub-price { font-size: 22px; font-weight: 800; color: #cc0000; white-space: nowrap; line-height: 1.1; text-align: right; }
-		.nk-sub-price small { display: block; font-size: 12px; font-weight: 500; color: #6b6b6b; }
-		.nk-sub-list { list-style: none; margin: 10px 0 12px; padding: 0; display: grid; gap: 4px; }
-		.nk-sub-list li { font-size: 14px; line-height: 1.35; margin: 0; padding: 0 0 0 22px; position: relative; }
-		.nk-sub-list li::before { content: "✓"; position: absolute; left: 0; color: #cc0000; font-weight: 700; }
-		.nk-sub-lbl { font-size: 14px; font-weight: 600; margin: 0 0 6px; }
-		.nk-sub-sizerow { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; }
-		.nk-sub-select { -webkit-appearance: none; appearance: none; min-width: 110px; height: 46px; margin: 0; padding: 0 40px 0 14px; border: 2px solid #1a1a1a; border-radius: 4px; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M0 0h12L6 8z' fill='%231a1a1a'/%3E%3C/svg%3E") no-repeat right 14px center; color: #1a1a1a; font: 600 18px/1 inherit; cursor: pointer; }
-		.nk-sub-btn { display: block; width: 100%; box-sizing: border-box; margin: 0; padding: 15px 16px; border: 0; border-radius: 8px; background: #cc0000; color: #fff; font: 600 17px/1.2 inherit; text-transform: uppercase; cursor: pointer; }
-		.nk-sub-btn[disabled] { opacity: .6; cursor: wait; }
-		.nk-sub-note { font-size: 12.5px; color: #6b6b6b; margin: 8px 0 0; text-align: center; line-height: 1.4; }
-		.nk-sub-err { color: #cc0000; font-size: 13.5px; margin: 8px 0 0; text-align: center; display: none; }
-		.nk-sub-ok { border: 2px solid #1e8e3e; border-radius: 8px; padding: 14px; background: #f0faf3; margin: 14px 0 6px; }
-		.nk-sub-ok b { display: block; font-size: 16px; margin-bottom: 4px; color: #1e8e3e; }
-		.nk-sub-ok a { display: inline-block; margin-top: 10px; font-weight: 600; color: #1a1a1a; text-decoration: underline; }
+		.nk-sub { --nk-red: #c8102e; --nk-ink: #111; --nk-mute: #6b6b6b; --nk-line: #ececec; margin: 18px 0 8px; font-family: inherit; color: var(--nk-ink); }
+		.nk-sub * { box-sizing: border-box; }
+		.nk-sub-ili { display: flex; align-items: center; gap: 14px; margin: 0 0 16px; color: #9a9a9a; font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; }
+		.nk-sub-ili::before, .nk-sub-ili::after { content: ""; flex: 1; height: 1px; background: var(--nk-line); }
+		.nk-sub-card { position: relative; border-radius: 16px; padding: 22px 20px 18px; background: linear-gradient(180deg, #fff 0%, #fbf8f6 100%); border: 1px solid #e7e1dc; box-shadow: 0 1px 2px rgba(17,17,17,.04), 0 12px 32px -12px rgba(17,17,17,.14); }
+		.nk-sub-badge { position: absolute; top: -12px; left: 20px; background: var(--nk-ink); color: #fff; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; }
+		.nk-sub-top { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; }
+		.nk-sub-eyebrow { font-size: 11.5px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; color: var(--nk-red); margin: 4px 0 6px; }
+		.nk-sub-title { font-size: 21px; font-weight: 800; letter-spacing: -.3px; line-height: 1.2; margin: 0; }
+		.nk-sub-price { text-align: right; white-space: nowrap; }
+		.nk-sub-price b { display: block; font-size: 30px; font-weight: 800; letter-spacing: -1px; line-height: 1; }
+		.nk-sub-price b small { font-size: 15px; font-weight: 600; letter-spacing: 0; }
+		.nk-sub-price span { display: block; margin-top: 5px; font-size: 13px; color: var(--nk-mute); }
+		.nk-sub-price s { color: #a3a3a3; margin-right: 6px; }
+		.nk-sub-price em { font-style: normal; font-weight: 700; color: var(--nk-red); }
+		.nk-sub-perks { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 14px; margin: 18px 0 16px; padding: 16px 0; border-top: 1px solid var(--nk-line); border-bottom: 1px solid var(--nk-line); list-style: none; }
+		.nk-sub-perks li { display: flex; align-items: center; gap: 10px; margin: 0; padding: 0; font-size: 14px; line-height: 1.3; font-weight: 500; }
+		.nk-sub-perks svg { flex: 0 0 34px; width: 34px; height: 34px; padding: 8px; border-radius: 50%; background: #f3ece7; color: var(--nk-ink); }
+		.nk-sub-tl { display: flex; align-items: flex-start; margin: 0 0 18px; }
+		.nk-sub-tl div { flex: 1; text-align: center; position: relative; font-size: 12px; color: var(--nk-mute); line-height: 1.35; }
+		.nk-sub-tl div::before { content: ""; display: block; width: 10px; height: 10px; margin: 0 auto 7px; border-radius: 50%; background: #d9d2cc; position: relative; z-index: 1; }
+		.nk-sub-tl div:first-child::before { background: var(--nk-red); box-shadow: 0 0 0 4px rgba(200,16,46,.15); }
+		.nk-sub-tl div:not(:last-child)::after { content: ""; position: absolute; top: 4px; left: 50%; width: 100%; height: 2px; background: repeating-linear-gradient(90deg, #d9d2cc 0 4px, transparent 4px 8px); }
+		.nk-sub-tl b { display: block; color: var(--nk-ink); font-weight: 700; font-size: 12.5px; }
+		.nk-sub-act { display: flex; gap: 10px; align-items: stretch; }
+		.nk-sub-select { -webkit-appearance: none; appearance: none; flex: 0 0 104px; height: 54px; margin: 0; padding: 0 34px 0 16px; border: 1.5px solid #cfc8c2; border-radius: 12px; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23111' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 14px center; color: var(--nk-ink); font: 700 16px/1 inherit; cursor: pointer; }
+		.nk-sub-select:focus { outline: none; border-color: var(--nk-ink); }
+		.nk-sub .nk-sub-btn { flex: 1; height: 54px; margin: 0; padding: 0 16px; border: 0; border-radius: 12px; background: var(--nk-ink) !important; color: #fff !important; font: 700 15.5px/1 inherit; letter-spacing: .6px; text-transform: uppercase; cursor: pointer; transition: transform .15s ease, box-shadow .15s ease; box-shadow: 0 8px 18px -8px rgba(17,17,17,.55); }
+		.nk-sub .nk-sub-btn:hover { transform: translateY(-1px); box-shadow: 0 12px 22px -10px rgba(17,17,17,.6); }
+		.nk-sub .nk-sub-btn[disabled] { opacity: .75; cursor: wait; }
+		.nk-sub-trust { display: flex; justify-content: center; align-items: center; gap: 6px; margin: 12px 0 0; font-size: 12px; color: var(--nk-mute); }
+		.nk-sub-trust svg { width: 13px; height: 13px; }
+		.nk-sub-err { color: var(--nk-red); font-size: 13.5px; margin: 10px 0 0; text-align: center; display: none; }
+		.nk-sub-ok { border-radius: 16px; padding: 18px 20px; background: #f1faf4; border: 1px solid #cfe9d8; margin: 18px 0 8px; font-size: 14.5px; line-height: 1.5; }
+		.nk-sub-ok b { display: block; font-size: 17px; margin-bottom: 4px; color: #17723a; }
+		.nk-sub-ok a { display: inline-block; margin-top: 10px; font-weight: 700; color: #111; text-decoration: underline; }
+		@media (max-width: 420px) { .nk-sub-perks { grid-template-columns: 1fr; } .nk-sub-title { font-size: 19px; } .nk-sub-price b { font-size: 26px; } }
 	</style>
 	<?php if ( $hvala ) : ?>
 		<div class="nk-sub-ok">
@@ -146,31 +161,40 @@ function noriks_narocnina_render() {
 		</div>
 	<?php endif; ?>
 	<div class="nk-sub" data-api="<?php echo $api; ?>">
-		<div class="nk-sub-ili">ili</div>
+		<div class="nk-sub-ili">ili se pretplati i uštedi</div>
 		<div class="nk-sub-card">
-			<div class="nk-sub-head">
+			<span class="nk-sub-badge">Uštedi 75 %</span>
+			<div class="nk-sub-top">
 				<div>
-					<p class="nk-sub-title">Pretplata na bokserice</p>
-					<p class="nk-sub-sub">3 bokserice svaka 3 mjeseca</p>
+					<p class="nk-sub-eyebrow">NORIKS pretplata</p>
+					<p class="nk-sub-title">Svježe bokserice,<br>svaka 3 mjeseca</p>
 				</div>
-				<div class="nk-sub-price">12 €<small>/ 3 mjeseca</small></div>
+				<div class="nk-sub-price">
+					<b>4 €<small> / kom</small></b>
+					<span><s>15,99 €</s><em>12 €</em> za 3 kom</span>
+				</div>
 			</div>
-			<ul class="nk-sub-list">
-				<li>3 bokserice u miješanim bojama</li>
-				<li>Besplatna dostava</li>
-				<li>Otkaži bilo kada</li>
+			<ul class="nk-sub-perks">
+				<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l3-3h12l3 3-4 3v10H7V10z"/></svg>3 bokserice u miješanim bojama</li>
+				<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h11v10H3zM14 9h4l3 3v4h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>Besplatna dostava</li>
+				<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"/></svg>Otkaži bilo kada, bez obveze</li>
+				<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Premium modal, kao i uvijek</li>
 			</ul>
-			<p class="nk-sub-lbl">Izaberi veličinu</p>
-			<div class="nk-sub-sizerow">
+			<div class="nk-sub-tl">
+				<div><b>Danas</b>3 kom · 12 €</div>
+				<div><b>Za 3 mjeseca</b>3 kom · 12 €</div>
+				<div><b>Za 6 mjeseci</b>3 kom · 12 €</div>
+			</div>
+			<div class="nk-sub-act">
 				<select class="nk-sub-select" aria-label="Veličina">
 					<?php foreach ( NORIKS_NAROCNINA_VELIKOSTI as $v ) : ?>
-						<option value="<?php echo esc_attr( $v ); ?>"><?php echo esc_html( $v ); ?></option>
+						<option value="<?php echo esc_attr( $v ); ?>"<?php selected( $v, 'L' ); ?>><?php echo esc_html( $v ); ?></option>
 					<?php endforeach; ?>
 				</select>
+				<button type="button" class="nk-sub-btn">Pretplati se</button>
 			</div>
-			<button type="button" class="nk-sub-btn">Pretplati se – 12 €</button>
 			<p class="nk-sub-err"></p>
-			<p class="nk-sub-note">Plaćanje karticom. Naplata 12 € danas, zatim automatski svaka 3 mjeseca.</p>
+			<p class="nk-sub-trust"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Sigurno plaćanje karticom · 12 € svaka 3 mjeseca</p>
 		</div>
 	</div>
 	<script>
