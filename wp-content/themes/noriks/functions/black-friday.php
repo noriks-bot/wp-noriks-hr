@@ -17,6 +17,7 @@
  *   /christmas-boxers-packs/  paketi bokseric z bozicnim znizanjem (9. 12. 2026)
  *   /christmas-sets/          kompleti majice + bokserice z bozicnim znizanjem (9. 12. 2026)
  *   /new-year-top9/, /new-year-all/  novoletni kopiji /christmas-top9/ in /christmas/ (21. 12. 2026)
+ *   /new-year-boxers/         paketi bokseric z novoletnim znizanjem 20 % (23. 12. 2026)
  *
  * Po vzoru fitocanin.com/pages/black-friday-2026: temen hero, tekoci trak, kartice
  * z redno ceno, BF popustom in koncno ceno. Cen NE spreminjamo — stran prikaze
@@ -64,6 +65,8 @@ function noriks_bf_strani() {
         'new-year-shirts'   => array( 'naslov' => 'Novogodišnja rasprodaja Shirts', 'tip' => 'majice', 'slog' => 'zvezde', 'dogodek' => 'ny', 'popust' => 50, 'popust_kosi' => array( 3 => 56, 6 => 62, 9 => 65, 12 => 67, 15 => 70 ) ),
         'new-year-tees'     => array( 'naslov' => 'Novogodišnja rasprodaja Tees', 'tip' => 'enojne', 'slog' => 'zvezde', 'dogodek' => 'ny', 'kos' => 4.99 ),
         'new-year-sets'     => array( 'naslov' => 'Novogodišnja rasprodaja Sets', 'tip' => 'kompleti', 'slog' => 'zvezde', 'dogodek' => 'ny', 'popust' => 50 ),
+        // 23. 12. 2026 (Dejan): novoletna stran paketov bokseric, le malo znizana (20 % namesto bozicnih 35 %) [novoletna-bokserice 2026-12-23]
+        'new-year-boxers'   => array( 'naslov' => 'Novogodišnja rasprodaja Boxers', 'tip' => 'bokserice-paketi', 'slog' => 'zvezde', 'dogodek' => 'ny', 'popust' => 20 ),
         // 21. 12. 2026 (Dejan): novoletni kopiji strani /christmas-top9/ in /christmas/ — isti izdelki, vrstni red, cene in kartice kot na bozicnih; novoleten videz, besedila brez daril in bozica [novoletna-top9-all 2026-12-21]
         'new-year-top9'     => array( 'naslov' => 'Novogodišnja rasprodaja Top 9', 'tip' => 'top9', 'slog' => 'zvezde', 'dogodek' => 'ny' ),
         'new-year-all'      => array( 'naslov' => 'Novogodišnja rasprodaja', 'tip' => 'vse', 'slog' => 'zvezde', 'dogodek' => 'ny' ),
@@ -172,6 +175,7 @@ function noriks_bf_novoleto() {
         'sek_b'      => 'ZA NOVU GODINU',
         'sub_maj'    => 'Paketi majica po novogodišnjim cijenama – odaberite veličinu i naručite.',
         'sub_kom'    => 'Majice i bokserice zajedno po novogodišnjim cijenama – odaberite veličine i naručite.',
+        'sub_box'    => 'Paketi bokserica po novogodišnjim cijenama – odaberite veličinu i naručite.',   // stran new-year-boxers [novoletna-bokserice 2026-12-23]
         'sub_kos'    => 'Sve majice po {C} po komadu – slobodno kombinirajte boje i veličine.',
     );
 }
