@@ -126,9 +126,8 @@ function noriks_narocnina_render() {
 		.nk-sub-list li { font-size: 14px; line-height: 1.35; margin: 0; padding: 0 0 0 22px; position: relative; }
 		.nk-sub-list li::before { content: "✓"; position: absolute; left: 0; color: #cc0000; font-weight: 700; }
 		.nk-sub-lbl { font-size: 14px; font-weight: 600; margin: 0 0 6px; }
-		.nk-sub-sizes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 0 0 12px; }
-		.nk-sub-sizes button { padding: 9px 0; border: 1.5px solid #d0d0d0; border-radius: 6px; background: #fff; color: #1a1a1a; font: 600 15px/1 inherit; cursor: pointer; }
-		.nk-sub-sizes button.on { border-color: #cc0000; background: #fff3f3; color: #cc0000; }
+		.nk-sub-sizerow { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; }
+		.nk-sub-select { -webkit-appearance: none; appearance: none; min-width: 110px; height: 46px; margin: 0; padding: 0 40px 0 14px; border: 2px solid #1a1a1a; border-radius: 4px; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M0 0h12L6 8z' fill='%231a1a1a'/%3E%3C/svg%3E") no-repeat right 14px center; color: #1a1a1a; font: 600 18px/1 inherit; cursor: pointer; }
 		.nk-sub-btn { display: block; width: 100%; box-sizing: border-box; margin: 0; padding: 15px 16px; border: 0; border-radius: 8px; background: #cc0000; color: #fff; font: 600 17px/1.2 inherit; text-transform: uppercase; cursor: pointer; }
 		.nk-sub-btn[disabled] { opacity: .6; cursor: wait; }
 		.nk-sub-note { font-size: 12.5px; color: #6b6b6b; margin: 8px 0 0; text-align: center; line-height: 1.4; }
@@ -161,11 +160,13 @@ function noriks_narocnina_render() {
 				<li>Besplatna dostava</li>
 				<li>Otkaži bilo kada</li>
 			</ul>
-			<p class="nk-sub-lbl">Odaberi veličinu</p>
-			<div class="nk-sub-sizes">
-				<?php foreach ( NORIKS_NAROCNINA_VELIKOSTI as $v ) : ?>
-					<button type="button" data-v="<?php echo esc_attr( $v ); ?>"><?php echo esc_html( $v ); ?></button>
-				<?php endforeach; ?>
+			<p class="nk-sub-lbl">Izaberi veličinu</p>
+			<div class="nk-sub-sizerow">
+				<select class="nk-sub-select" aria-label="Veličina">
+					<?php foreach ( NORIKS_NAROCNINA_VELIKOSTI as $v ) : ?>
+						<option value="<?php echo esc_attr( $v ); ?>"><?php echo esc_html( $v ); ?></option>
+					<?php endforeach; ?>
+				</select>
 			</div>
 			<button type="button" class="nk-sub-btn">Pretplati se – 12 €</button>
 			<p class="nk-sub-err"></p>
@@ -175,10 +176,9 @@ function noriks_narocnina_render() {
 	<script>
 	(function () {
 		var box = document.querySelector('.nk-sub'); if (!box) return;
-		var sizes = box.querySelectorAll('.nk-sub-sizes button'), btn = box.querySelector('.nk-sub-btn'), err = box.querySelector('.nk-sub-err'), izbrana = '';
-		sizes.forEach(function (b) { b.addEventListener('click', function () { sizes.forEach(function (x) { x.classList.remove('on'); }); b.classList.add('on'); izbrana = b.getAttribute('data-v'); err.style.display = 'none'; }); });
+		var sel = box.querySelector('.nk-sub-select'), btn = box.querySelector('.nk-sub-btn'), err = box.querySelector('.nk-sub-err');
 		btn.addEventListener('click', function () {
-			if (!izbrana) { err.textContent = 'Odaberi veličinu.'; err.style.display = 'block'; return; }
+			var izbrana = sel.value;
 			btn.disabled = true; err.style.display = 'none';
 			fetch(box.getAttribute('data-api') + 'checkout', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ velikost: izbrana, nazaj: location.href.split('?')[0] }) })
 				.then(function (r) { return r.json(); })
